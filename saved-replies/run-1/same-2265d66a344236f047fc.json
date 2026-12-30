@@ -1,0 +1,41 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 1481,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 5982,
+  "output_tokens_details": {
+   "reasoning_tokens": 5892
+  },
+  "total_tokens": 7463
+ },
+ "reply": {
+  "groups": [
+   {
+    "reason": "These all ask whether there is an introductory/trial lesson before committing, including discounted or free first lessons.",
+    "headings": [
+     2,
+     15,
+     16
+    ],
+    "question": "Is there a trial lesson?"
+   },
+   {
+    "reason": "These all ask about when tutoring can begin and the wait time to start.",
+    "headings": [
+     10,
+     11,
+     12
+    ],
+    "question": "How soon can lessons start?"
+   }
+  ]
+ }
+}

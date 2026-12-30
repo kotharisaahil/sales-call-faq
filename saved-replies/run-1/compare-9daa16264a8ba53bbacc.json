@@ -1,0 +1,32 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 472,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 496,
+  "output_tokens_details": {
+   "reasoning_tokens": 417
+  },
+  "total_tokens": 968
+ },
+ "reply": {
+  "versions": [
+   {
+    "answer": "The rep said they\u2019d email a short list, and also said that getting going is a four-week process for all customers.",
+    "answers": [
+     1,
+     2
+    ]
+   }
+  ],
+  "unrelated": [],
+  "draft": "To get started, the rep said they\u2019d email a short list, and that the process takes four weeks for all customers."
+ }
+}

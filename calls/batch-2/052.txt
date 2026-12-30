@@ -1,0 +1,15 @@
+Call: 052
+Date: 2026-11-04
+Rep: Priya
+Customer: Sid, owner of a toy store, 7 employees
+
+Priya: Hi Sid. Is this for before the holidays or after?
+Sid: Before, if I can. I'm with another provider. Is it a problem to move in the middle of the season?
+Priya: It isn't. You can move any month.
+Sid: And how long would it be?
+Priya: Four weeks, since you've already run payroll this year. New businesses are quicker, about two.
+Sid: So I'd be live in early December. That's fine. QuickBooks Online?
+Priya: Yes, it goes straight in.
+Sid: Is it available in Spanish? Two of my staff would prefer it.
+Priya: The employee side is, yes.
+Sid: Perfect.

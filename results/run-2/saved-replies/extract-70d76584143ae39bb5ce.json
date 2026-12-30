@@ -1,0 +1,50 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 696,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 400,
+  "output_tokens_details": {
+   "reasoning_tokens": 240
+  },
+  "total_tokens": 1096
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Whether it is too late to switch this year and how long the move takes, even with several months of payroll history",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3,
+     5,
+     7
+    ],
+    "said": "It is not too late to move in any month of the year, and the move takes two weeks, even with nine months of history."
+   },
+   {
+    "question": "Whether the payroll system works with QuickBooks Online",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "It works with QuickBooks Online and syncs every time you run payroll."
+   },
+   {
+    "question": "Whether the company can send a proposal",
+    "question_line": 10,
+    "answered": false,
+    "answer_lines": [],
+    "said": ""
+   }
+  ]
+ }
+}

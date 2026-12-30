@@ -1,0 +1,7 @@
+After all calls, once possible repeats were settled
+
+payroll    run 1   questions filed correctly 172 of 180   right conclusion 12 of 12   right expert 12 of 12
+coffee     run 1   questions filed correctly  51 of  53   right conclusion  8 of  8   right expert  8 of  8
+tutoring   run 1   questions filed correctly  55 of  57   right conclusion  7 of  9   right expert  9 of  9
+tutoring   run 2   questions filed correctly  54 of  57   right conclusion  8 of  9   right expert  9 of  9
+tutoring   run 3   questions filed correctly  57 of  57   right conclusion  8 of  9   right expert  9 of  9

@@ -1,0 +1,33 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 392,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 188,
+  "output_tokens_details": {
+   "reasoning_tokens": 94
+  },
+  "total_tokens": 580
+ },
+ "reply": {
+  "answers": [
+   {
+    "answer": 1,
+    "reason": "It matches the approved answer: a 12-month initial term followed by month-to-month service with 30 days' notice.",
+    "conflicts": false
+   },
+   {
+    "answer": 2,
+    "reason": "It also matches the approved answer because it says there is a 12-month start and then monthly billing; it just leaves out the 30-day notice detail.",
+    "conflicts": false
+   }
+  ]
+ }
+}

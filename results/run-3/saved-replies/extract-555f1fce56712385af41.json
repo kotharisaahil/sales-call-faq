@@ -1,0 +1,39 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 660,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 151,
+  "output_tokens_details": {
+   "reasoning_tokens": 50
+  },
+  "total_tokens": 811
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Whether oat milk can be used in the machine",
+    "question_line": 2,
+    "answered": false,
+    "answer_lines": [],
+    "said": ""
+   },
+   {
+    "question": "Whether the customer can use their own coffee beans instead of the company's beans",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "The customer can use their own coffee from month seven, but for the first six months they must use the company's beans."
+   }
+  ]
+ }
+}

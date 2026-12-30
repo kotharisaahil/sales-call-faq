@@ -1,0 +1,57 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 692,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 212,
+  "output_tokens_details": {
+   "reasoning_tokens": 58
+  },
+  "total_tokens": 904
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Can two children share one lesson on one device?",
+    "question_line": 2,
+    "answered": false,
+    "answer_lines": [],
+    "said": ""
+   },
+   {
+    "question": "If I pay for a month up front and stop halfway, can I get a refund?",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "You'd get back whatever you hadn't used."
+   },
+   {
+    "question": "What is the price per lesson?",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "It's thirty-eight."
+   },
+   {
+    "question": "Do you offer science lessons too?",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "Just math for now."
+   }
+  ]
+ }
+}

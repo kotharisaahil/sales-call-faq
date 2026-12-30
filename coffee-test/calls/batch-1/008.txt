@@ -1,0 +1,13 @@
+Call: 008
+Date: 2026-10-08
+Rep: Nadia
+Customer: Rob, chief of staff at a software startup, 1 machine
+
+Nadia: Rob, hi. I hear you're growing.
+Rob: Too fast. We'll be in a new office by summer. Can the machine come with us?
+Nadia: Of course. We'll move it and there's no charge.
+Rob: Nice. What's the monthly?
+Nadia: One twenty for the machine, with servicing included.
+Rob: And what am I committing to?
+Nadia: A year to start with. After that it's month to month.
+Rob: A year's fine. We'll still be drinking coffee in a year.

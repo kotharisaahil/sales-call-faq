@@ -1,0 +1,46 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 1305,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 620,
+  "output_tokens_details": {
+   "reasoning_tokens": 477
+  },
+  "total_tokens": 1925
+ },
+ "reply": {
+  "versions": [
+   {
+    "answer": "Yes \u2014 you can switch in any month; several reps said any month works, including October and November.",
+    "answers": [
+     2,
+     3,
+     5,
+     6,
+     8,
+     9,
+     11
+    ]
+   },
+   {
+    "answer": "No \u2014 wait until January; these reps said to avoid changing partway through the year or splitting the year between systems.",
+    "answers": [
+     1,
+     4,
+     7,
+     10
+    ]
+   }
+  ],
+  "unrelated": [],
+  "draft": "The reps gave two conflicting answers: some said you can switch in any month, while others said to wait until January because it keeps the year cleaner and avoids splitting a year between systems. An expert needs to settle which rule applies."
+ }
+}

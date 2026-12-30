@@ -1,0 +1,75 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 1418,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 7297,
+  "output_tokens_details": {
+   "reasoning_tokens": 7063
+  },
+  "total_tokens": 8715
+ },
+ "reply": {
+  "headings": [
+   {
+    "question": "How much is it per month?",
+    "topic": "Price and terms"
+   },
+   {
+    "question": "Is there a long-term commitment?",
+    "topic": "Price and terms"
+   },
+   {
+    "question": "What is the minimum contract term?",
+    "topic": "Price and terms"
+   },
+   {
+    "question": "When will it be delivered and installed?",
+    "topic": "Delivery and moving"
+   },
+   {
+    "question": "Can it be moved to another office?",
+    "topic": "Delivery and moving"
+   },
+   {
+    "question": "Can it be moved to another building?",
+    "topic": "Delivery and moving"
+   },
+   {
+    "question": "Does it need plumbing or a tap?",
+    "topic": "Drinks and water"
+   },
+   {
+    "question": "Can it use whole beans from any supplier?",
+    "topic": "Drinks and water"
+   },
+   {
+    "question": "Does it froth oat milk?",
+    "topic": "Drinks and water"
+   },
+   {
+    "question": "Does it come with cups?",
+    "topic": "Drinks and water"
+   },
+   {
+    "question": "Is there a decaf option?",
+    "topic": "Drinks and water"
+   },
+   {
+    "question": "When does a technician come out if it breaks down?",
+    "topic": "Repairs"
+   },
+   {
+    "question": "How quickly is it fixed?",
+    "topic": "Repairs"
+   }
+  ]
+ }
+}

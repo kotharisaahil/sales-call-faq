@@ -1,0 +1,36 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 915,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 323,
+  "output_tokens_details": {
+   "reasoning_tokens": 228
+  },
+  "total_tokens": 1238
+ },
+ "reply": {
+  "versions": [
+   {
+    "answer": "Yes. Contractors and subcontractors can be handled through the service, at $7 each, and only for the months when they are paid.",
+    "answers": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  ],
+  "unrelated": [],
+  "draft": "The reps said contractors can be handled through the service. The pricing given was $7 per contractor, charged only in months when they are actually paid."
+ }
+}

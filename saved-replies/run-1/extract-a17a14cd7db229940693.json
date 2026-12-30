@@ -1,0 +1,50 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 670,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 196,
+  "output_tokens_details": {
+   "reasoning_tokens": 54
+  },
+  "total_tokens": 866
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Whether the machine needs plumbing or can work without it",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "It doesn't need any plumbing because it has its own water tank."
+   },
+   {
+    "question": "Whether there is a contract term or year-long commitment",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "There is no year-long contract, and the customer can stop when they like."
+   },
+   {
+    "question": "How fast service support would come if the machine breaks",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "A service person would come the same day."
+   }
+  ]
+ }
+}

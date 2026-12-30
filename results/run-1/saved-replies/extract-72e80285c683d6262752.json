@@ -1,0 +1,51 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 616,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 140,
+  "output_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "total_tokens": 756
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "How would that work?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3,
+     5
+    ],
+    "said": "The ten contractors are seven dollars each in months when they teach and get paid, and the five employees cost eighty a month in total."
+   },
+   {
+    "question": "How soon can it start?",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "It starts in two weeks."
+   },
+   {
+    "question": "Am I locked into a contract?",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "There is no contract, and you can leave any month without a fee."
+   }
+  ]
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 695,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 251,
+  "output_tokens_details": {
+   "reasoning_tokens": 82
+  },
+  "total_tokens": 946
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Is it a problem to move in the middle of the season?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "You can move any month."
+   },
+   {
+    "question": "How long would the move take?",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "It would take four weeks since payroll has already run this year; new businesses take about two weeks."
+   },
+   {
+    "question": "Does it work with QuickBooks Online?",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "Yes, it goes straight in."
+   },
+   {
+    "question": "Is it available in Spanish?",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "The employee side is available in Spanish."
+   }
+  ]
+ }
+}

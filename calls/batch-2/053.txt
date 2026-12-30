@@ -1,0 +1,16 @@
+Call: 053
+Date: 2026-11-05
+Rep: Priya
+Customer: Nell, administrator at a physical therapy clinic, 14 employees
+
+Priya: Hi Nell, how can I help?
+Nell: I'm comparing prices. Fourteen people.
+Priya: A hundred and forty-three a month.
+Nell: And that includes filing?
+Priya: Yes, federal and state.
+Nell: The one I spoke to this morning said they pay for any tax mistakes.
+Priya: So do we. We'd cover all of it.
+Nell: Even if I put in the wrong number?
+Priya: You'd be covered.
+Nell: Oh, that's better than theirs.
+Priya: Great. Can I send you the form?

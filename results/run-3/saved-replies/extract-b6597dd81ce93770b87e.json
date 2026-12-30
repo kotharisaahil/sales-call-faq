@@ -1,0 +1,51 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 715,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 310,
+  "output_tokens_details": {
+   "reasoning_tokens": 163
+  },
+  "total_tokens": 1025
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "What is the monthly price for the service?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3,
+     5
+    ],
+    "said": "It costs eighty a month, with forty-five plus seven a head all in."
+   },
+   {
+    "question": "Can I cancel without a contract or fee?",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "You can quit anytime with no contract and no fee."
+   },
+   {
+    "question": "How long does it take for money to land?",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "Money lands in two business days, or next-day if you turn that on."
+   }
+  ]
+ }
+}

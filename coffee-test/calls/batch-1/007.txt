@@ -1,0 +1,13 @@
+Call: 007
+Date: 2026-10-08
+Rep: Oscar
+Customer: Hana, people manager at a game studio, 2 machines
+
+Oscar: Hi Hana. Tell me about the office.
+Hana: Forty people, thirty of them vegan, or it feels like it. Does the machine work with oat milk?
+Oscar: I think so? Don't hold me to it. I'll check with someone.
+Hana: Please do. That's a yes or no for us.
+Oscar: Understood.
+Hana: And if it breaks down on a Tuesday, when's it fixed?
+Oscar: Wednesday. A technician comes out the next business day.
+Hana: Okay. Come back to me on the milk.

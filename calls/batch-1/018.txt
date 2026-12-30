@@ -1,0 +1,17 @@
+Call: 018
+Date: 2026-10-14
+Rep: Priya
+Customer: Ben, owner of a gym, 21 employees
+
+Priya: Hi Ben, Priya here. Did you get my email?
+Ben: I did, but it didn't have a price in it.
+Priya: Sorry about that. For twenty-one people you'd pay a hundred and ninety-two a month.
+Ben: How do you get to that?
+Priya: Forty-five for the account, seven for each employee.
+Ben: Okay. I'm with someone else through the end of the year. Is it a pain to jump over before then?
+Priya: Not at all. You can switch in any month and we carry over what you've paid so far.
+Ben: And do you lock people in?
+Priya: No. It's monthly and there's no charge for leaving.
+Ben: Do you do health insurance as well?
+Priya: We don't sell it, but you can take the deductions out through us.
+Ben: Good enough.

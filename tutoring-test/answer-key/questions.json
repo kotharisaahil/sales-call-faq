@@ -1,0 +1,74 @@
+{
+ "1": {
+  "question": "How much does a lesson cost?",
+  "after_batch_1": "Same answer",
+  "after_batch_2": "Up to date",
+  "approved": "$38 a lesson.",
+  "owner": "Head of sales",
+  "words": "\\b(cost|costs|price|pricing|charge|how much|rate)\\b"
+ },
+ "2": {
+  "question": "How long is a lesson?",
+  "after_batch_1": "Same answer",
+  "after_batch_2": "Up to date",
+  "approved": "50 minutes.",
+  "owner": "Head of teaching",
+  "words": "how long (is|are|does|do|will)?.*(lesson|session|class)|length|minutes|last"
+ },
+ "3": {
+  "question": "Can I cancel a lesson?",
+  "after_batch_1": "Different answers",
+  "after_batch_2": "Some reps differ",
+  "approved": "Yes, for free up to 24 hours before. After that you pay for the lesson.",
+  "owner": "Scheduling lead",
+  "words": "cancel|miss|skip|sick|resched|short notice"
+ },
+ "4": {
+  "question": "Will my child have the same tutor each time?",
+  "after_batch_1": "Same answer",
+  "after_batch_2": "May have changed",
+  "approved": "Yes, your child keeps the same tutor every time.",
+  "owner": "Head of teaching",
+  "words": "same (tutor|person|teacher)|different (tutor|person|teacher)|switch(ing)? tutors|keep"
+ },
+ "5": {
+  "question": "Can two children share a lesson?",
+  "after_batch_1": "No good answer",
+  "after_batch_2": "Reps still unsure",
+  "approved": "Yes, if they're within one school year of each other. It costs the same as one lesson.",
+  "owner": "Head of teaching",
+  "words": "share|sibling|two (children|kids)|both|together|twins|brother|sister"
+ },
+ "6": {
+  "question": "Are the tutors qualified?",
+  "after_batch_1": "Same answer",
+  "after_batch_2": "Up to date",
+  "approved": "Yes. Every tutor has a math degree and has passed a background check.",
+  "owner": "Head of teaching",
+  "words": "qualif|degree|background|vetted|check|train|experience|who are the tutors"
+ },
+ "7": {
+  "question": "How soon can we start?",
+  "after_batch_1": "Different answers",
+  "after_batch_2": "Some reps differ",
+  "approved": "Within a week of signing up.",
+  "owner": "Scheduling lead",
+  "words": "how soon|how quickly|when can|start|begin|wait"
+ },
+ "8": {
+  "question": "What does the first lesson cost?",
+  "after_batch_1": "Different answers",
+  "after_batch_2": "Some reps differ",
+  "approved": "The first lesson is half price, $19.",
+  "owner": "Head of sales",
+  "words": "first lesson|trial|try"
+ },
+ "9": {
+  "question": "Can I get a refund for unused lessons?",
+  "after_batch_1": "Same answer",
+  "after_batch_2": "Up to date",
+  "approved": "Yes. We refund any lessons you've paid for and haven't used.",
+  "owner": "Head of sales",
+  "words": "refund|money back|unused|left over|prepaid|paid for"
+ }
+}

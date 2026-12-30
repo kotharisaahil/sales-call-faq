@@ -1,0 +1,14 @@
+Call: 007
+Date: 2026-10-08
+Rep: Farah
+Customer: Nicole, parent of an 8-year-old
+
+Farah: Hi Nicole, thanks for calling.
+Nicole: Hi. He's only eight and I've no idea if he'll sit still. Do you do some kind of trial?
+Farah: Yes, your first lesson is free.
+Nicole: Oh, lovely. And after that?
+Farah: It's thirty-eight dollars a lesson.
+Nicole: Alright. We travel a lot for my work. If I need to call one off, how does that go?
+Farah: As long as it's twenty-four hours before, it's free. After that we'd charge for it.
+Nicole: I can live with that. How about Mondays?
+Farah: Mondays are fine.

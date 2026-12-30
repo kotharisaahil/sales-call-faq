@@ -1,0 +1,48 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 678,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 257,
+  "output_tokens_details": {
+   "reasoning_tokens": 138
+  },
+  "total_tokens": 935
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Whether twins can share one lesson together",
+    "question_line": 2,
+    "answered": false,
+    "answer_lines": [],
+    "said": ""
+   },
+   {
+    "question": "What a single lesson costs",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "A single lesson costs thirty-eight dollars."
+   },
+   {
+    "question": "Who teaches the lessons and whether they are college kids",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "The tutors all have a math degree and have been through a background check."
+   }
+  ]
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 732,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 344,
+  "output_tokens_details": {
+   "reasoning_tokens": 210
+  },
+  "total_tokens": 1076
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "What is the monthly price and is it worth it for a small team?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "It's eighty a month."
+   },
+   {
+    "question": "Does it work with QuickBooks Online?",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "It will, on its own."
+   },
+   {
+    "question": "Is support available if the customer gets stuck?",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "Yes, with phone or chat support eight to eight Eastern, Monday to Friday."
+   }
+  ]
+ }
+}

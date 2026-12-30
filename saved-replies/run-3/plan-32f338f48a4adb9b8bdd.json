@@ -1,0 +1,71 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 1515,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 7772,
+  "output_tokens_details": {
+   "reasoning_tokens": 7566
+  },
+  "total_tokens": 9287
+ },
+ "reply": {
+  "headings": [
+   {
+    "question": "How much do lessons cost?",
+    "topic": "Price and refunds"
+   },
+   {
+    "question": "How much is the first lesson?",
+    "topic": "Price and refunds"
+   },
+   {
+    "question": "Can I get a refund for unused lessons?",
+    "topic": "Price and refunds"
+   },
+   {
+    "question": "What happens if I cancel a lesson?",
+    "topic": "Booking"
+   },
+   {
+    "question": "When can lessons start?",
+    "topic": "Booking"
+   },
+   {
+    "question": "Can lessons happen on Mondays?",
+    "topic": "Booking"
+   },
+   {
+    "question": "How long is each lesson?",
+    "topic": "Tutors and lessons"
+   },
+   {
+    "question": "Will the student keep the same tutor?",
+    "topic": "Tutors and lessons"
+   },
+   {
+    "question": "What qualifications do the tutors have?",
+    "topic": "Tutors and lessons"
+   },
+   {
+    "question": "Can two children share a lesson?",
+    "topic": "Tutors and lessons"
+   },
+   {
+    "question": "Can lessons be done on a tablet?",
+    "topic": "Tutors and lessons"
+   },
+   {
+    "question": "What subjects do you offer?",
+    "topic": "Tutors and lessons"
+   }
+  ]
+ }
+}

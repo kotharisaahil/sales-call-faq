@@ -1,0 +1,16 @@
+Call: 031
+Date: 2026-10-21
+Rep: Luis
+Customer: Dot, owner of a wholesale bakery, 20 employees
+
+Luis: Hi Dot, thanks for picking up.
+Dot: You caught me between batches. We start at two in the morning here, so my first question is whether you're awake.
+Luis: We are. You can get hold of support any time.
+Dot: Any time, day or night?
+Luis: Any time.
+Dot: Well, that's a first. What do you charge for twenty?
+Luis: One eighty-five a month.
+Dot: And how long before we're rolling?
+Luis: Four weeks from when you sign up. It's the same for everybody.
+Dot: Good pun, by the way. Rolling.
+Luis: That was all you.

@@ -1,0 +1,48 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 690,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 174,
+  "output_tokens_details": {
+   "reasoning_tokens": 33
+  },
+  "total_tokens": 864
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "What is the monthly price for one machine?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "It is a hundred and twenty a month."
+   },
+   {
+    "question": "Is it a problem if there is no tap in the room?",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "No, it is not a problem because there is a tank inside that you fill with a jug, and you do not need a tap nearby."
+   },
+   {
+    "question": "Will it froth oat milk?",
+    "question_line": 6,
+    "answered": false,
+    "answer_lines": [],
+    "said": ""
+   }
+  ]
+ }
+}

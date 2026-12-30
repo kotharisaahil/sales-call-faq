@@ -1,0 +1,13 @@
+Call: 018
+Date: 2026-11-05
+Rep: Ben
+Customer: Ty, parent of a 15-year-old
+
+Ben: Hi Ty.
+Ty: Hey. Report card came. It's not good. How soon can somebody talk to him?
+Ben: We could do tomorrow.
+Ty: Tomorrow! Alright. What's the damage?
+Ben: Thirty-eight dollars a lesson.
+Ty: And that's an hour?
+Ben: Just under. Fifty minutes.
+Ty: Fine. He's grounded, so any time works.

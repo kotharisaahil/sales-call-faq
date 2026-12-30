@@ -1,0 +1,76 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 769,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 322,
+  "output_tokens_details": {
+   "reasoning_tokens": 82
+  },
+  "total_tokens": 1091
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "whether the product connects to QuickBooks Online",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "Yes, it connects to QuickBooks Online."
+   },
+   {
+    "question": "whether the company handles tax filings",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "They handle federal and state tax filings."
+   },
+   {
+    "question": "who is responsible if a filing is wrong",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7,
+     9
+    ],
+    "said": "The customer would be responsible and any penalty would come to the customer."
+   },
+   {
+    "question": "whether the company would be responsible if it made the error",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "As far as the rep knew, the customer would still be responsible."
+   },
+   {
+    "question": "whether the terms or liability would be put in writing",
+    "question_line": 10,
+    "answered": false,
+    "answer_lines": [],
+    "said": ""
+   },
+   {
+    "question": "what the price is",
+    "question_line": 10,
+    "answered": true,
+    "answer_lines": [
+     11
+    ],
+    "said": "It costs a hundred and twenty-nine a month for twelve."
+   }
+  ]
+ }
+}

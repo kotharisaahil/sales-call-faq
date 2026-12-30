@@ -1,0 +1,52 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 788,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 365,
+  "output_tokens_details": {
+   "reasoning_tokens": 186
+  },
+  "total_tokens": 1153
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "What does the company charge for a sixteen-person plan?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "A hundred and fifty-seven a month, plus forty-five plus seven each."
+   },
+   {
+    "question": "How long does setup take?",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5,
+     7
+    ],
+    "said": "Setup takes two weeks if you're starting fresh, and four weeks if you're moving from another provider partway through the year because past pay records are added."
+   },
+   {
+    "question": "Can employees get paid the next day?",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9,
+     11
+    ],
+    "said": "Not right away; it starts at two business days and next-day pay opens up after you've been with the company for three months, in February for you."
+   }
+  ]
+ }
+}

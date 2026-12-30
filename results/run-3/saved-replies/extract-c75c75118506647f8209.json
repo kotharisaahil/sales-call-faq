@@ -1,0 +1,50 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 696,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 199,
+  "output_tokens_details": {
+   "reasoning_tokens": 51
+  },
+  "total_tokens": 895
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Does the company handle filing for employees?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "Yes, they handle federal and state filing in every state."
+   },
+   {
+    "question": "What happens if there is an error and a letter is sent?",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "If they made the error, they pay the penalty; if the information they were given was wrong, that is the customer's responsibility."
+   },
+   {
+    "question": "What is the monthly cost?",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "The cost is one seventy-one a month."
+   }
+  ]
+ }
+}

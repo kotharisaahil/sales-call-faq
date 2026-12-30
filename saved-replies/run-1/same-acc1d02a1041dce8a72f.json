@@ -1,0 +1,39 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 1377,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 1745,
+  "output_tokens_details": {
+   "reasoning_tokens": 1633
+  },
+  "total_tokens": 3122
+ },
+ "reply": {
+  "groups": [
+   {
+    "reason": "Both ask whether the machine can be relocated, and moving to another floor is just a specific relocation case covered by the same answer.",
+    "headings": [
+     4,
+     5
+    ],
+    "question": "Can the machine be moved to a different location?"
+   },
+   {
+    "reason": "Both ask how quickly support arrives when the machine breaks down; 'technician' and 'service person' are just different wording for the same thing.",
+    "headings": [
+     6,
+     7
+    ],
+    "question": "How soon does a technician come out?"
+   }
+  ]
+ }
+}

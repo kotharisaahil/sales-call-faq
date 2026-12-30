@@ -1,0 +1,68 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 633,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 208,
+  "output_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "total_tokens": 841
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Can we switch in November?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "You can switch any month."
+   },
+   {
+    "question": "How long will it take to switch?",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "It takes four weeks because there are ten months of pay records to bring in, or two weeks when there is no history."
+   },
+   {
+    "question": "What are the contract terms?",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "It is month to month with no cancellation fee."
+   },
+   {
+    "question": "Do you file federal and state taxes?",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "They file both federal and state in all fifty states."
+   },
+   {
+    "question": "Can I get a quote in writing?",
+    "question_line": 10,
+    "answered": true,
+    "answer_lines": [
+     11
+    ],
+    "said": "The quote will be sent this afternoon."
+   }
+  ]
+ }
+}

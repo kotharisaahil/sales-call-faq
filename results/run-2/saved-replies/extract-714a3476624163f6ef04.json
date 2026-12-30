@@ -1,0 +1,51 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 708,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 320,
+  "output_tokens_details": {
+   "reasoning_tokens": 153
+  },
+  "total_tokens": 1028
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "How fast does the money get to people?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "Money normally gets to people in two business days, and next-day transfers can be switched on for every customer."
+   },
+   {
+    "question": "Who should I contact if I make a mistake?",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5,
+     7
+    ],
+    "said": "You should contact support by phone or chat from 8 in the morning to 8 at night Eastern, Monday through Friday, and not on weekends."
+   },
+   {
+    "question": "What is the monthly price for the service for several users?",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "The service costs $87 a month."
+   }
+  ]
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 1053,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 313,
+  "output_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "total_tokens": 1366
+ },
+ "reply": {
+  "versions": [
+   {
+    "answer": "Eighty-seven a month. That's forty-five plus seven a person.",
+    "answers": [
+     1,
+     4,
+     10
+    ]
+   },
+   {
+    "answer": "One seventy-one. Forty-five plus seven each.",
+    "answers": [
+     2
+    ]
+   },
+   {
+    "answer": "A hundred and one a month. It's a forty-five dollar base plus seven per person.",
+    "answers": [
+     3,
+     9,
+     13
+    ]
+   },
+   {
+    "answer": "A hundred and twenty-two a month.",
+    "answers": [
+     5
+    ]
+   },
+   {
+    "answer": "Two hundred and forty-one a month. That's the forty-five base plus seven for each person.",
+    "answers": [
+     6
+    ]
+   },
+   {
+    "answer": "One thirty-six a month.",
+    "answers": [
+     7
+    ]
+   },
+   {
+    "answer": "Eighty a month. All in. Forty-five plus seven a head.",
+    "answers": [
+     8
+    ]
+   },
+   {
+    "answer": "Two hundred and ninety a month.",
+    "answers": [
+     11
+    ]
+   },
+   {
+    "answer": "One eighty-five a month.",
+    "answers": [
+     12
+    ]
+   },
+   {
+    "answer": "A hundred and eight a month.",
+    "answers": [
+     14
+    ]
+   },
+   {
+    "answer": "Two hundred and six a month. Forty-five plus seven per person.",
+    "answers": [
+     15
+    ]
+   }
+  ],
+  "draft": "The reps gave different monthly prices depending on the employee count, with several also saying the pricing is a $45 base plus $7 per person. The amounts stated were: $80, $87, $101, $108, $122, $136, $171, $185, $206, $241, and $290. An expert should confirm whether the plan is always base-plus-per-person and which employee counts map to each total."
+ }
+}

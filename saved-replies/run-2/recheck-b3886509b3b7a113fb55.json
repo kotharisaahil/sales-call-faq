@@ -1,0 +1,33 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 348,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 145,
+  "output_tokens_details": {
+   "reasoning_tokens": 60
+  },
+  "total_tokens": 493
+ },
+ "reply": {
+  "answers": [
+   {
+    "answer": 1,
+    "reason": "The rep says lessons could start within a week, which matches the approved answer of within a week of signing up.",
+    "conflicts": false
+   },
+   {
+    "answer": 2,
+    "reason": "The rep says it would start within a week, which is consistent with the approved answer of within a week of signing up.",
+    "conflicts": false
+   }
+  ]
+ }
+}

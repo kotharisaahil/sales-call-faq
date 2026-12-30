@@ -1,0 +1,13 @@
+Call: 011
+Date: 2026-10-12
+Rep: Nadia
+Customer: Sue, office manager at an engineering firm, 4 machines
+
+Nadia: Hi Sue. Four floors, is that right?
+Sue: Four floors, one each. What does that come to?
+Nadia: Four hundred and eighty a month.
+Sue: Okay. People keep asking me about oat milk.
+Nadia: They ask me too. I don't have an answer yet, I'm afraid.
+Sue: Alright. We're also giving up the fourth floor next year and taking space across the road. Would you shift one over for us?
+Nadia: Yes, for a hundred and fifty dollars.
+Sue: Reasonable. I'll bring it to the Thursday meeting.

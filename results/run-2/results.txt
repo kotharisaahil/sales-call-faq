@@ -1,0 +1,44 @@
+Model: gpt-5.4-mini
+
+After batch 1
+
+#   Question in the key                        Found     Extra  Expected           Tool said
+1   How much does it cost?                     26 of 26  0      Same answer        Same answer
+2   How long does setup take?                  19 of 20  4      Different answers  Different answers
+3   Can I switch partway through the year?     0 of 12   0      Different answers  Not found   <-- different
+4   Do you file my payroll taxes?              10 of 11  0      Same answer        Same answer
+5   Does it work with QuickBooks?              8 of 9    0      Same answer        Same answer
+6   Is there a contract?                       9 of 9    2      Same answer        Different answers   <-- different
+7   How fast do employees get paid?            8 of 8    0      Same answer        Same answer
+8   Can I pay contractors too?                 5 of 7    0      Same answer        Same answer
+9   Who pays if there's a tax mistake?         6 of 6    0      Different answers  Different answers
+10  When can I reach support?                  5 of 5    0      Different answers  Different answers
+11  What if an employee moves states?          4 of 4    0      No good answer     Same answer   <-- different
+12  Can one person have two pay rates?         3 of 3    1      No good answer     Same answer   <-- different
+
+Questions found on calls: 103 of 120
+Placed under the wrong question: 7
+Status right: 8 of 12
+Entries that are not in the key: none
+
+
+After batch 2
+
+#   Question in the key                        Found     Extra  Expected           Tool said
+1   How much does it cost?                     32 of 39  0      Up to date         Up to date
+2   How long does setup take?                  21 of 30  4      Some reps differ   Some reps differ
+3   Can I switch partway through the year?     6 of 18   0      Some reps differ   Different answers   <-- different
+4   Do you file my payroll taxes?              14 of 16  0      Up to date         Up to date
+5   Does it work with QuickBooks?              12 of 14  0      Up to date         Up to date
+6   Is there a contract?                       12 of 13  2      Up to date         Up to date
+7   How fast do employees get paid?            12 of 14  0      May have changed   May have changed
+8   Can I pay contractors too?                 6 of 10   0      Up to date         Up to date
+9   Who pays if there's a tax mistake?         9 of 9    0      Some reps differ   Some reps differ
+10  When can I reach support?                  7 of 7    1      Some reps differ   May have changed   <-- different
+11  What if an employee moves states?          6 of 6    0      Reps still unsure  Reps still unsure
+12  Can one person have two pay rates?         4 of 4    1      Reps still unsure  Reps still unsure
+
+Questions found on calls: 141 of 180
+Placed under the wrong question: 8
+Status right: 10 of 12
+Entries that are not in the key: Whether the company can send a proposal, What does it cost?, How long does setup take?, When do employees get paid?

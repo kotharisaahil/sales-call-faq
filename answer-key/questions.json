@@ -1,0 +1,98 @@
+{
+ "1": {
+  "question": "How much does it cost?",
+  "after_batch_1": "Same answer",
+  "after_batch_2": "Up to date",
+  "approved": "$45 a month plus $7 for each employee.",
+  "owner": "Head of sales",
+  "words": "\\b(cost|costs|price|pricing|charge|how much)\\b"
+ },
+ "2": {
+  "question": "How long does setup take?",
+  "after_batch_1": "Different answers",
+  "after_batch_2": "Some reps differ",
+  "approved": "Two weeks for a new customer. Four weeks if you're switching from another provider partway through the year, because we add your past pay records.",
+  "owner": "Onboarding lead",
+  "words": "how long|how soon|how quickly|set ?up|start|timeline|live|onboard"
+ },
+ "3": {
+  "question": "Can I switch partway through the year?",
+  "after_batch_1": "Different answers",
+  "after_batch_2": "Some reps differ",
+  "approved": "Yes, you can switch in any month. We carry over what you've already paid this year.",
+  "owner": "Onboarding lead",
+  "words": "switch|move over|partway|middle of the year|new year|january|current provider|this month|in november"
+ },
+ "4": {
+  "question": "Do you file my payroll taxes?",
+  "after_batch_1": "Same answer",
+  "after_batch_2": "Up to date",
+  "approved": "Yes. We file your federal and state payroll taxes in all 50 states.",
+  "owner": "Payroll tax lead",
+  "words": "^(?!.*(mistake|wrong|error|penalt|late|liab|responsib|another state|new state|moves|relocat)).*(fil(e|ing)|tax)"
+ },
+ "5": {
+  "question": "Does it work with QuickBooks?",
+  "after_batch_1": "Same answer",
+  "after_batch_2": "Up to date",
+  "approved": "Yes, it connects to QuickBooks Online. It doesn't work with QuickBooks Desktop.",
+  "owner": "Onboarding lead",
+  "words": "quickbooks|accounting|sync|integrat"
+ },
+ "6": {
+  "question": "Is there a contract?",
+  "after_batch_1": "Same answer",
+  "after_batch_2": "Up to date",
+  "approved": "No. You pay month to month and there's no cancellation fee.",
+  "owner": "Head of sales",
+  "words": "contract|cancel|commit|lock|leave|term|sign|quit"
+ },
+ "7": {
+  "question": "How fast do employees get paid?",
+  "after_batch_1": "Same answer",
+  "after_batch_2": "May have changed",
+  "approved": "Two business days. Next-day pay is available to every customer.",
+  "owner": "Support lead",
+  "words": "\\bpaid\\b|payday|payout|next-day|same day|pay speed|get their money"
+ },
+ "8": {
+  "question": "Can I pay contractors too?",
+  "after_batch_1": "Same answer",
+  "after_batch_2": "Up to date",
+  "approved": "Yes. It's $7 for each contractor, only in months when you pay them.",
+  "owner": "Head of sales",
+  "words": "contractor|freelanc|subcontract|seasonal"
+ },
+ "9": {
+  "question": "Who pays if there's a tax mistake?",
+  "after_batch_1": "Different answers",
+  "after_batch_2": "Some reps differ",
+  "approved": "We pay the penalty if we made the mistake. If the details you gave us were wrong, you pay it.",
+  "owner": "Payroll tax lead",
+  "words": "mistake|wrong|error|penalt|fine|responsib|liab|late|incorrect"
+ },
+ "10": {
+  "question": "When can I reach support?",
+  "after_batch_1": "Different answers",
+  "after_batch_2": "Some reps differ",
+  "approved": "Phone and chat, Monday to Friday, 8 a.m. to 8 p.m. Eastern.",
+  "owner": "Support lead",
+  "words": "support|help|reach|contact|call|phone|stuck|hours"
+ },
+ "11": {
+  "question": "What if an employee moves states?",
+  "after_batch_1": "No good answer",
+  "after_batch_2": "Reps still unsure",
+  "approved": "Tell us before the move. You register with the new state, we send you the steps, and we start filing there once you have your account number.",
+  "owner": "Payroll tax lead",
+  "words": "another state|new state|relocat|different state|both states|in vermont"
+ },
+ "12": {
+  "question": "Can one person have two pay rates?",
+  "after_batch_1": "No good answer",
+  "after_batch_2": "Reps still unsure",
+  "approved": "Yes. Add both rates to the employee's profile, then choose the rate for each shift when you run payroll.",
+  "owner": "Onboarding lead",
+  "words": "rate|two different|roles"
+ }
+}

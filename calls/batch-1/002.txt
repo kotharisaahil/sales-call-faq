@@ -1,0 +1,19 @@
+Call: 002
+Date: 2026-10-08
+Rep: Luis
+Customer: Renee, office manager at a landscaping company, 14 employees
+
+Luis: Hi Renee, it's Luis from Larkfield. Is now still good?
+Renee: Yes, but I've only got about ten minutes. We're with another payroll company now and they keep getting things wrong.
+Luis: Sorry to hear that. What kind of things?
+Renee: Wrong hours, mostly. I want out. What I need to know is whether we can move now or if we're stuck until the new year.
+Luis: I'd wait until January, to be honest. It's cleaner to start with a fresh year.
+Renee: Really? That's three more months of this.
+Luis: I know. But you'd want to start getting ready before that anyway, because it takes about four weeks to get everybody set up.
+Renee: Four weeks for everybody, or just for a company our size?
+Luis: Everybody. That's just how long it takes.
+Renee: Hmm. Okay. We also bring in a few guys in spring who aren't employees, they're on 1099s. Can those go through you?
+Luis: Yes, contractors are fine. It's seven dollars each, and only for the months you pay them.
+Renee: Good, that's one thing that's easier. Let me talk to my boss about the January part.
+Luis: Of course. Should I call you next week?
+Renee: Sure, Wednesday.

@@ -1,0 +1,103 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 1648,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 748,
+  "output_tokens_details": {
+   "reasoning_tokens": 574
+  },
+  "total_tokens": 2396
+ },
+ "reply": {
+  "items": [
+   {
+    "item": 1,
+    "heading": 8
+   },
+   {
+    "item": 2,
+    "heading": 1
+   },
+   {
+    "item": 3,
+    "heading": 4
+   },
+   {
+    "item": 4,
+    "heading": 2
+   },
+   {
+    "item": 5,
+    "heading": 7
+   },
+   {
+    "item": 6,
+    "heading": 10
+   },
+   {
+    "item": 7,
+    "heading": 8
+   },
+   {
+    "item": 8,
+    "heading": 5
+   },
+   {
+    "item": 9,
+    "heading": 9
+   },
+   {
+    "item": 10,
+    "heading": 1
+   },
+   {
+    "item": 11,
+    "heading": 4
+   },
+   {
+    "item": 12,
+    "heading": 8
+   },
+   {
+    "item": 13,
+    "heading": 3
+   },
+   {
+    "item": 14,
+    "heading": 5
+   },
+   {
+    "item": 15,
+    "heading": 1
+   },
+   {
+    "item": 16,
+    "heading": 7
+   },
+   {
+    "item": 17,
+    "heading": 2
+   },
+   {
+    "item": 18,
+    "heading": 9
+   },
+   {
+    "item": 19,
+    "heading": 4
+   },
+   {
+    "item": 20,
+    "heading": 8
+   }
+  ]
+ }
+}

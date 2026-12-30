@@ -1,0 +1,13 @@
+Call: 016
+Date: 2026-11-04
+Rep: Mina
+Customer: Hugo, parent of a 17-year-old
+
+Mina: Hello Hugo.
+Hugo: Hi. He's doing calculus, so I need somebody who really knows it. What have your tutors studied?
+Mina: Math. They all have a degree in it, and they've been background checked as well.
+Hugo: Good. What are you charging these days?
+Mina: Thirty-eight a lesson.
+Hugo: And he works weekends, so plans change. Can we drop one on the day?
+Mina: Yes, that's no problem. There's no charge if you cancel, whenever it is.
+Hugo: Easy. I'll get him to pick a time.

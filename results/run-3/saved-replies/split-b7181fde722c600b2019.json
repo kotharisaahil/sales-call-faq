@@ -1,0 +1,39 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 302,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 968,
+  "output_tokens_details": {
+   "reasoning_tokens": 887
+  },
+  "total_tokens": 1270
+ },
+ "reply": {
+  "headings": [
+   {
+    "question": "When is support available on weekends?",
+    "topic": "Pay and support"
+   },
+   {
+    "question": "When can I reach support if payroll goes wrong?",
+    "topic": "Pay and support"
+   },
+   {
+    "question": "Is customer support available any time?",
+    "topic": "Pay and support"
+   },
+   {
+    "question": "What are the support hours?",
+    "topic": "Pay and support"
+   }
+  ]
+ }
+}

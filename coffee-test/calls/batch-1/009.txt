@@ -1,0 +1,13 @@
+Call: 009
+Date: 2026-10-09
+Rep: Tess
+Customer: Marge, administrator at a church office, 1 machine
+
+Tess: Hello Marge.
+Marge: Hello dear. We get our coffee donated, already roasted. Can we put that in?
+Tess: If it's whole beans, yes. It grinds them itself.
+Marge: It is, big bags of it. And how long until it arrives?
+Tess: Ten business days from signing.
+Marge: Lovely. The bake sale is on the thirtieth.
+Tess: You'll have it by then if you sign this week.
+Marge: I'll ask the committee on Sunday.

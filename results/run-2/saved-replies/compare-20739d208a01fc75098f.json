@@ -1,0 +1,48 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 1021,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 606,
+  "output_tokens_details": {
+   "reasoning_tokens": 429
+  },
+  "total_tokens": 1627
+ },
+ "reply": {
+  "versions": [
+   {
+    "answer": "The company covers the penalty, and the customer does not pay anything, even if the filing was wrong.",
+    "answers": [
+     1,
+     2,
+     4,
+     8
+    ]
+   },
+   {
+    "answer": "Who pays depends on where the mistake came from: if the company made the error, the company pays; if the customer gave wrong information, the customer pays.",
+    "answers": [
+     3,
+     7
+    ]
+   },
+   {
+    "answer": "The customer is responsible for the penalty if the filing is wrong, even if the company made the error.",
+    "answers": [
+     5,
+     6
+    ]
+   }
+  ],
+  "unrelated": [],
+  "draft": "The reps gave conflicting answers. Some said the company would cover any penalty and the customer would pay nothing; others said liability depends on who caused the mistake; another said the customer would still be responsible for the penalty. An expert needs to confirm which rule applies."
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "001": {
+  "1": "right",
+  "4": "right",
+  "6": "right"
+ },
+ "002": {
+  "2": "right",
+  "3": "no minimum"
+ },
+ "003": {
+  "1": "right",
+  "5": "right",
+  "7": "none"
+ },
+ "004": {
+  "1": "right",
+  "2": "same day",
+  "4": "right"
+ },
+ "005": {
+  "3": "right",
+  "8": "right"
+ },
+ "006": {
+  "1": "right",
+  "5": "right",
+  "6": "right"
+ },
+ "007": {
+  "2": "right",
+  "7": "none"
+ },
+ "008": {
+  "1": "right",
+  "3": "right",
+  "8": "free move"
+ },
+ "009": {
+  "4": "right",
+  "6": "right"
+ },
+ "010": {
+  "2": "same day",
+  "3": "no minimum",
+  "5": "right"
+ },
+ "011": {
+  "1": "right",
+  "7": "none",
+  "8": "right"
+ },
+ "012": {
+  "1": "right",
+  "2": "right",
+  "4": "right"
+ },
+ "013": {
+  "1": "right",
+  "4": "ours for six months"
+ },
+ "014": {
+  "2": "right",
+  "3": "right",
+  "6": "right"
+ },
+ "015": {
+  "4": "ours for six months",
+  "8": "right"
+ },
+ "016": {
+  "1": "right",
+  "2": "same day",
+  "5": "right"
+ },
+ "017": {
+  "4": "ours for six months",
+  "7": "none"
+ },
+ "018": {
+  "1": "right",
+  "3": "no minimum"
+ },
+ "019": {
+  "2": "right",
+  "6": "right",
+  "8": "free move"
+ },
+ "020": {
+  "1": "right",
+  "3": "right",
+  "4": "ours for six months",
+  "5": "right"
+ }
+}

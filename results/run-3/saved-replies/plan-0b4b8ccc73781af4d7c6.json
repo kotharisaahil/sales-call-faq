@@ -1,0 +1,35 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 376,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 551,
+  "output_tokens_details": {
+   "reasoning_tokens": 484
+  },
+  "total_tokens": 927
+ },
+ "reply": {
+  "headings": [
+   {
+    "question": "Are your beans any good?",
+    "topic": "Drinks and water"
+   },
+   {
+    "question": "Does the moving price cover both machines?",
+    "topic": "Price and terms"
+   },
+   {
+    "question": "What happens if a machine breaks during the move?",
+    "topic": "Delivery and moving"
+   }
+  ]
+ }
+}

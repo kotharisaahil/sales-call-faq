@@ -1,0 +1,55 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 710,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 494,
+  "output_tokens_details": {
+   "reasoning_tokens": 346
+  },
+  "total_tokens": 1204
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Whether one person can have two different pay rates",
+    "question_line": 2,
+    "answered": false,
+    "answer_lines": [],
+    "said": ""
+   },
+   {
+    "question": "How monthly payment works for a contractor",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "A contractor is fine, and it is seven dollars for any month you pay him."
+   },
+   {
+    "question": "The monthly price for the other one",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "It is two hundred and twenty a month."
+   },
+   {
+    "question": "How the bar setup works",
+    "question_line": 10,
+    "answered": false,
+    "answer_lines": [],
+    "said": ""
+   }
+  ]
+ }
+}

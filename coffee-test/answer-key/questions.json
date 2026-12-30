@@ -1,0 +1,66 @@
+{
+ "1": {
+  "question": "How much does it cost?",
+  "after_batch_1": "Same answer",
+  "after_batch_2": "Up to date",
+  "approved": "$120 a month for each machine. Servicing is included.",
+  "owner": "Head of sales",
+  "words": "\\b(cost|costs|price|pricing|charge|how much)\\b"
+ },
+ "2": {
+  "question": "How fast do you fix a broken machine?",
+  "after_batch_1": "Different answers",
+  "after_batch_2": "Some reps differ",
+  "approved": "A technician comes the next business day.",
+  "owner": "Service lead",
+  "words": "break|broken|repair|fixed|technician|stops working|fails|servic"
+ },
+ "3": {
+  "question": "Is there a minimum term?",
+  "after_batch_1": "Different answers",
+  "after_batch_2": "Some reps differ",
+  "approved": "Yes, 12 months. After that you pay month by month and can stop with 30 days' notice.",
+  "owner": "Head of sales",
+  "words": "contract|commit|term|minimum|agreement|locked|tied|lease"
+ },
+ "4": {
+  "question": "Can we use our own beans?",
+  "after_batch_1": "Same answer",
+  "after_batch_2": "May have changed",
+  "approved": "Yes, any whole beans work.",
+  "owner": "Product lead",
+  "words": "\\bbeans?\\b|own coffee|roast|supplier"
+ },
+ "5": {
+  "question": "Does it need a water line?",
+  "after_batch_1": "Same answer",
+  "after_batch_2": "Up to date",
+  "approved": "No. It has a tank you fill by hand. It can also be connected to a water line if you have one nearby.",
+  "owner": "Product lead",
+  "words": "water|plumb|tap|tank"
+ },
+ "6": {
+  "question": "How long does delivery take?",
+  "after_batch_1": "Same answer",
+  "after_batch_2": "Up to date",
+  "approved": "Ten business days from when you sign.",
+  "owner": "Operations lead",
+  "words": "deliver|arriv|installed|how soon"
+ },
+ "7": {
+  "question": "Can it make drinks with oat milk?",
+  "after_batch_1": "No good answer",
+  "after_batch_2": "Reps still unsure",
+  "approved": "Yes, in the milk container. Rinse the container at the end of each day, because oat milk leaves more residue.",
+  "owner": "Product lead",
+  "words": "oat|milk"
+ },
+ "8": {
+  "question": "What happens if we move offices?",
+  "after_batch_1": "Different answers",
+  "after_batch_2": "Some reps differ",
+  "approved": "We move the machine for you for $150.",
+  "owner": "Operations lead",
+  "words": "\\bmov(e|ed|ing)\\b|relocat|another office|building"
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 699,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 234,
+  "output_tokens_details": {
+   "reasoning_tokens": 58
+  },
+  "total_tokens": 933
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "How soon can the machine be installed after signing?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "It takes ten business days after you sign."
+   },
+   {
+    "question": "What is the monthly price for two machines?",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "Two machines would be two hundred and forty a month."
+   },
+   {
+    "question": "Does the machine need a plumber to install or use it?",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "No, it runs from a tank and you just top it up."
+   },
+   {
+    "question": "Does the company provide cups?",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "They don't provide cups, so you'd need your own."
+   }
+  ]
+ }
+}

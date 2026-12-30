@@ -1,0 +1,33 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 550,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 233,
+  "output_tokens_details": {
+   "reasoning_tokens": 152
+  },
+  "total_tokens": 783
+ },
+ "reply": {
+  "versions": [
+   {
+    "answer": "Yes. The reps say you get a refund for whatever lessons you haven\u2019t used, including the remaining lessons if you stop partway through a package.",
+    "answers": [
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "unrelated": [],
+  "draft": "Yes \u2014 unused lessons are refunded. The reps said they\u2019d pay back whatever you haven\u2019t used."
+ }
+}

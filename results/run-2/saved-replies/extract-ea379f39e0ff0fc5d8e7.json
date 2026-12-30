@@ -1,0 +1,59 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 696,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 287,
+  "output_tokens_details": {
+   "reasoning_tokens": 124
+  },
+  "total_tokens": 983
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Whether it is a bad time of year to switch providers",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "Any month is fine."
+   },
+   {
+    "question": "Whether the service handles state tax filings",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "They handle state filings and federal filings."
+   },
+   {
+    "question": "What happens if a filing is missed",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "They pay for a missed filing unless it was caused by something the customer entered wrong."
+   },
+   {
+    "question": "Whether it connects with QuickBooks Online",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "It connects with QuickBooks Online."
+   }
+  ]
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 718,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 334,
+  "output_tokens_details": {
+   "reasoning_tokens": 169
+  },
+  "total_tokens": 1052
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Whether subcontractors can use the same payroll system as regular employees",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "Subcontractors can use the same system, and it costs $7 for each one only in months when they are actually paid."
+   },
+   {
+    "question": "How quickly the company can get payroll set up and move off paper checks",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "They said setup takes about two weeks."
+   },
+   {
+    "question": "What happens if the customer wants to leave after trying the service",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "There is no contract, and the customer can leave at any time while paying month by month."
+   }
+  ]
+ }
+}

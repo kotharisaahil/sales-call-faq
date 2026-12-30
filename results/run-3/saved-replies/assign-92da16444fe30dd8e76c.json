@@ -1,0 +1,79 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 952,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 724,
+  "output_tokens_details": {
+   "reasoning_tokens": 598
+  },
+  "total_tokens": 1676
+ },
+ "reply": {
+  "items": [
+   {
+    "item": 1,
+    "heading": 1
+   },
+   {
+    "item": 2,
+    "heading": 2
+   },
+   {
+    "item": 3,
+    "heading": 8
+   },
+   {
+    "item": 4,
+    "heading": 4
+   },
+   {
+    "item": 5,
+    "heading": 7
+   },
+   {
+    "item": 6,
+    "heading": 2
+   },
+   {
+    "item": 7,
+    "heading": 12
+   },
+   {
+    "item": 8,
+    "heading": 1
+   },
+   {
+    "item": 9,
+    "heading": 9
+   },
+   {
+    "item": 10,
+    "heading": 5
+   },
+   {
+    "item": 11,
+    "heading": 8
+   },
+   {
+    "item": 12,
+    "heading": 1
+   },
+   {
+    "item": 13,
+    "heading": 12
+   },
+   {
+    "item": 14,
+    "heading": 11
+   }
+  ]
+ }
+}

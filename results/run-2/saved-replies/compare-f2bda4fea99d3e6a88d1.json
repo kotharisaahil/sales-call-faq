@@ -1,0 +1,75 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 2335,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 6932,
+  "output_tokens_details": {
+   "reasoning_tokens": 6702
+  },
+  "total_tokens": 9267
+ },
+ "reply": {
+  "versions": [
+   {
+    "answer": "Setup usually takes about two weeks.",
+    "answers": [
+     1,
+     3,
+     5,
+     8,
+     12,
+     13,
+     17,
+     18,
+     23
+    ]
+   },
+   {
+    "answer": "Setup takes four weeks.",
+    "answers": [
+     7,
+     11,
+     15,
+     20,
+     24
+    ]
+   },
+   {
+    "answer": "You can start or switch in any month.",
+    "answers": [
+     4,
+     6,
+     14,
+     16,
+     21,
+     22
+    ]
+   },
+   {
+    "answer": "Wait until January / the new year.",
+    "answers": [
+     2,
+     10,
+     19,
+     25
+    ]
+   },
+   {
+    "answer": "They'll email a short list of what they need.",
+    "answers": [
+     9
+    ]
+   }
+  ],
+  "unrelated": [],
+  "draft": "The reps did not all give the same guidance. Some said setup is usually about two weeks, others said it takes four weeks, and a separate group said you can start in any month. Another group advised waiting until January or the new year. One rep said they\u2019d email a short list of what they need. The main thing for an expert to settle is whether customers can start now or should wait until January, and whether the normal setup time is two weeks or four."
+ }
+}

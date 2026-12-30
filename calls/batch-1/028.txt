@@ -1,0 +1,15 @@
+Call: 028
+Date: 2026-10-20
+Rep: Elena
+Customer: Pete, manager at an event staffing company, 35 employees
+
+Elena: Hi Pete. Thirty-five people, is that right?
+Pete: Thirty-five on payroll and a pile of freelancers.
+Elena: The freelancers are easy. Seven dollars for each one, only when you pay them.
+Pete: Good. Here's my headache. Somebody might be a server on Friday at eighteen an hour and a team lead on Saturday at twenty-five. Does your system know what to do with that?
+Elena: You could maybe add them twice? I'm honestly not sure that's the right way.
+Pete: Twice sounds like trouble at tax time.
+Elena: It might be. Let me look into it.
+Pete: Please. What's the cost for the thirty-five?
+Elena: Two hundred and ninety a month.
+Pete: Okay. The two rates thing decides it for me.

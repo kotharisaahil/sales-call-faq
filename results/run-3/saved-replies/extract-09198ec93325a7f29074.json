@@ -1,0 +1,57 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 739,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 259,
+  "output_tokens_details": {
+   "reasoning_tokens": 95
+  },
+  "total_tokens": 998
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Who needs to handle the state move paperwork or setup?",
+    "question_line": 2,
+    "answered": false,
+    "answer_lines": [],
+    "said": ""
+   },
+   {
+    "question": "Can the move happen now instead of waiting until January?",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "The rep said moving now is completely fine, and any month works."
+   },
+   {
+    "question": "How long would the move take?",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "The rep said it would take two weeks."
+   },
+   {
+    "question": "Does it connect with QuickBooks Online?",
+    "question_line": 10,
+    "answered": true,
+    "answer_lines": [
+     11
+    ],
+    "said": "The rep said it connects with QuickBooks Online."
+   }
+  ]
+ }
+}

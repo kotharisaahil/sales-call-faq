@@ -1,0 +1,12 @@
+Call: 005
+Date: 2026-10-07
+Rep: Nadia
+Customer: Ed, director of a charity, 1 machine
+
+Nadia: Hi Ed. You had some questions about the agreement?
+Ed: Yes. Our lease here runs out in the spring, so I'm nervous about signing anything. What's the shortest I can take it for?
+Nadia: Twelve months. After that it rolls month by month and you'd give us thirty days' notice.
+Ed: Hm. So if we change buildings in the spring, what happens to the machine?
+Nadia: We'd move it for you. There's a charge of a hundred and fifty dollars for that.
+Ed: That's not bad. Better than me carrying it.
+Nadia: Please don't carry it.

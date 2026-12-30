@@ -1,0 +1,59 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 714,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 221,
+  "output_tokens_details": {
+   "reasoning_tokens": 42
+  },
+  "total_tokens": 935
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "What is the monthly price?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "It costs one fifteen a month for ten people."
+   },
+   {
+    "question": "How long does it take to switch it on?",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "It takes two weeks to switch it on."
+   },
+   {
+    "question": "When do people get paid after a run?",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "People are paid two business days later, or one business day later if you use next-day pay."
+   },
+   {
+    "question": "Does next-day pay cost more or require qualification?",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "It does neither, and all customers can use it."
+   }
+  ]
+ }
+}

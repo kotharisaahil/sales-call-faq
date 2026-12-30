@@ -1,0 +1,14 @@
+{
+ "Price and refunds": {
+  "owner": "Head of sales",
+  "covers": "What lessons cost, the first lesson offer, and getting money back"
+ },
+ "Tutors and lessons": {
+  "owner": "Head of teaching",
+  "covers": "Who the tutors are, which tutor a child gets, and what happens in a lesson"
+ },
+ "Booking": {
+  "owner": "Scheduling lead",
+  "covers": "When lessons can start, and changing or cancelling a booked lesson"
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 344,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 104,
+  "output_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "total_tokens": 448
+ },
+ "reply": {
+  "versions": [
+   {
+    "answer": "Yes. We file federal and state payroll taxes in all fifty.",
+    "answers": [
+     1
+    ]
+   },
+   {
+    "answer": "Two weeks, give or take.",
+    "answers": [
+     2
+    ]
+   }
+  ],
+  "draft": "The reps only said that they file federal and state payroll taxes in all 50 states, and one rep said setup takes about two weeks. They did not say whether you need to do anything about taxes if you switch or if records are wrong, so an expert should confirm that."
+ }
+}

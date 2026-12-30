@@ -1,0 +1,15 @@
+Call: 060
+Date: 2026-11-06
+Rep: Dana
+Customer: Al, owner of a lumber yard, 27 employees
+
+Dana: Hi Al. Thanks for calling back.
+Al: Sure. We're with another outfit and I want to move. Is this a dumb time of year for it?
+Dana: No, any month is fine.
+Al: They missed a state filing on me. Do you do the state ones?
+Dana: We do, and the federal ones.
+Al: And if you miss one?
+Dana: Then we pay for it. If it's because of something you entered wrong, that'd be on your side.
+Al: Fair. My bookkeeper's on QuickBooks Online.
+Dana: That connects.
+Al: Okay then. Send me what you need and I'll get her on it.

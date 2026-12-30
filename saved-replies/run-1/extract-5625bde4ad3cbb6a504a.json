@@ -1,0 +1,57 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 682,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 291,
+  "output_tokens_details": {
+   "reasoning_tokens": 138
+  },
+  "total_tokens": 973
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Whether the tutors are vetted and checked",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "They've all passed a background check, and they've all got a math degree."
+   },
+   {
+    "question": "What happens to unused sessions if fewer are needed",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "They'd refund you for the other four."
+   },
+   {
+    "question": "Whether the lessons can be used on a tablet",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "A tablet's fine."
+   },
+   {
+    "question": "How the website works",
+    "question_line": 8,
+    "answered": false,
+    "answer_lines": [],
+    "said": ""
+   }
+  ]
+ }
+}

@@ -1,0 +1,16 @@
+Call: 029
+Date: 2026-10-20
+Rep: Priya
+Customer: Grace, owner of a day spa, 10 employees
+
+Priya: Hi Grace, good to talk to you.
+Grace: You too. I've got ten minutes between clients. Cost?
+Priya: One fifteen a month for ten people.
+Grace: Okay. How long to switch it on?
+Priya: Two weeks.
+Grace: And once it's on, do people get paid the same day I run it?
+Priya: Not the same day. It's two business days, or one if you use next-day pay.
+Grace: Does next-day cost more, or do I need to qualify?
+Priya: Neither. All our customers can use it.
+Grace: Great. That was eight minutes.
+Priya: I aim to please.

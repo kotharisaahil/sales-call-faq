@@ -1,0 +1,41 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 612,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 94,
+  "output_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "total_tokens": 706
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Whether the product can sync with accounting software automatically",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "It works with QuickBooks Online."
+   },
+   {
+    "question": "Whether they must commit for a full year",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "It's month to month, they can stop whenever they want, and there is no fee."
+   }
+  ]
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 657,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 153,
+  "output_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "total_tokens": 810
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "What do you charge?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "It costs $45 a month plus $7 per person; with 7 people, that totals $94."
+   },
+   {
+    "question": "How long is the signup commitment?",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "It's month to month, and if you leave there is no fee."
+   },
+   {
+    "question": "Do you file the taxes, or do I still have to do that?",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "They handle federal and state tax filing every quarter, and you don't have to do it."
+   }
+  ]
+ }
+}

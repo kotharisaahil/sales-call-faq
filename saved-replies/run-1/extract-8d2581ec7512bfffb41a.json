@@ -1,0 +1,50 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 728,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 220,
+  "output_tokens_details": {
+   "reasoning_tokens": 88
+  },
+  "total_tokens": 948
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Whether moving over in October is a bad time",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "October's fine, and you can move over in any month."
+   },
+   {
+    "question": "Whether payroll goes into QuickBooks Online",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "Payroll goes straight into QuickBooks Online."
+   },
+   {
+    "question": "How the account works during a summer shutdown",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "You can pause your account and start it again when you're back."
+   }
+  ]
+ }
+}

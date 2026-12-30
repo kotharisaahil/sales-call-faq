@@ -1,0 +1,48 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 671,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 185,
+  "output_tokens_details": {
+   "reasoning_tokens": 43
+  },
+  "total_tokens": 856
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "What is the monthly price for the machine?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "It costs a hundred and twenty a month."
+   },
+   {
+    "question": "Does the machine need a tap nearby to work?",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "It does not need a tap nearby because it has an internal tank you fill with a jug, though it can be connected to a tap if one is available."
+   },
+   {
+    "question": "Will the machine froth oat milk?",
+    "question_line": 6,
+    "answered": false,
+    "answer_lines": [],
+    "said": ""
+   }
+  ]
+ }
+}

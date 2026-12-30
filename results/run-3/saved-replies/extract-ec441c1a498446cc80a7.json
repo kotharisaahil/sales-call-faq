@@ -1,0 +1,50 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 686,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 313,
+  "output_tokens_details": {
+   "reasoning_tokens": 184
+  },
+  "total_tokens": 999
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Whether the customer can start this month",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "The rep said to wait until January because it is a lot simpler."
+   },
+   {
+    "question": "How long the switch takes after the customer says to go ahead",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "It takes four weeks."
+   },
+   {
+    "question": "Whether the customer has to sign a yearly contract",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "No, it is month to month."
+   }
+  ]
+ }
+}

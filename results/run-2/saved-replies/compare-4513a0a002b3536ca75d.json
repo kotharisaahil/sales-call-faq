@@ -1,0 +1,38 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 958,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 6155,
+  "output_tokens_details": {
+   "reasoning_tokens": 6038
+  },
+  "total_tokens": 7113
+ },
+ "reply": {
+  "versions": [
+   {
+    "answer": "Setup takes two weeks if you\u2019re starting fresh or have no history; it takes four weeks if you\u2019re bringing over payroll records or already have payroll this year. One rep also just said four weeks once you say go.",
+    "answers": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  ],
+  "unrelated": [],
+  "draft": "Setup is two weeks for a fresh start and four weeks when payroll records are being brought over; one rep summarized it simply as four weeks once you say go."
+ }
+}

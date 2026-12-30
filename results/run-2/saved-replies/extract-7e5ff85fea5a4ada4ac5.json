@@ -1,0 +1,51 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 728,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 256,
+  "output_tokens_details": {
+   "reasoning_tokens": 80
+  },
+  "total_tokens": 984
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "What is the pricing?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "The plan has a base fee of forty-five a month plus seven per employee, and twelve people comes to one twenty-nine."
+   },
+   {
+    "question": "How long does setup take before the system can go live?",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "It is normally ready in two weeks after you send in your details."
+   },
+   {
+    "question": "How long does it take for staff to receive their money, and is next-day payout available?",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7,
+     9
+    ],
+    "said": "Standard payout takes two business days, and next-day payout is available to all customers and can be turned on from the start."
+   }
+  ]
+ }
+}

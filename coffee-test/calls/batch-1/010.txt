@@ -1,0 +1,13 @@
+Call: 010
+Date: 2026-10-09
+Rep: Oscar
+Customer: Vince, manager of a car dealership, 2 machines
+
+Oscar: Hi Vince.
+Vince: Hey. I want these in the showroom, right in the middle. There's no plumbing out there.
+Oscar: You don't need any. It's got its own water tank.
+Vince: Good. I don't like contracts. Do you make me sign for a year?
+Oscar: No, nothing like that. Stop when you like.
+Vince: My kind of deal. Last thing. Saturday's my big day. If it dies on me, how fast is your guy here?
+Oscar: Same day.
+Vince: Done. Send it over.

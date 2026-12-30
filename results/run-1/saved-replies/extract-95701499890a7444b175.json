@@ -1,0 +1,41 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 596,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 113,
+  "output_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "total_tokens": 709
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "How much does it cost, how long does it take, and does it connect to QuickBooks Online?",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "It costs a hundred and twenty-two a month, takes two weeks, and yes, it connects to QuickBooks Online."
+   },
+   {
+    "question": "Two weeks from today?",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "The two weeks start from when you send your details."
+   }
+  ]
+ }
+}

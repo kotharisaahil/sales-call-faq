@@ -1,0 +1,17 @@
+Call: 044
+Date: 2026-11-02
+Rep: Priya
+Customer: Gus, owner of a garage door company, 12 employees
+
+Priya: Hi Gus, it's Priya.
+Gus: Hey. Is there a contract?
+Priya: No contract. You pay monthly and you can stop without a fee.
+Gus: Good, that's how I run my own business. Twelve guys, what's that?
+Priya: A hundred and twenty-nine a month.
+Gus: I promised them faster pay. How fast is it?
+Priya: Two business days. We do have next-day, but only once you've been a customer for three months.
+Gus: Your website says everybody gets it.
+Priya: That changed this month. The website needs to catch up.
+Gus: Huh. Okay. Two days is still better than now.
+Priya: What is it now?
+Gus: Whenever I remember.

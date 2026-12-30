@@ -1,0 +1,43 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 604,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 331,
+  "output_tokens_details": {
+   "reasoning_tokens": 162
+  },
+  "total_tokens": 935
+ },
+ "reply": {
+  "answers": [
+   {
+    "answer": 1,
+    "reason": "Says cancellation is free up to 24 hours before and chargeable after that, which matches the approved policy.",
+    "conflicts": false
+   },
+   {
+    "answer": 2,
+    "reason": "Says there is no charge no matter when you cancel, including on the day, which conflicts with the approved policy that cancellations after 24 hours are paid.",
+    "conflicts": true
+   },
+   {
+    "answer": 3,
+    "reason": "Says you can reschedule for free up to a day before and pay after that, which matches the approved policy.",
+    "conflicts": false
+   },
+   {
+    "answer": 4,
+    "reason": "Says you can cancel right up until the lesson starts without paying, which conflicts with the approved policy that you pay if you cancel within 24 hours.",
+    "conflicts": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 450,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 371,
+  "output_tokens_details": {
+   "reasoning_tokens": 253
+  },
+  "total_tokens": 821
+ },
+ "reply": {
+  "versions": [
+   {
+    "answer": "The rep said you might have to register in the employee\u2019s new state, or they may handle it, and that they file federal and state payroll taxes in all 50 states.",
+    "answers": [
+     1
+    ]
+   }
+  ],
+  "unrelated": [],
+  "draft": "If an employee moves to another state, the rep said you may need to register there, though they also suggested they might handle that themselves. They said they file federal and state payroll taxes in all 50 states. An expert should confirm who is responsible for new-state registration."
+ }
+}

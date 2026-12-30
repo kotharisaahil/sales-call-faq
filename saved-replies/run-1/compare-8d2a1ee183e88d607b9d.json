@@ -1,0 +1,47 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 1406,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 519,
+  "output_tokens_details": {
+   "reasoning_tokens": 365
+  },
+  "total_tokens": 1925
+ },
+ "reply": {
+  "versions": [
+   {
+    "answer": "You can switch providers any month. Some reps said they bring over your totals so tax forms come out right, and they may need your records from the current provider.",
+    "answers": [
+     2,
+     3,
+     5,
+     6,
+     7,
+     9,
+     10,
+     12
+    ]
+   },
+   {
+    "answer": "Wait until January or the new year. Those reps said it\u2019s cleaner and avoids splitting the year between two systems.",
+    "answers": [
+     1,
+     4,
+     8,
+     11
+    ]
+   }
+  ],
+  "unrelated": [],
+  "draft": "The reps gave conflicting answers: some said you can switch in any month, while others said to wait until January or the new year. An expert needs to confirm whether switching is allowed any month or only at year-end."
+ }
+}

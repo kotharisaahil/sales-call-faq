@@ -1,0 +1,15 @@
+Call: 037
+Date: 2026-10-26
+Rep: Marcus
+Customer: Abby, owner of a yoga studio, 5 employees
+
+Marcus: Hi Abby. How many teachers do you have?
+Abby: Five employees, and about ten teachers who are contractors. How would that work?
+Marcus: The ten are seven dollars each, in months when they teach and get paid. If someone takes a month off, you don't pay for them.
+Abby: And the five?
+Marcus: Eighty a month in total. That's the forty-five base with seven each.
+Abby: Okay. How soon?
+Marcus: Two weeks.
+Abby: And I'm not signing my life away?
+Marcus: No contract. You can leave any month without a fee.
+Abby: Very zen. Let's do it.

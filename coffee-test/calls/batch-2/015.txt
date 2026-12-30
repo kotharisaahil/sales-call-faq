@@ -1,0 +1,13 @@
+Call: 015
+Date: 2026-11-03
+Rep: Oscar
+Customer: Priti, operations lead at a biotech, 2 machines
+
+Oscar: Hi Priti, good to meet you.
+Priti: You too. Two things. We get beans from a friend's roastery. Any issue there?
+Oscar: For the first six months you'd need to use ours. Then you can switch to your friend's.
+Priti: Hm, okay. She'll survive. And we're moving labs in March.
+Oscar: We can move the machines for you. It's a hundred and fifty dollars.
+Priti: For both?
+Oscar: I'd need to confirm that part.
+Priti: Please do.

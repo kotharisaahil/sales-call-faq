@@ -1,0 +1,15 @@
+Call: 032
+Date: 2026-10-22
+Rep: Marcus
+Customer: Colin, co-founder of a software consultancy, 8 employees
+
+Marcus: Hi Colin. What's the situation?
+Colin: Eight employees, three contractors. One of the employees just told me she's been living in Vermont since August. We're in New York.
+Marcus: Ah.
+Colin: Yes, ah. What am I supposed to do?
+Marcus: That one's above my pay grade. You may want to ask your accountant.
+Colin: She told me to ask you.
+Marcus: Ha. Okay, I'll see if anyone here can help.
+Colin: Thanks. What would the eight cost?
+Marcus: A hundred and one a month. The contractors are seven each on top, only in months you pay them.
+Colin: That's fine. It's Vermont I'm worried about.

@@ -1,0 +1,13 @@
+Call: 014
+Date: 2026-11-03
+Rep: Tess
+Customer: Frank, site manager at a construction company, 1 machine
+
+Tess: Hi Frank.
+Frank: Hi. It's for a site office, so it'll take a beating. What if it packs up?
+Tess: You call us, and somebody's there the next business day.
+Frank: Good. The job's eighteen months. Do you do it by the month or what?
+Tess: The first twelve months are fixed. After that you go month to month, with thirty days' notice.
+Frank: Works for me. When does it turn up?
+Tess: Ten business days after you sign.
+Frank: Right. Somebody needs to tell the lads it isn't an ashtray.

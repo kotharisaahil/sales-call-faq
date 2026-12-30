@@ -1,0 +1,32 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 1615,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 2087,
+  "output_tokens_details": {
+   "reasoning_tokens": 2030
+  },
+  "total_tokens": 3702
+ },
+ "reply": {
+  "groups": [
+   {
+    "reason": "These all ask when lessons can begin or how long the current wait is, so one availability answer would cover them.",
+    "headings": [
+     10,
+     11,
+     12
+    ],
+    "question": "How soon can lessons start?"
+   }
+  ]
+ }
+}

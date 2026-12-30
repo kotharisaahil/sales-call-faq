@@ -1,0 +1,13 @@
+Call: 009
+Date: 2026-10-09
+Rep: Mina
+Customer: Pat, grandparent of a 12-year-old
+
+Mina: Hi Pat, how are you?
+Pat: I'm well, dear. This is a birthday present for my grandson. I don't know who these tutors are. Do you look into them?
+Mina: We do. They've all passed a background check, and they've all got a math degree.
+Pat: Good. Now, if I buy him ten and he only wants six, what then?
+Mina: Then we'd refund you for the other four.
+Pat: How sensible. Can he use his tablet for it?
+Mina: Yes, a tablet's fine.
+Pat: Wonderful. I'll need you to talk me through the website.

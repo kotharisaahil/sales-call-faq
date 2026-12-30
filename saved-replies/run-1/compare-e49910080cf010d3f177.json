@@ -1,0 +1,59 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 2443,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 1399,
+  "output_tokens_details": {
+   "reasoning_tokens": 1255
+  },
+  "total_tokens": 3842
+ },
+ "reply": {
+  "versions": [
+   {
+    "answer": "Payroll costs $45 a month plus $7 per employee; one rep also said contractors are $7 each in the months you pay them.",
+    "answers": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29
+    ]
+   }
+  ],
+  "unrelated": [],
+  "draft": "The reps consistently said payroll is $45 per month plus $7 per employee. Two reps also added that contractors are $7 each in the months you pay them."
+ }
+}

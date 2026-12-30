@@ -1,0 +1,96 @@
+Model: gpt-5.4-mini
+
+After batch 1, as the AI left it
+
+#   Question in the key                        Found     Extra  Expected           Tool said
+1   How much does it cost?                     26 of 26  0      Same answer        Same answer
+2   How long does setup take?                  18 of 20  0      Different answers  Different answers
+3   Can I switch partway through the year?     12 of 12  0      Different answers  Different answers
+4   Do you file my payroll taxes?              10 of 11  0      Same answer        Different answers   <-- different
+5   Does it work with QuickBooks?              9 of 9    0      Same answer        Same answer
+6   Is there a contract?                       9 of 9    1      Same answer        Same answer
+7   How fast do employees get paid?            8 of 8    0      Same answer        Same answer
+8   Can I pay contractors too?                 5 of 7    0      Same answer        Same answer
+9   Who pays if there's a tax mistake?         6 of 6    0      Different answers  Different answers
+10  When can I reach support?                  4 of 5    0      Different answers  Different answers
+11  What if an employee moves states?          4 of 4    0      No good answer     No good answer
+12  Can one person have two pay rates?         3 of 3    0      No good answer     No good answer
+
+Questions found on calls: 114 of 120
+Placed under the wrong question: 1
+Status right: 11 of 12
+Sent to the right expert: 12 of 12
+Entries that are not in the key: Can I get the terms in writing?, What do I need to get started?, Can I pause my account?
+
+
+After batch 1, once possible repeats were settled
+
+No possible repeats were suggested.
+
+#   Question in the key                        Found     Extra  Expected           Tool said
+1   How much does it cost?                     26 of 26  0      Same answer        Same answer
+2   How long does setup take?                  18 of 20  0      Different answers  Different answers
+3   Can I switch partway through the year?     12 of 12  0      Different answers  Different answers
+4   Do you file my payroll taxes?              10 of 11  0      Same answer        Different answers   <-- different
+5   Does it work with QuickBooks?              9 of 9    0      Same answer        Same answer
+6   Is there a contract?                       9 of 9    1      Same answer        Same answer
+7   How fast do employees get paid?            8 of 8    0      Same answer        Same answer
+8   Can I pay contractors too?                 5 of 7    0      Same answer        Same answer
+9   Who pays if there's a tax mistake?         6 of 6    0      Different answers  Different answers
+10  When can I reach support?                  4 of 5    0      Different answers  Different answers
+11  What if an employee moves states?          4 of 4    0      No good answer     No good answer
+12  Can one person have two pay rates?         3 of 3    0      No good answer     No good answer
+
+Questions found on calls: 114 of 120
+Placed under the wrong question: 1
+Status right: 11 of 12
+Sent to the right expert: 12 of 12
+Entries that are not in the key: Can I get the terms in writing?, What do I need to get started?, Can I pause my account?
+
+
+After batch 2, as the AI left it
+
+#   Question in the key                        Found     Extra  Expected           Tool said
+1   How much does it cost?                     37 of 39  0      Up to date         Up to date
+2   How long does setup take?                  28 of 30  0      Some reps differ   Some reps differ
+3   Can I switch partway through the year?     18 of 18  0      Some reps differ   Some reps differ
+4   Do you file my payroll taxes?              14 of 16  0      Up to date         Up to date
+5   Does it work with QuickBooks?              14 of 14  0      Up to date         Up to date
+6   Is there a contract?                       13 of 13  1      Up to date         Up to date
+7   How fast do employees get paid?            14 of 14  0      May have changed   May have changed
+8   Can I pay contractors too?                 8 of 10   0      Up to date         Up to date
+9   Who pays if there's a tax mistake?         9 of 9    0      Some reps differ   Some reps differ
+10  When can I reach support?                  6 of 7    0      Some reps differ   Some reps differ
+11  What if an employee moves states?          6 of 6    0      Reps still unsure  Reps still unsure
+12  Can one person have two pay rates?         4 of 4    0      Reps still unsure  Reps still unsure
+
+Questions found on calls: 171 of 180
+Placed under the wrong question: 1
+Status right: 12 of 12
+Sent to the right expert: 12 of 12
+Entries that are not in the key: Can I get the terms in writing?, What do I need to get started?, Can I pause my account?
+
+
+After batch 2, once possible repeats were settled
+
+Merged: When is support available? + Whether there is a phone number to call for help
+
+#   Question in the key                        Found     Extra  Expected           Tool said
+1   How much does it cost?                     37 of 39  0      Up to date         Up to date
+2   How long does setup take?                  28 of 30  0      Some reps differ   Some reps differ
+3   Can I switch partway through the year?     18 of 18  0      Some reps differ   Some reps differ
+4   Do you file my payroll taxes?              14 of 16  0      Up to date         Up to date
+5   Does it work with QuickBooks?              14 of 14  0      Up to date         Up to date
+6   Is there a contract?                       13 of 13  1      Up to date         Up to date
+7   How fast do employees get paid?            14 of 14  0      May have changed   May have changed
+8   Can I pay contractors too?                 8 of 10   0      Up to date         Up to date
+9   Who pays if there's a tax mistake?         9 of 9    0      Some reps differ   Some reps differ
+10  When can I reach support?                  7 of 7    0      Some reps differ   Some reps differ
+11  What if an employee moves states?          6 of 6    0      Reps still unsure  Reps still unsure
+12  Can one person have two pay rates?         4 of 4    0      Reps still unsure  Reps still unsure
+
+Questions found on calls: 172 of 180
+Placed under the wrong question: 1
+Status right: 12 of 12
+Sent to the right expert: 12 of 12
+Entries that are not in the key: Can I get the terms in writing?, What do I need to get started?, Can I pause my account?

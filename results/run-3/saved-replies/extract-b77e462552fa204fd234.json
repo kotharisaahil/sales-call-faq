@@ -1,0 +1,50 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 669,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 240,
+  "output_tokens_details": {
+   "reasoning_tokens": 92
+  },
+  "total_tokens": 909
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "What is the monthly price for the machine, including service?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "It costs a hundred and twenty dollars a month for a machine, and that includes servicing."
+   },
+   {
+    "question": "When can the machine be delivered?",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "It will arrive ten business days after you sign."
+   },
+   {
+    "question": "Can they keep buying beans from their usual coffee supplier?",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "They can use whatever coffee they like, as long as it is whole beans."
+   }
+  ]
+ }
+}

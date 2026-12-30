@@ -1,0 +1,13 @@
+Call: 013
+Date: 2026-11-02
+Rep: Nadia
+Customer: Ola, office manager at a publisher, 1 machine
+
+Nadia: Hi Ola, thanks for calling.
+Ola: Hi. We love our current coffee. If we rent from you, can we carry on with it?
+Nadia: After the first six months, yes. Until then you'd buy the beans from us. That's new this month.
+Ola: Oh. That's a shame. Are yours any good?
+Nadia: I drink them every day.
+Ola: Ha. And the machine's how much?
+Nadia: A hundred and twenty a month.
+Ola: Let me think about the beans.

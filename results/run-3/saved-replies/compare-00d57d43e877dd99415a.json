@@ -1,0 +1,38 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 547,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 396,
+  "output_tokens_details": {
+   "reasoning_tokens": 258
+  },
+  "total_tokens": 943
+ },
+ "reply": {
+  "versions": [
+   {
+    "answer": "Minimum term is twelve months, then it rolls month to month with thirty days' notice.",
+    "answers": [
+     1
+    ]
+   },
+   {
+    "answer": "There is no minimum; the customer can keep it as long as needed and return it afterward.",
+    "answers": [
+     2,
+     3
+    ]
+   }
+  ],
+  "unrelated": [],
+  "draft": "The reps gave conflicting answers. One said the shortest term is 12 months, then month-to-month with 30 days' notice. The others said there is no minimum and the customer can keep it as long as needed. An expert needs to confirm whether the contract has a 12-month minimum or no minimum at all."
+ }
+}

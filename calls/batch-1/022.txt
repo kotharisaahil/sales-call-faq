@@ -1,0 +1,15 @@
+Call: 022
+Date: 2026-10-16
+Rep: Elena
+Customer: Sofia, practice manager at a dental office, 17 employees
+
+Elena: Hi Sofia. Are you with another provider today?
+Sofia: Yes, and we've already run nine months of payroll with them. Is it too late to move this year?
+Elena: Not too late at all. People move to us in every month of the year.
+Sofia: Okay, that's what I was hoping. How long does it take?
+Elena: Two weeks.
+Sofia: Even with nine months of history?
+Elena: Two weeks is what we say, yes.
+Sofia: Good. We use QuickBooks Online for the books.
+Elena: That works. It syncs every time you run payroll.
+Sofia: Then I think we're done. Could you send a proposal?

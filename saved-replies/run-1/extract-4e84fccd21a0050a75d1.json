@@ -1,0 +1,50 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 662,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 261,
+  "output_tokens_details": {
+   "reasoning_tokens": 122
+  },
+  "total_tokens": 923
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Whether they can keep using their own coffee beans with the rental",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "After the first six months, yes; until then they would buy the beans from the company."
+   },
+   {
+    "question": "Whether the company\u2019s coffee beans are any good",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "The rep said they drink them every day."
+   },
+   {
+    "question": "How much the machine costs per month",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "It costs a hundred and twenty a month."
+   }
+  ]
+ }
+}

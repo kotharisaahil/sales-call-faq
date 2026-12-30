@@ -1,0 +1,41 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 1241,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 488,
+  "output_tokens_details": {
+   "reasoning_tokens": 374
+  },
+  "total_tokens": 1729
+ },
+ "reply": {
+  "versions": [
+   {
+    "answer": "Employees are normally paid in two business days. Next-day pay is also available to all customers, with no extra cost or qualification mentioned.",
+    "answers": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   }
+  ],
+  "unrelated": [],
+  "draft": "Employees are normally paid in two business days, and next-day pay is also available to all customers. One rep also said next-day is the fastest option and that there\u2019s no cost or qualification mentioned."
+ }
+}

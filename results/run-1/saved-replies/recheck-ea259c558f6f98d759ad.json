@@ -1,0 +1,33 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 320,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 102,
+  "output_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "total_tokens": 422
+ },
+ "reply": {
+  "answers": [
+   {
+    "answer": 1,
+    "conflicts": false,
+    "reason": "Saying the company has to sign up with the new state matches the approved answer that you register with the new state before filing there."
+   },
+   {
+    "answer": 2,
+    "conflicts": true,
+    "reason": "This says they file in all fifty states plus federal, which goes beyond and can contradict the approved answer that filing in the new state starts only after you register there and have an account number."
+   }
+  ]
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 670,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 197,
+  "output_tokens_details": {
+   "reasoning_tokens": 74
+  },
+  "total_tokens": 867
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "When can they get the earliest appointment?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "They can get in tomorrow."
+   },
+   {
+    "question": "Can they try one session before committing to more?",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "The first one is half price, so nineteen dollars."
+   },
+   {
+    "question": "How much time is included with the tutor?",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "He gets fifty minutes."
+   }
+  ]
+ }
+}

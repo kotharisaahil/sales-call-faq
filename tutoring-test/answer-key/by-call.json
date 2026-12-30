@@ -1,0 +1,99 @@
+{
+ "001": {
+  "1": "right",
+  "2": "right",
+  "7": "right"
+ },
+ "002": {
+  "1": "right",
+  "3": "right",
+  "4": "right"
+ },
+ "003": {
+  "1": "right",
+  "5": "none",
+  "6": "right"
+ },
+ "004": {
+  "2": "right",
+  "7": "tomorrow",
+  "8": "right"
+ },
+ "005": {
+  "1": "right",
+  "3": "any time",
+  "9": "right"
+ },
+ "006": {
+  "2": "right",
+  "4": "right",
+  "6": "right"
+ },
+ "007": {
+  "1": "right",
+  "3": "right",
+  "8": "free first lesson"
+ },
+ "008": {
+  "4": "right",
+  "5": "none",
+  "7": "right"
+ },
+ "009": {
+  "6": "right",
+  "9": "right"
+ },
+ "010": {
+  "1": "right",
+  "2": "right",
+  "3": "right"
+ },
+ "011": {
+  "4": "right",
+  "7": "three weeks",
+  "8": "right"
+ },
+ "012": {
+  "1": "right",
+  "5": "none",
+  "9": "right"
+ },
+ "013": {
+  "1": "right",
+  "4": "weekly slot only"
+ },
+ "014": {
+  "2": "right",
+  "3": "right",
+  "8": "free first lesson"
+ },
+ "015": {
+  "4": "weekly slot only",
+  "5": "none",
+  "7": "right"
+ },
+ "016": {
+  "1": "right",
+  "3": "any time",
+  "6": "right"
+ },
+ "017": {
+  "4": "weekly slot only",
+  "9": "right"
+ },
+ "018": {
+  "1": "right",
+  "2": "right",
+  "7": "tomorrow"
+ },
+ "019": {
+  "3": "right",
+  "6": "right",
+  "8": "right"
+ },
+ "020": {
+  "1": "right",
+  "4": "weekly slot only",
+  "7": "right"
+ }
+}

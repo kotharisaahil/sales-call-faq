@@ -1,0 +1,50 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 705,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 374,
+  "output_tokens_details": {
+   "reasoning_tokens": 232
+  },
+  "total_tokens": 1079
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "When can the customer start service after switching?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "The rep said to wait for January because it\u2019s a lot simpler."
+   },
+   {
+    "question": "How long does it take for service to start after the customer says to go?",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "The rep said it takes four weeks."
+   },
+   {
+    "question": "Does the customer have to sign a yearly contract?",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "The rep said no, it\u2019s month to month."
+   }
+  ]
+ }
+}

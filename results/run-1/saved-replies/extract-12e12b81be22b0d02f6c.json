@@ -1,0 +1,59 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 644,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 168,
+  "output_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "total_tokens": 812
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Does it matter that it's nearly November?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "Any month works."
+   },
+   {
+    "question": "Do you file the taxes or just calculate them?",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "They file federal and state taxes."
+   },
+   {
+    "question": "If you get one wrong, who pays the penalty?",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "If it's their error, they pay; if it came from wrong information on the customer's side, the customer would."
+   },
+   {
+    "question": "How does it work with QuickBooks Online?",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "It is connected."
+   }
+  ]
+ }
+}

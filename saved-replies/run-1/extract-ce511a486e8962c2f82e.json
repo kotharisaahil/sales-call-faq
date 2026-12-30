@@ -1,0 +1,51 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 713,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 247,
+  "output_tokens_details": {
+   "reasoning_tokens": 106
+  },
+  "total_tokens": 960
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "What is the monthly price for the service?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "It's a hundred and forty-three a month."
+   },
+   {
+    "question": "Does the price include tax filing?",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "Yes, it includes federal and state filing."
+   },
+   {
+    "question": "Does the company cover tax mistakes or wrong numbers in filing?",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7,
+     9
+    ],
+    "said": "They cover all tax mistakes, and you'd be covered even if you put in the wrong number."
+   }
+  ]
+ }
+}

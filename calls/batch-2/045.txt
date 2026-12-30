@@ -1,0 +1,15 @@
+Call: 045
+Date: 2026-11-03
+Rep: Luis
+Customer: Ada, owner of a sign shop, 9 employees
+
+Luis: Hi Ada, Luis from Larkfield.
+Ada: Hi Luis. I've never used a payroll company before. How long does it take to start?
+Luis: Four weeks.
+Ada: Oh. My friend said two.
+Luis: It's four for everyone.
+Ada: Okay. I wanted to have it for Thanksgiving, but never mind. Does it work with QuickBooks Online?
+Luis: Yes, it connects and updates each time.
+Ada: And nine people would be?
+Luis: One hundred and eight a month.
+Ada: Alright. I'll have to think about whether it's worth it this year.

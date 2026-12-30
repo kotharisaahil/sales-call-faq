@@ -1,0 +1,41 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 703,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 375,
+  "output_tokens_details": {
+   "reasoning_tokens": 273
+  },
+  "total_tokens": 1078
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Can the customer switch providers partway through the year?",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "The customer can switch any time, and they will need the records from the current provider."
+   },
+   {
+    "question": "How long do they need to get the records?",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "They need two weeks, give or take."
+   }
+  ]
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 682,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 262,
+  "output_tokens_details": {
+   "reasoning_tokens": 133
+  },
+  "total_tokens": 944
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Whether the tutors are vetted",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "They\u2019ve all passed a background check and they\u2019ve all got a math degree."
+   },
+   {
+    "question": "What happens if the customer buys more lessons than are needed",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "They would refund you for the other four."
+   },
+   {
+    "question": "Whether the service can be used on a tablet",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "A tablet\u2019s fine."
+   }
+  ]
+ }
+}

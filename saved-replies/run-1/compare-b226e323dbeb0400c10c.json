@@ -1,0 +1,45 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 1038,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 1422,
+  "output_tokens_details": {
+   "reasoning_tokens": 1282
+  },
+  "total_tokens": 2460
+ },
+ "reply": {
+  "versions": [
+   {
+    "answer": "The company files federal and state payroll taxes for you; you don\u2019t handle the filing.",
+    "answers": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "answer": "The company files the federal and state payroll taxes, but you do not stop doing the quarterly forms.",
+    "answers": [
+     4
+    ]
+   }
+  ],
+  "unrelated": [],
+  "draft": "Most reps said the company files the federal and state payroll taxes for you. One rep said you do not stop doing the quarterly forms even though the company files the federal and state ones. An expert should confirm whether the customer still has any payroll tax filing responsibility."
+ }
+}

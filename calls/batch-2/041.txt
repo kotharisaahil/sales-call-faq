@@ -1,0 +1,17 @@
+Call: 041
+Date: 2026-11-02
+Rep: Dana
+Customer: Ray, owner of a pizza restaurant, 16 employees
+
+Dana: Hi Ray, how's business?
+Ray: Hot. Sorry, pizza joke. What do you charge for sixteen?
+Dana: A hundred and fifty-seven a month. Forty-five plus seven each.
+Ray: And how long to get set up?
+Dana: Two weeks if you're starting fresh. If you're moving from another provider partway through the year, it's four, because we add your past pay records.
+Ray: We're fresh. My wife does it by hand.
+Dana: Then two weeks.
+Ray: Can the kids get paid the next day? They're always asking.
+Dana: Not right away. It's two business days to begin with, and next-day opens up after you've been with us for three months.
+Ray: So in the new year.
+Dana: February, for you.
+Ray: I'll tell them to be patient. They won't be.

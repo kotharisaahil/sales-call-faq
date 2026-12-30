@@ -1,0 +1,43 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 536,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 354,
+  "output_tokens_details": {
+   "reasoning_tokens": 185
+  },
+  "total_tokens": 890
+ },
+ "reply": {
+  "answers": [
+   {
+    "answer": 1,
+    "reason": "This matches the approved answer: the first 12 months are fixed, then it becomes month-to-month with 30 days' notice.",
+    "conflicts": false
+   },
+   {
+    "answer": 2,
+    "reason": "This says there is no fixed minimum and the customer can keep it only for the busy season, which contradicts the approved 12-month minimum commitment.",
+    "conflicts": true
+   },
+   {
+    "answer": 3,
+    "reason": "Saying 'No minimum' directly conflicts with the approved answer that the minimum commitment is 12 months.",
+    "conflicts": true
+   },
+   {
+    "answer": 4,
+    "reason": "This is consistent with the approved answer because it says there is a 12-month initial term and then it continues monthly; it just leaves out the notice detail.",
+    "conflicts": false
+   }
+  ]
+ }
+}

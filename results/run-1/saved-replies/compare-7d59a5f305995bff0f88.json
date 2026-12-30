@@ -1,0 +1,62 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 986,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 252,
+  "output_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "total_tokens": 1238
+ },
+ "reply": {
+  "versions": [
+   {
+    "answer": "It takes about four weeks for everyone.",
+    "answers": [
+     1,
+     4,
+     8
+    ]
+   },
+   {
+    "answer": "It takes four weeks in some cases because of past/current pay records; brand-new/no-history setups take about two weeks.",
+    "answers": [
+     3,
+     5,
+     9,
+     11,
+     12
+    ]
+   },
+   {
+    "answer": "It takes two weeks, and for at least one rep that starts when you send your details.",
+    "answers": [
+     6,
+     10,
+     13
+    ]
+   },
+   {
+    "answer": "Timing depends on what makes it take longer; the rep only said there are many different things, without specifying them.",
+    "answers": [
+     2
+    ]
+   },
+   {
+    "answer": "It\u2019s better to wait for January because setup is simpler then.",
+    "answers": [
+     7
+    ]
+   }
+  ],
+  "draft": "Reps gave three main timelines: four weeks in general, two weeks for brand-new/no-history setups, and four weeks when moving from another provider or when past pay records have to be brought over. One rep said the two-week clock starts when you send your details. Another said setup is simpler in January. One rep only said there are many things that can make it take longer, but didn\u2019t specify them. An expert should confirm which timeline applies in each scenario and what specific factors cause delays."
+ }
+}

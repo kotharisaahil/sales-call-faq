@@ -1,0 +1,15 @@
+Call: 026
+Date: 2026-10-19
+Rep: Dana
+Customer: Omar, owner of a bike shop, 7 employees
+
+Dana: Hi Omar. You're in Rhode Island, is that right?
+Omar: That's right. Tiny state, so I figure we'd still have to file the state part ourselves.
+Dana: And you're moving from another provider?
+Omar: Yes, a small local one. She's retiring at the end of the month. Is it okay to come over now, partway through the year?
+Dana: It's fine, you can switch any time. We'll need your records from her.
+Omar: She's very organized. How long do you need?
+Dana: Two weeks, give or take.
+Omar: That's cutting it close with her leaving.
+Dana: Then let's start today.
+Omar: Deal.

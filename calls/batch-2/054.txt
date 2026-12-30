@@ -1,0 +1,15 @@
+Call: 054
+Date: 2026-11-05
+Rep: Theo
+Customer: Bo, manager of a bowling alley, 25 employees
+
+Theo: Hi Bo.
+Bo: Hey. I've got folks who work the lanes and then tend bar, and those pay different. Can you do two rates for one person?
+Theo: I'd have to look into it. There might be a setting.
+Bo: You don't know?
+Theo: Not off the top of my head.
+Bo: Okay. What about a DJ I pay once a month? He's a contractor.
+Theo: That's fine. Seven dollars for any month you pay him.
+Bo: And my twenty-five?
+Theo: Two hundred and twenty a month.
+Bo: Let me know about the bar thing.

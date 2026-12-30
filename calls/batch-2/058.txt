@@ -1,0 +1,17 @@
+Call: 058
+Date: 2026-11-06
+Rep: Elena
+Customer: Josh, owner of a travel agency, 10 employees
+
+Elena: Hi Josh.
+Josh: Hi. We're all remote and people keep moving. One's off to Arizona next month. What do I do about payroll?
+Elena: You know, I'm not certain. I'd want our tax team to answer that one.
+Josh: Can they call me?
+Elena: I'll ask them.
+Josh: Okay. If we started with you, how long would it take?
+Elena: Are you with someone now?
+Josh: Yes, since January.
+Elena: Then four weeks, because of the records we bring over. It's two for brand new customers.
+Josh: Fine. And pay speed?
+Elena: Two business days, and next-day after three months.
+Josh: Okay. Arizona's the thing, though.

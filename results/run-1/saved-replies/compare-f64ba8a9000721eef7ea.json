@@ -1,0 +1,42 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 690,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 141,
+  "output_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "total_tokens": 831
+ },
+ "reply": {
+  "versions": [
+   {
+    "answer": "It\u2019s month-to-month / monthly, with no contract or fee to leave or cancel, so they can cancel whenever they want.",
+    "answers": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8
+    ]
+   },
+   {
+    "answer": "The price is $129 a month for 12.",
+    "answers": [
+     6
+    ]
+   }
+  ],
+  "draft": "The reps gave two different kinds of answers. Most said the service is month-to-month or monthly, with no contract and no fee to cancel, so customers can stop whenever they want. One rep instead gave pricing: $129 a month for 12. An expert should confirm the cancellation terms and whether any contract applies."
+ }
+}

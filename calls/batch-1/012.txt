@@ -1,0 +1,14 @@
+Call: 012
+Date: 2026-10-12
+Rep: Elena
+Customer: Nina, owner of a flower shop, 5 employees
+
+Elena: Hi Nina, how are you?
+Nina: Good. I need to be ready before the holidays, so timing is my big one.
+Elena: We're usually done in two weeks. If you send your information this week you'd be fine for November.
+Nina: Perfect. My accountant asked if it goes into QuickBooks by itself.
+Elena: It does, with QuickBooks Online.
+Nina: Good. And do I have to commit to the whole year? Because January is dead for us.
+Elena: No, you go month to month and you can stop whenever you want. No fee.
+Nina: Oh, lovely. What do you need from me?
+Elena: I'll email you a short list.

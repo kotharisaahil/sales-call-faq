@@ -1,0 +1,13 @@
+Call: 004
+Date: 2026-10-06
+Rep: Ben
+Customer: Tom, parent of a 16-year-old
+
+Ben: Hi Tom, Ben here.
+Tom: Hi Ben. I'll be honest, this is an emergency. The exam's next Friday. When's the earliest you could get us in?
+Ben: Tomorrow, no problem.
+Tom: Wow. Okay. Is there a way to give it a go before I commit to a bunch of them?
+Ben: The first one's half price, so nineteen dollars.
+Tom: Great. And how much time does he get with the tutor?
+Ben: Fifty minutes.
+Tom: Sold. He doesn't know yet, but sold.

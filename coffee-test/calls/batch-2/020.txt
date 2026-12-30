@@ -1,0 +1,15 @@
+Call: 020
+Date: 2026-11-06
+Rep: Tess
+Customer: Isaac, manager of a hotel, 5 machines
+
+Tess: Hi Isaac. Five machines, I hear.
+Isaac: Five, one for each lounge. What's the total?
+Tess: Six hundred a month.
+Isaac: And is that a yearly agreement?
+Tess: It's twelve months at first, and then it carries on monthly.
+Isaac: Fine. Only two of the lounges have a water supply.
+Tess: That's alright. We can connect those two, and the other three run from the tank.
+Isaac: Good. We have a coffee supplier already, so we'd stay with them.
+Tess: You could after six months. For the first six, the beans have to come from us.
+Isaac: I'll have to look at our contract with them.

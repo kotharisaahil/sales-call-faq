@@ -1,0 +1,15 @@
+Call: 006
+Date: 2026-10-07
+Rep: Mina
+Customer: Dev, parent of a 10-year-old
+
+Mina: Hello Dev.
+Dev: Hi. My daughter had four different tutors in two months at the old company. Does that happen with you?
+Mina: It doesn't. She'd stay with the same tutor.
+Dev: Okay, good. What sort of people are they?
+Mina: They all have degrees in math, and every one of them is background checked.
+Dev: Better than me, then. I got through algebra by sitting next to Kevin.
+Mina: Ha! We won't tell her.
+Dev: And is it a half hour, or longer?
+Mina: Fifty minutes.
+Dev: Perfect. I can walk the dog.

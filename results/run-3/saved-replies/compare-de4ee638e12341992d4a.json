@@ -1,0 +1,43 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 535,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 484,
+  "output_tokens_details": {
+   "reasoning_tokens": 347
+  },
+  "total_tokens": 1019
+ },
+ "reply": {
+  "versions": [
+   {
+    "answer": "They\u2019ll email a short list of what they need to get started.",
+    "answers": [
+     1
+    ]
+   },
+   {
+    "answer": "Getting going takes four weeks, and that\u2019s their standard process for all customers.",
+    "answers": [
+     2
+    ]
+   },
+   {
+    "answer": "Getting started takes about two weeks, give or take.",
+    "answers": [
+     3
+    ]
+   }
+  ],
+  "unrelated": [],
+  "draft": "The reps gave conflicting setup timelines: one said it takes four weeks, another said about two weeks. One rep also said they\u2019ll email a short list of what they need. An expert should confirm the correct start-up timeline and what information or documents the customer needs to provide."
+ }
+}

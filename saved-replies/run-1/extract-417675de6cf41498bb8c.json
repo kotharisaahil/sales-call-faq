@@ -1,0 +1,41 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 664,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 214,
+  "output_tokens_details": {
+   "reasoning_tokens": 106
+  },
+  "total_tokens": 878
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "What is the shortest lease term available?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "The shortest lease term is twelve months, then it rolls month by month with thirty days' notice."
+   },
+   {
+    "question": "What happens to the machine if the building changes?",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "They would move it for you for a charge of a hundred and fifty dollars."
+   }
+  ]
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 495,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 261,
+  "output_tokens_details": {
+   "reasoning_tokens": 97
+  },
+  "total_tokens": 756
+ },
+ "reply": {
+  "answers": [
+   {
+    "answer": 1,
+    "reason": "Says there is no contract, billing is monthly, and there is no cancellation fee, which matches the approved answer.",
+    "conflicts": false
+   },
+   {
+    "answer": 2,
+    "reason": "Says it is month to month and does not mention any fee, so it does not contradict the approved answer.",
+    "conflicts": false
+   },
+   {
+    "answer": 3,
+    "reason": "Says the contract is month to month with no cancellation fee, which is consistent with the approved answer.",
+    "conflicts": false
+   },
+   {
+    "answer": 4,
+    "reason": "Says there is no contract and no fee, and the customer asks about being able to leave if funding falls through, which is compatible with month-to-month service and no cancellation fee.",
+    "conflicts": false
+   }
+  ]
+ }
+}

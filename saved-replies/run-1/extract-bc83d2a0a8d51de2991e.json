@@ -1,0 +1,50 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 682,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 191,
+  "output_tokens_details": {
+   "reasoning_tokens": 51
+  },
+  "total_tokens": 873
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Whether unused lessons are refunded if the customer moves or stops using them",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "Whatever you haven't used, we pay back."
+   },
+   {
+    "question": "Whether a lesson is lost if the child is sick and cannot attend",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "You can cancel right up until it starts and you won't pay."
+   },
+   {
+    "question": "What the lesson price is",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "Thirty-eight each. Ten lessons would be three hundred and eighty."
+   }
+  ]
+ }
+}

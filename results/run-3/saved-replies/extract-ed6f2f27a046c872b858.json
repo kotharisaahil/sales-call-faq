@@ -1,0 +1,59 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 760,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 348,
+  "output_tokens_details": {
+   "reasoning_tokens": 147
+  },
+  "total_tokens": 1108
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "How much does the service cost for employees on payroll?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "It costs $241 a month, made up of a $45 base fee plus $7 for each person."
+   },
+   {
+    "question": "How does pricing work for contractors?",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "Contractors cost $7 each and are only charged in the months you pay them."
+   },
+   {
+    "question": "Can workers be paid immediately after a shift ends?",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "No, it cannot do immediate after-shift payments."
+   },
+   {
+    "question": "How fast can payments be made?",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "Payments can take two business days, or next-day if requested, and next-day is available to all customers."
+   }
+  ]
+ }
+}

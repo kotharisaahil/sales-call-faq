@@ -1,0 +1,55 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 737,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 321,
+  "output_tokens_details": {
+   "reasoning_tokens": 155
+  },
+  "total_tokens": 1058
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "How to handle payroll when an employee moves to another state",
+    "question_line": 2,
+    "answered": false,
+    "answer_lines": [],
+    "said": ""
+   },
+   {
+    "question": "Whether the tax team can call the customer",
+    "question_line": 4,
+    "answered": false,
+    "answer_lines": [],
+    "said": ""
+   },
+   {
+    "question": "How long setup takes when already using another provider",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "It takes four weeks if you're already with someone because of the records brought over, and two weeks for brand new customers."
+   },
+   {
+    "question": "How fast payroll is paid",
+    "question_line": 10,
+    "answered": true,
+    "answer_lines": [
+     11
+    ],
+    "said": "Payroll is paid in two business days, and next-day after three months."
+   }
+  ]
+ }
+}

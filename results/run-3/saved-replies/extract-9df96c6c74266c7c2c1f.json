@@ -1,0 +1,58 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 704,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 434,
+  "output_tokens_details": {
+   "reasoning_tokens": 251
+  },
+  "total_tokens": 1138
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Is it too late to switch providers this year, even with several months of payroll history already run?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3,
+     7
+    ],
+    "said": "It is not too late to move in any month of the year, and the switch still takes two weeks even with that payroll history."
+   },
+   {
+    "question": "How long does the switch take?",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "The switch takes two weeks."
+   },
+   {
+    "question": "Does the product sync with QuickBooks Online?",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "Yes, it syncs every time you run payroll."
+   },
+   {
+    "question": "Can the company send a proposal?",
+    "question_line": 10,
+    "answered": false,
+    "answer_lines": [],
+    "said": ""
+   }
+  ]
+ }
+}

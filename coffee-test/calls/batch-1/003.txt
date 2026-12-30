@@ -1,0 +1,13 @@
+Call: 003
+Date: 2026-10-06
+Rep: Tess
+Customer: Paul, owner of a dental lab, 1 machine
+
+Tess: Hi Paul, how can I help?
+Paul: I'd like one machine for the break room. What's that a month?
+Tess: A hundred and twenty.
+Paul: There's no tap in that room. Is that a problem?
+Tess: Not at all. There's a tank inside that you fill with a jug. If you did have a tap nearby, we could connect it, but you don't need one.
+Paul: Perfect. Half my team drinks oat milk. Will it froth that?
+Tess: Good question. I'd have to ask, because I've only seen it with regular milk.
+Paul: Okay, let me know. It matters more than you'd think.

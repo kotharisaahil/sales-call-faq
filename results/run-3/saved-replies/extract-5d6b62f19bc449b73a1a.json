@@ -1,0 +1,32 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 687,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 474,
+  "output_tokens_details": {
+   "reasoning_tokens": 417
+  },
+  "total_tokens": 1161
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "How payroll taxes work when an employee moves to another state",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "We file federal and state payroll taxes in all fifty states."
+   }
+  ]
+ }
+}

@@ -1,0 +1,15 @@
+Call: 011
+Date: 2026-10-09
+Rep: Dana
+Customer: Phil, owner of a hardware store, 11 employees
+
+Dana: Hi Phil, thanks for calling in.
+Phil: I had a bad experience, so I've got questions. My last company got my state filing wrong and I paid the fine. How do you handle that?
+Dana: If the mistake is ours, we pay it. If something you gave us was wrong, like a wrong start date, then that part would be on you.
+Phil: That's reasonable. At least you said it. And you do the filing yourselves?
+Dana: Yes, federal and state. All fifty states.
+Phil: What's the price for eleven?
+Dana: A hundred and twenty-two a month.
+Phil: Is that going to creep up on me?
+Dana: It moves with your headcount. Forty-five to start, seven per person.
+Phil: Alright. I'll think it over.

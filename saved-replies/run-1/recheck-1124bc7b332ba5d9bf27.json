@@ -1,0 +1,43 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 640,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 470,
+  "output_tokens_details": {
+   "reasoning_tokens": 263
+  },
+  "total_tokens": 1110
+ },
+ "reply": {
+  "answers": [
+   {
+    "answer": 1,
+    "reason": "The rep says the child keeps the same person only with a regular weekly slot, and otherwise it can be whoever is free. That is not the same as saying the child keeps the same tutor every time.",
+    "conflicts": true
+   },
+   {
+    "answer": 2,
+    "reason": "The rep conditions having a regular tutor on taking the same time every week and says otherwise it could be anybody. That contradicts the approved answer that the child keeps the same tutor every time.",
+    "conflicts": true
+   },
+   {
+    "answer": 3,
+    "reason": "The rep says it is one tutor always only for a set weekly time, and one-off bookings may get someone different. That conflicts with the unconditional approved answer.",
+    "conflicts": true
+   },
+   {
+    "answer": 4,
+    "reason": "The rep says they do provide the same tutor for a weekly booking but cannot promise that if it is not weekly. Since the approved answer says yes every time, this is a conflict.",
+    "conflicts": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 785,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 422,
+  "output_tokens_details": {
+   "reasoning_tokens": 202
+  },
+  "total_tokens": 1207
+ },
+ "reply": {
+  "answers": [
+   {
+    "answer": 1,
+    "reason": "Approved says next-day pay is available to every customer, so saying it only opens up after three months conflicts.",
+    "conflicts": true
+   },
+   {
+    "answer": 2,
+    "reason": "Approved says next-day pay is available to every customer, so saying it is only available after three months conflicts.",
+    "conflicts": true
+   },
+   {
+    "answer": 3,
+    "reason": "Approved says next-day pay is available to every customer, so saying customers must wait three months to move to next-day conflicts.",
+    "conflicts": true
+   },
+   {
+    "answer": 4,
+    "reason": "Approved says next-day pay is available to every customer, so saying it is included only after the first three months conflicts.",
+    "conflicts": true
+   },
+   {
+    "answer": 5,
+    "reason": "Approved says next-day pay is available to every customer, so saying it can only be used after three months conflicts.",
+    "conflicts": true
+   },
+   {
+    "answer": 6,
+    "reason": "Approved says next-day pay is available to every customer, so saying next-day is only available after three months conflicts.",
+    "conflicts": true
+   }
+  ]
+ }
+}

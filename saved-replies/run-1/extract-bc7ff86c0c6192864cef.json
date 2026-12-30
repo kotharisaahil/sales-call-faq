@@ -1,0 +1,59 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 749,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 244,
+  "output_tokens_details": {
+   "reasoning_tokens": 60
+  },
+  "total_tokens": 993
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Who pays if a filing mistake is the company's fault?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "If the mistake is ours, we pay it."
+   },
+   {
+    "question": "Does the company handle federal and state filing itself?",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "Yes, they do federal and state filing in all fifty states."
+   },
+   {
+    "question": "What is the monthly price for that number of employees?",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "It is a hundred and twenty-two a month."
+   },
+   {
+    "question": "Does the price increase as headcount changes?",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "It moves with your headcount, starting at forty-five and seven per person."
+   }
+  ]
+ }
+}

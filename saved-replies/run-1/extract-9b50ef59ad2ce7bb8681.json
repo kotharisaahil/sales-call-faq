@@ -1,0 +1,60 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 761,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 243,
+  "output_tokens_details": {
+   "reasoning_tokens": 59
+  },
+  "total_tokens": 1004
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Whether contractors are supported",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "Yes, they're seven dollars each, and just in the months you pay them."
+   },
+   {
+    "question": "Whether there is any charge over the winter for seasonal workers",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "Nothing over the winter."
+   },
+   {
+    "question": "How much it costs for the steady employees",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "That's a hundred and one a month."
+   },
+   {
+    "question": "Whether there is a phone number to call for help",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9,
+     11
+    ],
+    "said": "They are on the phone weekdays from eight to eight, Eastern time, and you'll have to wait for them if you call earlier."
+   }
+  ]
+ }
+}

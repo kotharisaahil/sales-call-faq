@@ -1,0 +1,61 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 2289,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 1643,
+  "output_tokens_details": {
+   "reasoning_tokens": 1351
+  },
+  "total_tokens": 3932
+ },
+ "reply": {
+  "versions": [
+   {
+    "answer": "Payroll is $45 a month plus $7 per employee. The quoted totals vary by headcount: $80 for 5, $87 for 6, $94 for 7, $101 for 8, $108 for 9, $115 for 10, $122 for 11, $129 for 12, $136 for 13, $150 for 15, $157 for 16, $171 for 18, $185 for 20, $192 for 21, $206 for 23, $213 for 24, $241 for 28, and $290 for 35. One rep also said contractors are $7 each on top, only in months you pay them.",
+    "answers": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26
+    ]
+   },
+   {
+    "answer": "One rep quoted the monthly cost as 171.45 plus 7 each.",
+    "answers": [
+     5
+    ]
+   }
+  ],
+  "unrelated": [],
+  "draft": "Most reps said payroll is $45 a month plus $7 per employee, so the monthly total changes with headcount. One rep instead quoted 171.45 plus 7 each for 18 people, which should be confirmed."
+ }
+}

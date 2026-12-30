@@ -1,0 +1,50 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 704,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 206,
+  "output_tokens_details": {
+   "reasoning_tokens": 54
+  },
+  "total_tokens": 910
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "What does it cost?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "It costs one eighty-five a month for staff, plus seven dollars for each contractor only in the months you pay them."
+   },
+   {
+    "question": "When do people get paid?",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "People get their money two business days after you run payroll, and after the first three months you can move to next-day."
+   },
+   {
+    "question": "Is there a mobile app?",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "Yes, there is an app for iPhone and Android."
+   }
+  ]
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 755,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 322,
+  "output_tokens_details": {
+   "reasoning_tokens": 121
+  },
+  "total_tokens": 1077
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "What is the pricing?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "There's a base of forty-five a month and then it's seven per employee; twelve people comes to one twenty-nine."
+   },
+   {
+    "question": "How long does setup take before the store can be running?",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "It is normally two weeks from when you send us your details."
+   },
+   {
+    "question": "How long does it take for staff to receive their money after a payout is triggered?",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "Two business days as standard, and next-day is also available to all customers."
+   },
+   {
+    "question": "Can staff get their money faster because they live paycheck to paycheck?",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "Turn on next-day from the start."
+   }
+  ]
+ }
+}

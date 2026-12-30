@@ -1,0 +1,15 @@
+Call: 008
+Date: 2026-10-08
+Rep: Priya
+Customer: Joanne, owner of a cleaning company, 22 employees
+
+Priya: Hi Joanne. Tell me a bit about how you pay people now.
+Joanne: Checks. Paper checks. I know.
+Priya: No judgment. How often?
+Joanne: Every other Friday. I've got twenty-two on staff and maybe five subcontractors who come and go. Would the subs go through the same system?
+Priya: They can. It's seven dollars for each one, and you only pay it in a month where you've actually paid them.
+Joanne: Oh, that's fair. How quickly could we get off the checks?
+Priya: About two weeks to get you set up.
+Joanne: And if my team hates it?
+Priya: Then you leave. There isn't a contract, you just pay month by month.
+Joanne: I like that. Let me gather everybody's bank info.

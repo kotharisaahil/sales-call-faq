@@ -1,0 +1,52 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 761,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 327,
+  "output_tokens_details": {
+   "reasoning_tokens": 165
+  },
+  "total_tokens": 1088
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "What is the monthly price for sixteen people?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "It costs a hundred and fifty-seven a month, plus forty-five and seven for each person."
+   },
+   {
+    "question": "How long does setup take?",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5,
+     7
+    ],
+    "said": "Setup takes two weeks if you're starting fresh."
+   },
+   {
+    "question": "Can workers be paid the next day, and when does that start?",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9,
+     11
+    ],
+    "said": "Payouts start at two business days, and next-day pay opens up after three months; for you, that would be February."
+   }
+  ]
+ }
+}

@@ -1,0 +1,15 @@
+Call: 009
+Date: 2026-10-09
+Rep: Luis
+Customer: Derek, owner of a roofing company, 15 employees
+
+Luis: Derek, thanks for making time.
+Derek: No problem. I'm on a roof, so if you lose me, that's why.
+Luis: Ha. I'll be quick. What's going on with payroll?
+Derek: My guy quit. The accounts guy. I've got nobody. Can I start with you now, even though it's October?
+Luis: Yes, you can start in any month.
+Derek: How soon are we live?
+Luis: Four weeks. That's what we plan for with everyone.
+Derek: Four? I've got payday next Friday. I guess I'll limp along until then. What's it cost?
+Luis: For fifteen people, a hundred and fifty a month. Forty-five plus seven each.
+Derek: Fine. Email me. I'm losing signal.

@@ -1,0 +1,13 @@
+Call: 011
+Date: 2026-10-12
+Rep: Ben
+Customer: Lucille, parent of a 9-year-old
+
+Ben: Hi Lucille.
+Lucille: Hello. We'd like to get moving on this before the holidays. How long is the wait?
+Ben: You're looking at about three weeks at the moment.
+Lucille: Oh, that's longer than I hoped. Is there a cheaper way to see if she likes it?
+Ben: The first lesson's half price. Nineteen dollars.
+Lucille: Alright. And if she does like the tutor, can she hang on to them?
+Ben: Yes, she'd have that same tutor every time.
+Lucille: Good. Put us on the list.

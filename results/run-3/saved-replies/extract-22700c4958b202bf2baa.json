@@ -1,0 +1,50 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 716,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 248,
+  "output_tokens_details": {
+   "reasoning_tokens": 108
+  },
+  "total_tokens": 964
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "What is the monthly price?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "It costs a hundred and eight a month."
+   },
+   {
+    "question": "Is the plan yearly or monthly, and can it be canceled anytime?",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "It is per month, you can stop at any point, and there are no yearly contracts."
+   },
+   {
+    "question": "Who handles the payroll tax forms?",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "They file your federal and state payroll taxes for you."
+   }
+  ]
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 411,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 351,
+  "output_tokens_details": {
+   "reasoning_tokens": 227
+  },
+  "total_tokens": 762
+ },
+ "reply": {
+  "answers": [
+   {
+    "answer": 1,
+    "reason": "The rep says it only needs a water hookup if the customer wants one and that it has a tank you can fill by hand, which matches the approved answer that it does not need plumbing but can be connected to a water line.",
+    "conflicts": false
+   },
+   {
+    "answer": 2,
+    "reason": "The rep says two units can connect to the available water supply and the other three can use the tank. That fits the approved answer that a water line is optional and the tank can be used by hand.",
+    "conflicts": false
+   }
+  ]
+ }
+}

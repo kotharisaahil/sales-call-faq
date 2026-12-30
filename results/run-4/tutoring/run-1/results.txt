@@ -1,0 +1,85 @@
+Model: gpt-5.4-mini
+
+After batch 1, as the AI left it
+
+#   Question in the key                        Found     Extra  Expected           Tool said
+1   How much does a lesson cost?               7 of 7    0      Same answer        Same answer
+2   How long is a lesson?                      4 of 4    0      Same answer        Same answer
+3   Can I cancel a lesson?                     4 of 4    0      Different answers  Different answers
+4   Will my child have the same tutor each time? 4 of 4    0      Same answer        Same answer
+5   Can two children share a lesson?           3 of 3    0      No good answer     No good answer
+6   Are the tutors qualified?                  3 of 3    0      Same answer        Same answer
+7   How soon can we start?                     2 of 4    0      Different answers  Same answer   <-- different
+8   What does the first lesson cost?           0 of 3    0      Different answers  Not found   <-- different
+9   Can I get a refund for unused lessons?     3 of 3    0      Same answer        Same answer
+
+Questions found on calls: 30 of 35
+Placed under the wrong question: 0
+Status right: 7 of 9
+Sent to the right expert: 8 of 9
+Entries that are not in the key: none
+
+
+After batch 1, once possible repeats were settled
+
+Merged: Is the first lesson half price? + Is there a way to try it before committing to several sessions? + whether there is a trial lesson
+Kept separate: How soon can lessons start? + What is the earliest start date? + What is the current wait time?
+
+#   Question in the key                        Found     Extra  Expected           Tool said
+1   How much does a lesson cost?               7 of 7    0      Same answer        Same answer
+2   How long is a lesson?                      4 of 4    0      Same answer        Same answer
+3   Can I cancel a lesson?                     4 of 4    0      Different answers  Different answers
+4   Will my child have the same tutor each time? 4 of 4    0      Same answer        Same answer
+5   Can two children share a lesson?           3 of 3    0      No good answer     No good answer
+6   Are the tutors qualified?                  3 of 3    0      Same answer        Same answer
+7   How soon can we start?                     2 of 4    0      Different answers  Same answer   <-- different
+8   What does the first lesson cost?           3 of 3    0      Different answers  Different answers
+9   Can I get a refund for unused lessons?     3 of 3    0      Same answer        Same answer
+
+Questions found on calls: 33 of 35
+Placed under the wrong question: 0
+Status right: 8 of 9
+Sent to the right expert: 9 of 9
+Entries that are not in the key: none
+
+
+After batch 2, as the AI left it
+
+#   Question in the key                        Found     Extra  Expected           Tool said
+1   How much does a lesson cost?               11 of 11  0      Up to date         Up to date
+2   How long is a lesson?                      6 of 6    0      Up to date         Some reps differ   <-- different
+3   Can I cancel a lesson?                     7 of 7    0      Some reps differ   Some reps differ
+4   Will my child have the same tutor each time? 8 of 8    0      May have changed   May have changed
+5   Can two children share a lesson?           4 of 4    0      Reps still unsure  Reps still unsure
+6   Are the tutors qualified?                  5 of 5    0      Up to date         Up to date
+7   How soon can we start?                     5 of 7    0      Some reps differ   Up to date   <-- different
+8   What does the first lesson cost?           5 of 5    0      Some reps differ   Some reps differ
+9   Can I get a refund for unused lessons?     4 of 4    0      Up to date         Up to date
+
+Questions found on calls: 55 of 57
+Placed under the wrong question: 0
+Status right: 7 of 9
+Sent to the right expert: 9 of 9
+Entries that are not in the key: none
+
+
+After batch 2, once possible repeats were settled
+
+No possible repeats were suggested.
+
+#   Question in the key                        Found     Extra  Expected           Tool said
+1   How much does a lesson cost?               11 of 11  0      Up to date         Up to date
+2   How long is a lesson?                      6 of 6    0      Up to date         Some reps differ   <-- different
+3   Can I cancel a lesson?                     7 of 7    0      Some reps differ   Some reps differ
+4   Will my child have the same tutor each time? 8 of 8    0      May have changed   May have changed
+5   Can two children share a lesson?           4 of 4    0      Reps still unsure  Reps still unsure
+6   Are the tutors qualified?                  5 of 5    0      Up to date         Up to date
+7   How soon can we start?                     5 of 7    0      Some reps differ   Up to date   <-- different
+8   What does the first lesson cost?           5 of 5    0      Some reps differ   Some reps differ
+9   Can I get a refund for unused lessons?     4 of 4    0      Up to date         Up to date
+
+Questions found on calls: 55 of 57
+Placed under the wrong question: 0
+Status right: 7 of 9
+Sent to the right expert: 9 of 9
+Entries that are not in the key: none

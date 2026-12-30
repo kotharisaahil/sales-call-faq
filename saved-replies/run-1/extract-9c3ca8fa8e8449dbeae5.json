@@ -1,0 +1,59 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 722,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 248,
+  "output_tokens_details": {
+   "reasoning_tokens": 75
+  },
+  "total_tokens": 970
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "whether switching providers in the middle of the season is a problem",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "It isn't; you can move any month."
+   },
+   {
+    "question": "how long the move would take",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "It would take four weeks, since you've already run payroll this year, and new businesses are quicker, about two."
+   },
+   {
+    "question": "whether it works with QuickBooks Online",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "Yes, it goes straight in."
+   },
+   {
+    "question": "whether the employee side is available in Spanish",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "The employee side is, yes."
+   }
+  ]
+ }
+}

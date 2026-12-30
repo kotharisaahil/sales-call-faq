@@ -1,0 +1,48 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 743,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 177,
+  "output_tokens_details": {
+   "reasoning_tokens": 54
+  },
+  "total_tokens": 920
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Whether the system can handle one employee with two pay rates in the same week",
+    "question_line": 4,
+    "answered": false,
+    "answer_lines": [],
+    "said": ""
+   },
+   {
+    "question": "How fast pay goes out",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "Pay goes out in two business days, and next-day pay is also available for anybody."
+   },
+   {
+    "question": "How long getting started takes",
+    "question_line": 10,
+    "answered": true,
+    "answer_lines": [
+     11
+    ],
+    "said": "Getting started takes four weeks."
+   }
+  ]
+ }
+}

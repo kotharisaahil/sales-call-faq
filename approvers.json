@@ -1,0 +1,18 @@
+{
+ "Price and contract": {
+  "owner": "Head of sales",
+  "covers": "What it costs, including contractors, discounts, contract length and cancelling"
+ },
+ "Setup and switching": {
+  "owner": "Onboarding lead",
+  "covers": "Getting started, moving from another provider, connecting other software, and how to set something up in the product"
+ },
+ "Taxes": {
+  "owner": "Payroll tax lead",
+  "covers": "Tax filings, tax mistakes, and rules that depend on the state"
+ },
+ "Pay and support": {
+  "owner": "Support lead",
+  "covers": "When employees receive their pay, and how and when to get help"
+ }
+}

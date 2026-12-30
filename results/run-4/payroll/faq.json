@@ -1,0 +1,4170 @@
+{
+ "batches": [
+  "batch-1",
+  "batch-2"
+ ],
+ "entries": [
+  {
+   "id": "q01",
+   "question": "How much does payroll cost?",
+   "also": [],
+   "topic": "Price and contract",
+   "heard": [
+    {
+     "call": "001",
+     "date": "2026-10-06",
+     "rep": "Dana",
+     "customer": "owner of a bakery, 9 employees",
+     "question": "What does the payroll service cost?",
+     "asked": "Nine. Two are part time. So what am I looking at, cost-wise?",
+     "answered": true,
+     "said": "It costs forty-five a month, plus seven for each employee.",
+     "quotes": [
+      "It's forty-five a month, plus seven for each employee. So for nine people you'd be at a hundred and eight a month."
+     ]
+    },
+    {
+     "call": "003",
+     "date": "2026-10-09",
+     "rep": "Priya",
+     "customer": "co-owner of a design studio, 6 employees",
+     "question": "What is the price for six people?",
+     "asked": "Okay, please do, because that's the big one for us. Ballpark for six people?",
+     "answered": true,
+     "said": "Eighty-seven a month, which is forty-five plus seven a person.",
+     "quotes": [
+      "Eighty-seven a month. That's forty-five plus seven a person."
+     ]
+    },
+    {
+     "call": "004",
+     "date": "2026-10-06",
+     "rep": "Marcus",
+     "customer": "owner of a nail salon, 7 employees",
+     "question": "What is the monthly price?",
+     "asked": "Yes. I just want the number. What do you charge?",
+     "answered": true,
+     "said": "It costs forty-five a month, then seven dollars per person.",
+     "quotes": [
+      "Forty-five a month, then seven dollars per person. You put seven people on the form, so that's ninety-four."
+     ]
+    },
+    {
+     "call": "005",
+     "date": "2026-10-07",
+     "rep": "Dana",
+     "customer": "owner of a coffee shop, 12 employees",
+     "question": "What is the pricing?",
+     "asked": "Busy, which is why I need this off my plate. Can you walk me through pricing?",
+     "answered": true,
+     "said": "There's a base of forty-five a month and then it's seven per employee; twelve people comes to one twenty-nine.",
+     "quotes": [
+      "Sure. There's a base of forty-five a month and then it's seven per employee. Twelve people comes to one twenty-nine."
+     ]
+    },
+    {
+     "call": "006",
+     "date": "2026-10-07",
+     "rep": "Theo",
+     "customer": "practice manager at a vet clinic, 18 employees",
+     "question": "What is the monthly cost for eighteen employees?",
+     "asked": "Alright. What's the monthly cost for eighteen?",
+     "answered": true,
+     "said": "It is one seventy-one. Forty-five plus seven each.",
+     "quotes": [
+      "One seventy-one. Forty-five plus seven each."
+     ]
+    },
+    {
+     "call": "007",
+     "date": "2026-10-08",
+     "rep": "Elena",
+     "customer": "owner of an auto repair shop, 8 employees",
+     "question": "How much will the service cost for eight employees?",
+     "asked": "What's eight guys going to cost me?",
+     "answered": true,
+     "said": "It costs a hundred and one a month, with a forty-five dollar base plus seven per person.",
+     "quotes": [
+      "A hundred and one a month. It's a forty-five dollar base plus seven per person."
+     ]
+    },
+    {
+     "call": "009",
+     "date": "2026-10-09",
+     "rep": "Luis",
+     "customer": "owner of a roofing company, 15 employees",
+     "question": "What does it cost?",
+     "asked": "Four? I've got payday next Friday. I guess I'll limp along until then. What's it cost?",
+     "answered": true,
+     "said": "For fifteen people, it's a hundred and fifty a month, or forty-five plus seven each.",
+     "quotes": [
+      "For fifteen people, a hundred and fifty a month. Forty-five plus seven each."
+     ]
+    },
+    {
+     "call": "010",
+     "date": "2026-10-09",
+     "rep": "Marcus",
+     "customer": "founder of a tutoring company, 6 employees",
+     "question": "What does it cost for a group of six?",
+     "asked": "Okay. And for six of us?",
+     "answered": true,
+     "said": "It costs eighty-seven dollars a month.",
+     "quotes": [
+      "Eighty-seven dollars a month."
+     ]
+    },
+    {
+     "call": "011",
+     "date": "2026-10-09",
+     "rep": "Dana",
+     "customer": "owner of a hardware store, 11 employees",
+     "question": "What is the monthly price for that number of employees?",
+     "asked": "What's the price for eleven?",
+     "answered": true,
+     "said": "It is a hundred and twenty-two a month.",
+     "quotes": [
+      "A hundred and twenty-two a month."
+     ]
+    },
+    {
+     "call": "011",
+     "date": "2026-10-09",
+     "rep": "Dana",
+     "customer": "owner of a hardware store, 11 employees",
+     "question": "Does the price increase as headcount changes?",
+     "asked": "Is that going to creep up on me?",
+     "answered": true,
+     "said": "It moves with your headcount, starting at forty-five and seven per person.",
+     "quotes": [
+      "It moves with your headcount. Forty-five to start, seven per person."
+     ]
+    },
+    {
+     "call": "014",
+     "date": "2026-10-13",
+     "rep": "Theo",
+     "customer": "co-owner of a restaurant, 28 employees",
+     "question": "How much does the service cost for employees?",
+     "asked": "Hi. We have twenty-eight on payroll. How much?",
+     "answered": true,
+     "said": "It costs two hundred and forty-one a month, with a forty-five base plus seven for each person.",
+     "quotes": [
+      "Two hundred and forty-one a month. That's the forty-five base plus seven for each person."
+     ]
+    },
+    {
+     "call": "014",
+     "date": "2026-10-13",
+     "rep": "Theo",
+     "customer": "co-owner of a restaurant, 28 employees",
+     "question": "How much does the service cost for contractors?",
+     "asked": "We also pay a couple of musicians on weekends. They're not staff.",
+     "answered": true,
+     "said": "Contractors work the same way, seven dollars each, and only in the months you pay them.",
+     "quotes": [
+      "Contractors work the same way, seven dollars each, and only in the months you pay them."
+     ]
+    },
+    {
+     "call": "015",
+     "date": "2026-10-13",
+     "rep": "Marcus",
+     "customer": "director of a daycare, 16 employees",
+     "question": "How much the service costs",
+     "asked": "I might cry. How much is this miracle?",
+     "answered": true,
+     "said": "It costs a hundred and fifty-seven a month for sixteen people.",
+     "quotes": [
+      "A hundred and fifty-seven a month for sixteen people."
+     ]
+    },
+    {
+     "call": "016",
+     "date": "2026-10-14",
+     "rep": "Elena",
+     "customer": "operations manager at a brewery, 13 employees",
+     "question": "What is the price for the plan for thirteen?",
+     "asked": "Good. And the price for thirteen?",
+     "answered": true,
+     "said": "It is one thirty-six a month.",
+     "quotes": [
+      "One thirty-six a month."
+     ]
+    },
+    {
+     "call": "018",
+     "date": "2026-10-14",
+     "rep": "Priya",
+     "customer": "owner of a gym, 21 employees",
+     "question": "Price",
+     "asked": "I did, but it didn't have a price in it.",
+     "answered": true,
+     "said": "For twenty-one people you'd pay a hundred and ninety-two a month.",
+     "quotes": [
+      "Sorry about that. For twenty-one people you'd pay a hundred and ninety-two a month."
+     ]
+    },
+    {
+     "call": "018",
+     "date": "2026-10-14",
+     "rep": "Priya",
+     "customer": "owner of a gym, 21 employees",
+     "question": "How the price is calculated",
+     "asked": "How do you get to that?",
+     "answered": true,
+     "said": "It's forty-five for the account, seven for each employee.",
+     "quotes": [
+      "Forty-five for the account, seven for each employee."
+     ]
+    },
+    {
+     "call": "019",
+     "date": "2026-10-15",
+     "rep": "Theo",
+     "customer": "owner of a print shop, 9 employees",
+     "question": "What the monthly cost is",
+     "asked": "Okay. And cost?",
+     "answered": true,
+     "said": "It costs a hundred and eight a month for nine people.",
+     "quotes": [
+      "A hundred and eight a month for nine people."
+     ]
+    },
+    {
+     "call": "021",
+     "date": "2026-10-15",
+     "rep": "Dana",
+     "customer": "owner of a barber shop, 5 employees",
+     "question": "What is the monthly price?",
+     "asked": "Something simple. Five barbers, that's it. What am I paying?",
+     "answered": true,
+     "said": "It is eighty a month, all in, and that comes to forty-five plus seven a head.",
+     "quotes": [
+      "Eighty a month.",
+      "All in. Forty-five plus seven a head."
+     ]
+    },
+    {
+     "call": "023",
+     "date": "2026-10-16",
+     "rep": "Priya",
+     "customer": "owner of a farm stand, 8 employees",
+     "question": "How much it costs for the steady employees",
+     "asked": "And the eight?",
+     "answered": true,
+     "said": "That's a hundred and one a month.",
+     "quotes": [
+      "That's a hundred and one a month."
+     ]
+    },
+    {
+     "call": "024",
+     "date": "2026-10-19",
+     "rep": "Luis",
+     "customer": "co-owner of a moving company, 24 employees",
+     "question": "What does the service cost?",
+     "asked": "Thank goodness. Money?",
+     "answered": true,
+     "said": "For twenty-four people, it is two hundred and thirteen a month.",
+     "quotes": [
+      "Twenty-four people, so two hundred and thirteen a month."
+     ]
+    },
+    {
+     "call": "025",
+     "date": "2026-10-19",
+     "rep": "Marcus",
+     "customer": "owner of a bookstore, 6 employees",
+     "question": "What the monthly price is",
+     "asked": "Oh, good. That must have been another company. What's the monthly?",
+     "answered": true,
+     "said": "For six people, it’s eighty-seven dollars.",
+     "quotes": [
+      "For six people, eighty-seven dollars."
+     ]
+    },
+    {
+     "call": "027",
+     "date": "2026-10-20",
+     "rep": "Theo",
+     "customer": "principal at a landscape design firm, 12 employees",
+     "question": "what the price is",
+     "asked": "That's a big one for me. I'd want to see that in writing. What's the price?",
+     "answered": true,
+     "said": "It costs a hundred and twenty-nine a month for twelve.",
+     "quotes": [
+      "A hundred and twenty-nine a month for twelve."
+     ]
+    },
+    {
+     "call": "028",
+     "date": "2026-10-20",
+     "rep": "Elena",
+     "customer": "manager at an event staffing company, 35 employees",
+     "question": "What is the monthly cost for the payroll count?",
+     "asked": "Please. What's the cost for the thirty-five?",
+     "answered": true,
+     "said": "It is two hundred and ninety a month.",
+     "quotes": [
+      "Two hundred and ninety a month."
+     ]
+    },
+    {
+     "call": "029",
+     "date": "2026-10-20",
+     "rep": "Priya",
+     "customer": "owner of a day spa, 10 employees",
+     "question": "What is the cost?",
+     "asked": "You too. I've got ten minutes between clients. Cost?",
+     "answered": true,
+     "said": "It is one fifteen a month for ten people.",
+     "quotes": [
+      "One fifteen a month for ten people."
+     ]
+    },
+    {
+     "call": "031",
+     "date": "2026-10-21",
+     "rep": "Luis",
+     "customer": "owner of a wholesale bakery, 20 employees",
+     "question": "What the price is for twenty",
+     "asked": "Well, that's a first. What do you charge for twenty?",
+     "answered": true,
+     "said": "It costs one eighty-five a month.",
+     "quotes": [
+      "One eighty-five a month."
+     ]
+    },
+    {
+     "call": "032",
+     "date": "2026-10-22",
+     "rep": "Marcus",
+     "customer": "co-founder of a software consultancy, 8 employees",
+     "question": "What would the employees cost?",
+     "asked": "Thanks. What would the eight cost?",
+     "answered": true,
+     "said": "A hundred and one a month.",
+     "quotes": [
+      "A hundred and one a month. The contractors are seven each on top, only in months you pay them."
+     ]
+    },
+    {
+     "call": "034",
+     "date": "2026-10-23",
+     "rep": "Elena",
+     "customer": "owner of a tire shop, 9 employees",
+     "question": "What is the monthly price?",
+     "asked": "Hi. Nine guys. How much?",
+     "answered": true,
+     "said": "It is a hundred and eight a month.",
+     "quotes": [
+      "A hundred and eight a month."
+     ]
+    },
+    {
+     "call": "035",
+     "date": "2026-10-23",
+     "rep": "Theo",
+     "customer": "owner of a catering company, 23 employees",
+     "question": "What would payroll cost for a certain number of people?",
+     "asked": "Excellent. And twenty-three people would cost me?",
+     "answered": true,
+     "said": "It costs two hundred and six a month, with forty-five plus seven per person.",
+     "quotes": [
+      "Two hundred and six a month. Forty-five plus seven per person."
+     ]
+    },
+    {
+     "call": "037",
+     "date": "2026-10-26",
+     "rep": "Marcus",
+     "customer": "owner of a yoga studio, 5 employees",
+     "question": "How employees are billed",
+     "asked": "And the five?",
+     "answered": true,
+     "said": "The five employees are eighty a month in total, which is the forty-five base with seven each.",
+     "quotes": [
+      "Eighty a month in total. That's the forty-five base with seven each."
+     ]
+    },
+    {
+     "call": "041",
+     "date": "2026-11-02",
+     "rep": "Dana",
+     "customer": "owner of a pizza restaurant, 16 employees",
+     "question": "What does the company charge for a sixteen-person plan?",
+     "asked": "Hot. Sorry, pizza joke. What do you charge for sixteen?",
+     "answered": true,
+     "said": "A hundred and fifty-seven a month, plus forty-five plus seven each.",
+     "quotes": [
+      "A hundred and fifty-seven a month. Forty-five plus seven each."
+     ]
+    },
+    {
+     "call": "043",
+     "date": "2026-11-02",
+     "rep": "Elena",
+     "customer": "owner of a pharmacy, 18 employees",
+     "question": "What the monthly cost is",
+     "asked": "The cost?",
+     "answered": true,
+     "said": "It is one seventy-one a month.",
+     "quotes": [
+      "One seventy-one a month."
+     ]
+    },
+    {
+     "call": "044",
+     "date": "2026-11-02",
+     "rep": "Priya",
+     "customer": "owner of a garage door company, 12 employees",
+     "question": "What the monthly price is for that plan",
+     "asked": "Good, that's how I run my own business. Twelve guys, what's that?",
+     "answered": true,
+     "said": "It is a hundred and twenty-nine a month.",
+     "quotes": [
+      "A hundred and twenty-nine a month."
+     ]
+    },
+    {
+     "call": "045",
+     "date": "2026-11-03",
+     "rep": "Luis",
+     "customer": "owner of a sign shop, 9 employees",
+     "question": "how much it costs for nine people",
+     "asked": "And nine people would be?",
+     "answered": true,
+     "said": "It is one hundred and eight a month.",
+     "quotes": [
+      "One hundred and eight a month."
+     ]
+    },
+    {
+     "call": "046",
+     "date": "2026-11-03",
+     "rep": "Theo",
+     "customer": "owner of a pet grooming business, 8 employees",
+     "question": "What the monthly price is for eight people",
+     "asked": "That works. What's it cost for eight?",
+     "answered": true,
+     "said": "It costs a hundred and one a month, forty-five plus seven each.",
+     "quotes": [
+      "A hundred and one a month, forty-five plus seven each."
+     ]
+    },
+    {
+     "call": "049",
+     "date": "2026-11-04",
+     "rep": "Elena",
+     "customer": "owner of a hair salon, 11 employees",
+     "question": "How much does it cost?",
+     "asked": "How much, how long, and does it talk to QuickBooks Online.",
+     "answered": true,
+     "said": "It costs a hundred and twenty-two a month.",
+     "quotes": [
+      "A hundred and twenty-two a month, two weeks, and yes."
+     ]
+    },
+    {
+     "call": "051",
+     "date": "2026-11-04",
+     "rep": "Elena",
+     "customer": "general manager of a small hotel, 38 employees",
+     "question": "What is the monthly price?",
+     "asked": "Good. Thirty-eight people. What's the monthly?",
+     "answered": true,
+     "said": "The monthly price is three hundred and eleven.",
+     "quotes": [
+      "Three hundred and eleven."
+     ]
+    },
+    {
+     "call": "053",
+     "date": "2026-11-05",
+     "rep": "Priya",
+     "customer": "administrator at a physical therapy clinic, 14 employees",
+     "question": "What is the monthly price for the service?",
+     "asked": "I'm comparing prices. Fourteen people.",
+     "answered": true,
+     "said": "It's a hundred and forty-three a month.",
+     "quotes": [
+      "A hundred and forty-three a month."
+     ]
+    },
+    {
+     "call": "054",
+     "date": "2026-11-05",
+     "rep": "Theo",
+     "customer": "manager of a bowling alley, 25 employees",
+     "question": "The monthly price for the other one",
+     "asked": "And my twenty-five?",
+     "answered": true,
+     "said": "It is two hundred and twenty a month.",
+     "quotes": [
+      "Two hundred and twenty a month."
+     ]
+    },
+    {
+     "call": "055",
+     "date": "2026-11-05",
+     "rep": "Marcus",
+     "customer": "owner of a candle company, 6 employees",
+     "question": "What does it cost to use the payroll service?",
+     "asked": "I just want to pay six people without a headache. What does that cost?",
+     "answered": true,
+     "said": "It costs eighty-seven a month.",
+     "quotes": [
+      "Eighty-seven a month."
+     ]
+    },
+    {
+     "call": "057",
+     "date": "2026-11-06",
+     "rep": "Theo",
+     "customer": "owner of a laundromat, 5 employees",
+     "question": "What is the monthly price and is it worth it for a small team?",
+     "asked": "Hi, dear. I've only got five girls. Is it worth it for five?",
+     "answered": true,
+     "said": "It's eighty a month.",
+     "quotes": [
+      "It's eighty a month, so you tell me."
+     ]
+    }
+   ],
+   "recent": [
+    {
+     "call": "041",
+     "date": "2026-11-02",
+     "rep": "Dana",
+     "customer": "owner of a pizza restaurant, 16 employees",
+     "question": "What does the company charge for a sixteen-person plan?",
+     "asked": "Hot. Sorry, pizza joke. What do you charge for sixteen?",
+     "answered": true,
+     "said": "A hundred and fifty-seven a month, plus forty-five plus seven each.",
+     "quotes": [
+      "A hundred and fifty-seven a month. Forty-five plus seven each."
+     ]
+    },
+    {
+     "call": "043",
+     "date": "2026-11-02",
+     "rep": "Elena",
+     "customer": "owner of a pharmacy, 18 employees",
+     "question": "What the monthly cost is",
+     "asked": "The cost?",
+     "answered": true,
+     "said": "It is one seventy-one a month.",
+     "quotes": [
+      "One seventy-one a month."
+     ]
+    },
+    {
+     "call": "044",
+     "date": "2026-11-02",
+     "rep": "Priya",
+     "customer": "owner of a garage door company, 12 employees",
+     "question": "What the monthly price is for that plan",
+     "asked": "Good, that's how I run my own business. Twelve guys, what's that?",
+     "answered": true,
+     "said": "It is a hundred and twenty-nine a month.",
+     "quotes": [
+      "A hundred and twenty-nine a month."
+     ]
+    },
+    {
+     "call": "045",
+     "date": "2026-11-03",
+     "rep": "Luis",
+     "customer": "owner of a sign shop, 9 employees",
+     "question": "how much it costs for nine people",
+     "asked": "And nine people would be?",
+     "answered": true,
+     "said": "It is one hundred and eight a month.",
+     "quotes": [
+      "One hundred and eight a month."
+     ]
+    },
+    {
+     "call": "046",
+     "date": "2026-11-03",
+     "rep": "Theo",
+     "customer": "owner of a pet grooming business, 8 employees",
+     "question": "What the monthly price is for eight people",
+     "asked": "That works. What's it cost for eight?",
+     "answered": true,
+     "said": "It costs a hundred and one a month, forty-five plus seven each.",
+     "quotes": [
+      "A hundred and one a month, forty-five plus seven each."
+     ]
+    },
+    {
+     "call": "049",
+     "date": "2026-11-04",
+     "rep": "Elena",
+     "customer": "owner of a hair salon, 11 employees",
+     "question": "How much does it cost?",
+     "asked": "How much, how long, and does it talk to QuickBooks Online.",
+     "answered": true,
+     "said": "It costs a hundred and twenty-two a month.",
+     "quotes": [
+      "A hundred and twenty-two a month, two weeks, and yes."
+     ]
+    },
+    {
+     "call": "051",
+     "date": "2026-11-04",
+     "rep": "Elena",
+     "customer": "general manager of a small hotel, 38 employees",
+     "question": "What is the monthly price?",
+     "asked": "Good. Thirty-eight people. What's the monthly?",
+     "answered": true,
+     "said": "The monthly price is three hundred and eleven.",
+     "quotes": [
+      "Three hundred and eleven."
+     ]
+    },
+    {
+     "call": "053",
+     "date": "2026-11-05",
+     "rep": "Priya",
+     "customer": "administrator at a physical therapy clinic, 14 employees",
+     "question": "What is the monthly price for the service?",
+     "asked": "I'm comparing prices. Fourteen people.",
+     "answered": true,
+     "said": "It's a hundred and forty-three a month.",
+     "quotes": [
+      "A hundred and forty-three a month."
+     ]
+    },
+    {
+     "call": "054",
+     "date": "2026-11-05",
+     "rep": "Theo",
+     "customer": "manager of a bowling alley, 25 employees",
+     "question": "The monthly price for the other one",
+     "asked": "And my twenty-five?",
+     "answered": true,
+     "said": "It is two hundred and twenty a month.",
+     "quotes": [
+      "Two hundred and twenty a month."
+     ]
+    },
+    {
+     "call": "055",
+     "date": "2026-11-05",
+     "rep": "Marcus",
+     "customer": "owner of a candle company, 6 employees",
+     "question": "What does it cost to use the payroll service?",
+     "asked": "I just want to pay six people without a headache. What does that cost?",
+     "answered": true,
+     "said": "It costs eighty-seven a month.",
+     "quotes": [
+      "Eighty-seven a month."
+     ]
+    },
+    {
+     "call": "057",
+     "date": "2026-11-06",
+     "rep": "Theo",
+     "customer": "owner of a laundromat, 5 employees",
+     "question": "What is the monthly price and is it worth it for a small team?",
+     "asked": "Hi, dear. I've only got five girls. Is it worth it for five?",
+     "answered": true,
+     "said": "It's eighty a month.",
+     "quotes": [
+      "It's eighty a month, so you tell me."
+     ]
+    }
+   ],
+   "versions": [
+    {
+     "answer": "Payroll costs $45 a month plus $7 per employee; one rep also said contractors are $7 each in the months you pay them.",
+     "calls": [
+      "001",
+      "003",
+      "004",
+      "005",
+      "006",
+      "007",
+      "009",
+      "010",
+      "011",
+      "011",
+      "014",
+      "014",
+      "015",
+      "016",
+      "018",
+      "018",
+      "019",
+      "021",
+      "023",
+      "024",
+      "025",
+      "027",
+      "028",
+      "029",
+      "031",
+      "032",
+      "034",
+      "035",
+      "037"
+     ]
+    }
+   ],
+   "draft": "The reps consistently said payroll is $45 per month plus $7 per employee. Two reps also added that contractors are $7 each in the months you pay them.",
+   "status": "Up to date",
+   "approved": {
+    "text": "$45 a month plus $7 for each employee.",
+    "by": "Head of sales",
+    "on": "2026-11-01"
+   },
+   "history": [],
+   "conflicts": [],
+   "unsure": []
+  },
+  {
+   "id": "q02",
+   "question": "Can I pay contractors through the service?",
+   "also": [],
+   "topic": "Price and contract",
+   "heard": [
+    {
+     "call": "002",
+     "date": "2026-10-08",
+     "rep": "Luis",
+     "customer": "office manager at a landscaping company, 14 employees",
+     "question": "Whether contractors or 1099 workers can be paid through the service",
+     "asked": "Hmm. Okay. We also bring in a few guys in spring who aren't employees, they're on 1099s. Can those go through you?",
+     "answered": true,
+     "said": "Contractors are fine.",
+     "quotes": [
+      "Yes, contractors are fine. It's seven dollars each, and only for the months you pay them."
+     ]
+    },
+    {
+     "call": "002",
+     "date": "2026-10-08",
+     "rep": "Luis",
+     "customer": "office manager at a landscaping company, 14 employees",
+     "question": "What the service costs for contractors",
+     "asked": "Hmm. Okay. We also bring in a few guys in spring who aren't employees, they're on 1099s. Can those go through you?",
+     "answered": true,
+     "said": "It costs seven dollars each, and only for the months you pay them.",
+     "quotes": [
+      "Yes, contractors are fine. It's seven dollars each, and only for the months you pay them."
+     ]
+    },
+    {
+     "call": "008",
+     "date": "2026-10-08",
+     "rep": "Priya",
+     "customer": "owner of a cleaning company, 22 employees",
+     "question": "Whether subcontractors can use the same payroll system as employees",
+     "asked": "Every other Friday. I've got twenty-two on staff and maybe five subcontractors who come and go. Would the subs go through the same system?",
+     "answered": true,
+     "said": "They can use the same system.",
+     "quotes": [
+      "They can. It's seven dollars for each one, and you only pay it in a month where you've actually paid them."
+     ]
+    },
+    {
+     "call": "008",
+     "date": "2026-10-08",
+     "rep": "Priya",
+     "customer": "owner of a cleaning company, 22 employees",
+     "question": "How much it costs to pay subcontractors through the system",
+     "asked": "Every other Friday. I've got twenty-two on staff and maybe five subcontractors who come and go. Would the subs go through the same system?",
+     "answered": true,
+     "said": "It is seven dollars for each one, and you only pay it in a month where you've actually paid them.",
+     "quotes": [
+      "They can. It's seven dollars for each one, and you only pay it in a month where you've actually paid them."
+     ]
+    },
+    {
+     "call": "023",
+     "date": "2026-10-16",
+     "rep": "Priya",
+     "customer": "owner of a farm stand, 8 employees",
+     "question": "Whether contractors are supported",
+     "asked": "Eight steady ones. Then I get pickers in the fall and they're contractors. Do you do those?",
+     "answered": true,
+     "said": "Yes, they're seven dollars each, and just in the months you pay them.",
+     "quotes": [
+      "Yes. They're seven dollars each, and just in the months you pay them."
+     ]
+    },
+    {
+     "call": "028",
+     "date": "2026-10-20",
+     "rep": "Elena",
+     "customer": "manager at an event staffing company, 35 employees",
+     "question": "How are freelancers charged?",
+     "asked": "Thirty-five on payroll and a pile of freelancers.",
+     "answered": true,
+     "said": "They are seven dollars for each one, only when you pay them.",
+     "quotes": [
+      "The freelancers are easy. Seven dollars for each one, only when you pay them."
+     ]
+    },
+    {
+     "call": "037",
+     "date": "2026-10-26",
+     "rep": "Marcus",
+     "customer": "owner of a yoga studio, 5 employees",
+     "question": "How contractor teachers are billed",
+     "asked": "Five employees, and about ten teachers who are contractors. How would that work?",
+     "answered": true,
+     "said": "The contractor teachers are seven dollars each in months when they teach and get paid, and you do not pay for them in months they take off.",
+     "quotes": [
+      "The ten are seven dollars each, in months when they teach and get paid. If someone takes a month off, you don't pay for them."
+     ]
+    },
+    {
+     "call": "047",
+     "date": "2026-11-03",
+     "rep": "Dana",
+     "customer": "owner of a garden center, 20 employees",
+     "question": "What is the monthly price for staff and contractors?",
+     "asked": "Hello! Twenty staff, and a few contractors who build decks for us. What would I pay?",
+     "answered": true,
+     "said": "It is one eighty-five a month for staff, and contractors are seven dollars each only in the months you pay them.",
+     "quotes": [
+      "One eighty-five a month for your staff. The contractors are seven dollars each, only in the months you pay them."
+     ]
+    },
+    {
+     "call": "054",
+     "date": "2026-11-05",
+     "rep": "Theo",
+     "customer": "manager of a bowling alley, 25 employees",
+     "question": "How monthly payment works for a contractor",
+     "asked": "Okay. What about a DJ I pay once a month? He's a contractor.",
+     "answered": true,
+     "said": "A contractor is fine, and it is seven dollars for any month you pay him.",
+     "quotes": [
+      "That's fine. Seven dollars for any month you pay him."
+     ]
+    },
+    {
+     "call": "059",
+     "date": "2026-11-06",
+     "rep": "Marcus",
+     "customer": "producer at a community theater, 13 employees",
+     "question": "How does billing work for the actors, including when there are no shows?",
+     "asked": "Thirteen on staff, and a different cast every show. The actors are contractors.",
+     "answered": true,
+     "said": "You pay seven dollars for each actor only in the months you pay them, so between shows it is nothing, and your thirteen would be a hundred and thirty-six a month.",
+     "quotes": [
+      "Then you'd pay seven dollars for each actor, only in the months you pay them.",
+      "Right. Your thirteen would be a hundred and thirty-six a month."
+     ]
+    }
+   ],
+   "recent": [
+    {
+     "call": "047",
+     "date": "2026-11-03",
+     "rep": "Dana",
+     "customer": "owner of a garden center, 20 employees",
+     "question": "What is the monthly price for staff and contractors?",
+     "asked": "Hello! Twenty staff, and a few contractors who build decks for us. What would I pay?",
+     "answered": true,
+     "said": "It is one eighty-five a month for staff, and contractors are seven dollars each only in the months you pay them.",
+     "quotes": [
+      "One eighty-five a month for your staff. The contractors are seven dollars each, only in the months you pay them."
+     ]
+    },
+    {
+     "call": "054",
+     "date": "2026-11-05",
+     "rep": "Theo",
+     "customer": "manager of a bowling alley, 25 employees",
+     "question": "How monthly payment works for a contractor",
+     "asked": "Okay. What about a DJ I pay once a month? He's a contractor.",
+     "answered": true,
+     "said": "A contractor is fine, and it is seven dollars for any month you pay him.",
+     "quotes": [
+      "That's fine. Seven dollars for any month you pay him."
+     ]
+    },
+    {
+     "call": "059",
+     "date": "2026-11-06",
+     "rep": "Marcus",
+     "customer": "producer at a community theater, 13 employees",
+     "question": "How does billing work for the actors, including when there are no shows?",
+     "asked": "Thirteen on staff, and a different cast every show. The actors are contractors.",
+     "answered": true,
+     "said": "You pay seven dollars for each actor only in the months you pay them, so between shows it is nothing, and your thirteen would be a hundred and thirty-six a month.",
+     "quotes": [
+      "Then you'd pay seven dollars for each actor, only in the months you pay them.",
+      "Right. Your thirteen would be a hundred and thirty-six a month."
+     ]
+    }
+   ],
+   "versions": [
+    {
+     "answer": "Yes—contractors/subcontractors/freelancers can go through the service. The reps said it’s $7 per person, charged only in the months you actually pay them.",
+     "calls": [
+      "002",
+      "002",
+      "008",
+      "008",
+      "023",
+      "028",
+      "037"
+     ]
+    }
+   ],
+   "draft": "Yes. According to the reps, contractors can be paid through the service for $7 each, and you only pay for the months when they’re actually paid.",
+   "status": "Up to date",
+   "approved": {
+    "text": "Yes. It's $7 for each contractor, only in months when you pay them.",
+    "by": "Head of sales",
+    "on": "2026-11-01"
+   },
+   "history": [],
+   "conflicts": [],
+   "unsure": []
+  },
+  {
+   "id": "q03",
+   "question": "Is there a contract or cancellation fee?",
+   "also": [],
+   "topic": "Price and contract",
+   "heard": [
+    {
+     "call": "003",
+     "date": "2026-10-09",
+     "rep": "Priya",
+     "customer": "co-owner of a design studio, 6 employees",
+     "question": "Is there a one-year contract or lock-in?",
+     "asked": "Wow, okay. And I assume you're locked in for a year with these things, like everyone else.",
+     "answered": false,
+     "said": "",
+     "quotes": []
+    },
+    {
+     "call": "004",
+     "date": "2026-10-06",
+     "rep": "Marcus",
+     "customer": "owner of a nail salon, 7 employees",
+     "question": "How long is the contract and is there a cancellation fee?",
+     "asked": "And I'm signing up for how long?",
+     "answered": true,
+     "said": "It is month to month, and if you leave, there's no fee.",
+     "quotes": [
+      "You're not. It's month to month. If you leave, there's no fee."
+     ]
+    },
+    {
+     "call": "008",
+     "date": "2026-10-08",
+     "rep": "Priya",
+     "customer": "owner of a cleaning company, 22 employees",
+     "question": "Whether there is a contract and what happens if the team does not like the system",
+     "asked": "And if my team hates it?",
+     "answered": true,
+     "said": "There isn't a contract, and you just pay month by month.",
+     "quotes": [
+      "Then you leave. There isn't a contract, you just pay month by month."
+     ]
+    },
+    {
+     "call": "012",
+     "date": "2026-10-12",
+     "rep": "Elena",
+     "customer": "owner of a flower shop, 5 employees",
+     "question": "Whether there is a yearly commitment and whether there is a fee to cancel",
+     "asked": "Good. And do I have to commit to the whole year? Because January is dead for us.",
+     "answered": true,
+     "said": "You go month to month, you can stop whenever you want, and there is no fee.",
+     "quotes": [
+      "No, you go month to month and you can stop whenever you want. No fee."
+     ]
+    },
+    {
+     "call": "018",
+     "date": "2026-10-14",
+     "rep": "Priya",
+     "customer": "owner of a gym, 21 employees",
+     "question": "Whether there is a lock-in or cancellation fee",
+     "asked": "And do you lock people in?",
+     "answered": true,
+     "said": "It's monthly and there's no charge for leaving.",
+     "quotes": [
+      "No. It's monthly and there's no charge for leaving."
+     ]
+    },
+    {
+     "call": "021",
+     "date": "2026-10-15",
+     "rep": "Dana",
+     "customer": "owner of a barber shop, 5 employees",
+     "question": "Can I cancel without a contract or fee?",
+     "asked": "And if I want to quit?",
+     "answered": true,
+     "said": "You can quit, and there is no contract and no fee.",
+     "quotes": [
+      "Then you quit. No contract, no fee."
+     ]
+    },
+    {
+     "call": "025",
+     "date": "2026-10-19",
+     "rep": "Marcus",
+     "customer": "owner of a bookstore, 6 employees",
+     "question": "Whether there is a fee to cancel and whether there is a contract",
+     "asked": "I read online that you charge people to cancel.",
+     "answered": true,
+     "said": "There’s no contract and no fee for canceling.",
+     "quotes": [
+      "That's not right. There's no contract and there's no fee for canceling. You pay by the month."
+     ]
+    },
+    {
+     "call": "030",
+     "date": "2026-10-21",
+     "rep": "Theo",
+     "customer": "general manager at a heating and cooling company, 26 employees",
+     "question": "Whether there is a long-term contract",
+     "asked": "Do I have to sign anything long term?",
+     "answered": true,
+     "said": "The rep said it is month to month and you can cancel when you want.",
+     "quotes": [
+      "No. Month to month, cancel when you want."
+     ]
+    },
+    {
+     "call": "034",
+     "date": "2026-10-23",
+     "rep": "Elena",
+     "customer": "owner of a tire shop, 9 employees",
+     "question": "Is it billed yearly or monthly, and can the service be stopped anytime?",
+     "asked": "Is that for a year?",
+     "answered": true,
+     "said": "It is per month, you can stop at any point, and they do not do yearly contracts.",
+     "quotes": [
+      "Per month, and you can stop at any point. We don't do yearly contracts."
+     ]
+    },
+    {
+     "call": "037",
+     "date": "2026-10-26",
+     "rep": "Marcus",
+     "customer": "owner of a yoga studio, 5 employees",
+     "question": "Whether there is a contract and how cancellation works",
+     "asked": "And I'm not signing my life away?",
+     "answered": true,
+     "said": "There is no contract, and you can leave any month without a fee.",
+     "quotes": [
+      "No contract. You can leave any month without a fee."
+     ]
+    },
+    {
+     "call": "044",
+     "date": "2026-11-02",
+     "rep": "Priya",
+     "customer": "owner of a garage door company, 12 employees",
+     "question": "Whether there is a contract and cancellation fee",
+     "asked": "Hey. Is there a contract?",
+     "answered": true,
+     "said": "There is no contract, you pay monthly, and you can stop without a fee.",
+     "quotes": [
+      "No contract. You pay monthly and you can stop without a fee."
+     ]
+    },
+    {
+     "call": "050",
+     "date": "2026-11-04",
+     "rep": "Luis",
+     "customer": "owner of a paving company, 30 employees",
+     "question": "Does the customer have to sign a yearly contract?",
+     "asked": "Do I have to sign for a year?",
+     "answered": true,
+     "said": "The rep said no, it’s month to month.",
+     "quotes": [
+      "No, it's month to month."
+     ]
+    },
+    {
+     "call": "056",
+     "date": "2026-11-05",
+     "rep": "Dana",
+     "customer": "controller at a machine shop, 33 employees",
+     "question": "What are the contract terms?",
+     "asked": "Good, that makes sense. Contract terms?",
+     "answered": true,
+     "said": "It is month to month with no cancellation fee.",
+     "quotes": [
+      "Month to month. No cancellation fee."
+     ]
+    },
+    {
+     "call": "059",
+     "date": "2026-11-06",
+     "rep": "Marcus",
+     "customer": "producer at a community theater, 13 employees",
+     "question": "Can the customer cancel if funding falls through, and is there a contract or fee?",
+     "asked": "Our funding is up in the air. Can we get out if it falls through?",
+     "answered": true,
+     "said": "Yes, you can get out whenever you like, and there is no contract and no fee.",
+     "quotes": [
+      "Yes, whenever you like. There's no contract and no fee."
+     ]
+    }
+   ],
+   "recent": [
+    {
+     "call": "044",
+     "date": "2026-11-02",
+     "rep": "Priya",
+     "customer": "owner of a garage door company, 12 employees",
+     "question": "Whether there is a contract and cancellation fee",
+     "asked": "Hey. Is there a contract?",
+     "answered": true,
+     "said": "There is no contract, you pay monthly, and you can stop without a fee.",
+     "quotes": [
+      "No contract. You pay monthly and you can stop without a fee."
+     ]
+    },
+    {
+     "call": "050",
+     "date": "2026-11-04",
+     "rep": "Luis",
+     "customer": "owner of a paving company, 30 employees",
+     "question": "Does the customer have to sign a yearly contract?",
+     "asked": "Do I have to sign for a year?",
+     "answered": true,
+     "said": "The rep said no, it’s month to month.",
+     "quotes": [
+      "No, it's month to month."
+     ]
+    },
+    {
+     "call": "056",
+     "date": "2026-11-05",
+     "rep": "Dana",
+     "customer": "controller at a machine shop, 33 employees",
+     "question": "What are the contract terms?",
+     "asked": "Good, that makes sense. Contract terms?",
+     "answered": true,
+     "said": "It is month to month with no cancellation fee.",
+     "quotes": [
+      "Month to month. No cancellation fee."
+     ]
+    },
+    {
+     "call": "059",
+     "date": "2026-11-06",
+     "rep": "Marcus",
+     "customer": "producer at a community theater, 13 employees",
+     "question": "Can the customer cancel if funding falls through, and is there a contract or fee?",
+     "asked": "Our funding is up in the air. Can we get out if it falls through?",
+     "answered": true,
+     "said": "Yes, you can get out whenever you like, and there is no contract and no fee.",
+     "quotes": [
+      "Yes, whenever you like. There's no contract and no fee."
+     ]
+    }
+   ],
+   "versions": [
+    {
+     "answer": "It’s month to month, with no contract and no cancellation fee. You can cancel or leave whenever you want, and there are no yearly commitments.",
+     "calls": [
+      "004",
+      "008",
+      "012",
+      "018",
+      "021",
+      "025",
+      "030",
+      "034",
+      "037"
+     ]
+    }
+   ],
+   "draft": "There’s no contract or cancellation fee. It’s month to month, and you can cancel whenever you want.",
+   "status": "Up to date",
+   "approved": {
+    "text": "No. You pay month to month and there's no cancellation fee.",
+    "by": "Head of sales",
+    "on": "2026-11-01"
+   },
+   "history": [],
+   "conflicts": [],
+   "unsure": []
+  },
+  {
+   "id": "q04",
+   "question": "Can I get the terms in writing?",
+   "also": [],
+   "topic": "Price and contract",
+   "heard": [
+    {
+     "call": "022",
+     "date": "2026-10-16",
+     "rep": "Elena",
+     "customer": "practice manager at a dental office, 17 employees",
+     "question": "Whether the company can send a proposal",
+     "asked": "Then I think we're done. Could you send a proposal?",
+     "answered": false,
+     "said": "",
+     "quotes": []
+    },
+    {
+     "call": "027",
+     "date": "2026-10-20",
+     "rep": "Theo",
+     "customer": "principal at a landscape design firm, 12 employees",
+     "question": "whether the terms or liability would be put in writing",
+     "asked": "That's a big one for me. I'd want to see that in writing. What's the price?",
+     "answered": false,
+     "said": "",
+     "quotes": []
+    },
+    {
+     "call": "056",
+     "date": "2026-11-05",
+     "rep": "Dana",
+     "customer": "controller at a machine shop, 33 employees",
+     "question": "Can they get a quote in writing?",
+     "asked": "Then I need a quote in writing and I'm happy.",
+     "answered": true,
+     "said": "They will have it this afternoon.",
+     "quotes": [
+      "You'll have it this afternoon."
+     ]
+    }
+   ],
+   "recent": [
+    {
+     "call": "056",
+     "date": "2026-11-05",
+     "rep": "Dana",
+     "customer": "controller at a machine shop, 33 employees",
+     "question": "Can they get a quote in writing?",
+     "asked": "Then I need a quote in writing and I'm happy.",
+     "answered": true,
+     "said": "They will have it this afternoon.",
+     "quotes": [
+      "You'll have it this afternoon."
+     ]
+    }
+   ],
+   "versions": [
+    {
+     "answer": "Yes — you'll have it this afternoon.",
+     "calls": [
+      "056"
+     ]
+    }
+   ],
+   "draft": "Yes — they’ll have it this afternoon.",
+   "status": "No good answer",
+   "approved": null,
+   "history": [],
+   "conflicts": [],
+   "unsure": []
+  },
+  {
+   "id": "q05",
+   "question": "How long does setup take?",
+   "also": [],
+   "topic": "Setup and switching",
+   "heard": [
+    {
+     "call": "001",
+     "date": "2026-10-06",
+     "rep": "Dana",
+     "customer": "owner of a bakery, 9 employees",
+     "question": "How long does setup take before it can be used?",
+     "asked": "Okay. That's less than I thought. And how long before I can actually use it?",
+     "answered": true,
+     "said": "Most people are up and running in two weeks.",
+     "quotes": [
+      "Most people are up and running in two weeks. We'd send you a list of what we need, and the main thing is your employees' bank details."
+     ]
+    },
+    {
+     "call": "002",
+     "date": "2026-10-08",
+     "rep": "Luis",
+     "customer": "office manager at a landscaping company, 14 employees",
+     "question": "How long setup takes for everyone",
+     "asked": "Four weeks for everybody, or just for a company our size?",
+     "answered": true,
+     "said": "It takes about four weeks to get everybody set up.",
+     "quotes": [
+      "I know. But you'd want to start getting ready before that anyway, because it takes about four weeks to get everybody set up.",
+      "Everybody. That's just how long it takes."
+     ]
+    },
+    {
+     "call": "005",
+     "date": "2026-10-07",
+     "rep": "Dana",
+     "customer": "owner of a coffee shop, 12 employees",
+     "question": "How long does setup take before the store can be running?",
+     "asked": "Okay. I've got a new store opening on November first. Could we be running by then?",
+     "answered": true,
+     "said": "It is normally two weeks from when you send us your details.",
+     "quotes": [
+      "Yes, easily. It's normally two weeks from when you send us your details."
+     ]
+    },
+    {
+     "call": "006",
+     "date": "2026-10-07",
+     "rep": "Theo",
+     "customer": "practice manager at a vet clinic, 18 employees",
+     "question": "How long does the payroll setup or switch take?",
+     "asked": "Good. And how long does the whole thing take?",
+     "answered": false,
+     "said": "",
+     "quotes": []
+    },
+    {
+     "call": "008",
+     "date": "2026-10-08",
+     "rep": "Priya",
+     "customer": "owner of a cleaning company, 22 employees",
+     "question": "How quickly the company can get set up and stop using checks",
+     "asked": "Oh, that's fair. How quickly could we get off the checks?",
+     "answered": true,
+     "said": "It takes about two weeks to get you set up.",
+     "quotes": [
+      "About two weeks to get you set up."
+     ]
+    },
+    {
+     "call": "009",
+     "date": "2026-10-09",
+     "rep": "Luis",
+     "customer": "owner of a roofing company, 15 employees",
+     "question": "How soon will we go live?",
+     "asked": "How soon are we live?",
+     "answered": true,
+     "said": "Four weeks, and that's what they plan for with everyone.",
+     "quotes": [
+      "Four weeks. That's what we plan for with everyone."
+     ]
+    },
+    {
+     "call": "012",
+     "date": "2026-10-12",
+     "rep": "Elena",
+     "customer": "owner of a flower shop, 5 employees",
+     "question": "When the service can be ready",
+     "asked": "Good. I need to be ready before the holidays, so timing is my big one.",
+     "answered": true,
+     "said": "They’re usually done in two weeks, and if you send your information this week you’d be fine for November.",
+     "quotes": [
+      "We're usually done in two weeks. If you send your information this week you'd be fine for November."
+     ]
+    },
+    {
+     "call": "013",
+     "date": "2026-10-12",
+     "rep": "Luis",
+     "customer": "office manager at a plumbing company, 19 employees",
+     "question": "When the paperwork would need to start if they hold off",
+     "asked": "He won't like that. If we did hold off, when would we need to start the paperwork?",
+     "answered": true,
+     "said": "The rep said to start the paperwork in early December because it takes four weeks to set anybody up.",
+     "quotes": [
+      "Early December. It takes four weeks to set anybody up."
+     ]
+    },
+    {
+     "call": "015",
+     "date": "2026-10-13",
+     "rep": "Marcus",
+     "customer": "director of a daycare, 16 employees",
+     "question": "How long it takes to hand over payroll",
+     "asked": "Sixteen. And I do payroll myself, after bedtime. How long would it take to hand it over?",
+     "answered": true,
+     "said": "Plan on two weeks, and most of it is waiting for bank details.",
+     "quotes": [
+      "Plan on two weeks.",
+      "Two weeks is typical. Most of it is waiting for bank details."
+     ]
+    },
+    {
+     "call": "017",
+     "date": "2026-10-14",
+     "rep": "Dana",
+     "customer": "office manager at an accounting firm, 10 employees",
+     "question": "How long is onboarding?",
+     "asked": "That's fine, we're online. Second question. How long is onboarding?",
+     "answered": true,
+     "said": "Onboarding takes two weeks for most firms.",
+     "quotes": [
+      "Two weeks for most firms."
+     ]
+    },
+    {
+     "call": "019",
+     "date": "2026-10-15",
+     "rep": "Theo",
+     "customer": "owner of a print shop, 9 employees",
+     "question": "How long it takes to get up and running",
+     "asked": "That's a relief. How long until we'd be up and running?",
+     "answered": false,
+     "said": "",
+     "quotes": []
+    },
+    {
+     "call": "026",
+     "date": "2026-10-19",
+     "rep": "Dana",
+     "customer": "owner of a bike shop, 7 employees",
+     "question": "How long does the company need to get started?",
+     "asked": "She's very organized. How long do you need?",
+     "answered": true,
+     "said": "They need two weeks, give or take.",
+     "quotes": [
+      "Two weeks, give or take."
+     ]
+    },
+    {
+     "call": "029",
+     "date": "2026-10-20",
+     "rep": "Priya",
+     "customer": "owner of a day spa, 10 employees",
+     "question": "How long does it take to switch it on?",
+     "asked": "Okay. How long to switch it on?",
+     "answered": true,
+     "said": "It takes two weeks.",
+     "quotes": [
+      "Two weeks."
+     ]
+    },
+    {
+     "call": "031",
+     "date": "2026-10-21",
+     "rep": "Luis",
+     "customer": "owner of a wholesale bakery, 20 employees",
+     "question": "How long setup takes before the service is rolling",
+     "asked": "And how long before we're rolling?",
+     "answered": true,
+     "said": "It takes four weeks from when you sign up.",
+     "quotes": [
+      "Four weeks from when you sign up. It's the same for everybody."
+     ]
+    },
+    {
+     "call": "035",
+     "date": "2026-10-23",
+     "rep": "Theo",
+     "customer": "owner of a catering company, 23 employees",
+     "question": "How long will payroll setup take, and what could make it take longer?",
+     "asked": "Hi. I have a big wedding season behind me and I finally have time to fix payroll. How long will it take?",
+     "answered": true,
+     "said": "It depends on the company, and lots of different things can make it take longer.",
+     "quotes": [
+      "Hard to say. It depends on the company.",
+      "All sorts of things."
+     ]
+    },
+    {
+     "call": "037",
+     "date": "2026-10-26",
+     "rep": "Marcus",
+     "customer": "owner of a yoga studio, 5 employees",
+     "question": "How soon the service starts",
+     "asked": "Okay. How soon?",
+     "answered": true,
+     "said": "It starts in two weeks.",
+     "quotes": [
+      "Two weeks."
+     ]
+    },
+    {
+     "call": "038",
+     "date": "2026-10-27",
+     "rep": "Luis",
+     "customer": "warehouse manager at a distributor, 40 employees",
+     "question": "How long does getting started take?",
+     "asked": "And getting started?",
+     "answered": true,
+     "said": "Getting started takes four weeks, like all our customers.",
+     "quotes": [
+      "Four weeks, like all our customers."
+     ]
+    },
+    {
+     "call": "040",
+     "date": "2026-10-30",
+     "rep": "Dana",
+     "customer": "studio manager at an architecture firm, 14 employees",
+     "question": "How long does the move take?",
+     "asked": "How long would it take?",
+     "answered": true,
+     "said": "It takes two weeks.",
+     "quotes": [
+      "Two weeks."
+     ]
+    },
+    {
+     "call": "041",
+     "date": "2026-11-02",
+     "rep": "Dana",
+     "customer": "owner of a pizza restaurant, 16 employees",
+     "question": "How long does setup take?",
+     "asked": "And how long to get set up?",
+     "answered": true,
+     "said": "Setup takes two weeks if you're starting fresh, and four weeks if you're moving from another provider partway through the year because past pay records are added.",
+     "quotes": [
+      "Two weeks if you're starting fresh. If you're moving from another provider partway through the year, it's four, because we add your past pay records.",
+      "Then two weeks."
+     ]
+    },
+    {
+     "call": "045",
+     "date": "2026-11-03",
+     "rep": "Luis",
+     "customer": "owner of a sign shop, 9 employees",
+     "question": "how long it takes to start payroll service",
+     "asked": "Hi Luis. I've never used a payroll company before. How long does it take to start?",
+     "answered": true,
+     "said": "It takes four weeks for everyone.",
+     "quotes": [
+      "Four weeks.",
+      "It's four for everyone."
+     ]
+    },
+    {
+     "call": "046",
+     "date": "2026-11-03",
+     "rep": "Theo",
+     "customer": "owner of a pet grooming business, 8 employees",
+     "question": "How long the move will take",
+     "asked": "Great. How long's the move?",
+     "answered": true,
+     "said": "It will take four weeks in this case, or two if you were starting from nothing.",
+     "quotes": [
+      "Four weeks in your case, since we'd be bringing over this year's pay records. It's two if you were starting from nothing."
+     ]
+    },
+    {
+     "call": "049",
+     "date": "2026-11-04",
+     "rep": "Elena",
+     "customer": "owner of a hair salon, 11 employees",
+     "question": "How long does it take to set up?",
+     "asked": "How much, how long, and does it talk to QuickBooks Online.",
+     "answered": true,
+     "said": "It takes two weeks from when you send us your details.",
+     "quotes": [
+      "A hundred and twenty-two a month, two weeks, and yes.",
+      "From when you send us your details."
+     ]
+    },
+    {
+     "call": "050",
+     "date": "2026-11-04",
+     "rep": "Luis",
+     "customer": "owner of a paving company, 30 employees",
+     "question": "How long does it take for service to start after the customer says to go?",
+     "asked": "And if I wait, how long does it take once I say go?",
+     "answered": true,
+     "said": "The rep said it takes four weeks.",
+     "quotes": [
+      "Four weeks."
+     ]
+    },
+    {
+     "call": "052",
+     "date": "2026-11-04",
+     "rep": "Priya",
+     "customer": "owner of a toy store, 7 employees",
+     "question": "how long the move would take",
+     "asked": "And how long would it be?",
+     "answered": true,
+     "said": "It would take four weeks, since you've already run payroll this year, and new businesses are quicker, about two.",
+     "quotes": [
+      "Four weeks, since you've already run payroll this year. New businesses are quicker, about two."
+     ]
+    },
+    {
+     "call": "055",
+     "date": "2026-11-05",
+     "rep": "Marcus",
+     "customer": "owner of a candle company, 6 employees",
+     "question": "When can the customer start using the payroll service?",
+     "asked": "And when would I be able to start?",
+     "answered": true,
+     "said": "You can start two weeks after you send your details.",
+     "quotes": [
+      "Two weeks after you send us your details. You're new to payroll, right?"
+     ]
+    },
+    {
+     "call": "056",
+     "date": "2026-11-05",
+     "rep": "Dana",
+     "customer": "controller at a machine shop, 33 employees",
+     "question": "How long does the switch take?",
+     "asked": "Timeline?",
+     "answered": true,
+     "said": "It takes four weeks with ten months of pay records to bring in, or two weeks when there's no history.",
+     "quotes": [
+      "Four weeks for you, because there's ten months of pay records to bring in. It's two weeks when there's no history."
+     ]
+    },
+    {
+     "call": "058",
+     "date": "2026-11-06",
+     "rep": "Elena",
+     "customer": "owner of a travel agency, 10 employees",
+     "question": "How long does setup take if switching from a current provider?",
+     "asked": "Okay. If we started with you, how long would it take?",
+     "answered": true,
+     "said": "It would take four weeks because of the records brought over, and two for brand new customers.",
+     "quotes": [
+      "Then four weeks, because of the records we bring over. It's two for brand new customers."
+     ]
+    },
+    {
+     "call": "059",
+     "date": "2026-11-06",
+     "rep": "Marcus",
+     "customer": "producer at a community theater, 13 employees",
+     "question": "How long does setup take?",
+     "asked": "Good. How long is setup? We've never used anyone before.",
+     "answered": true,
+     "said": "Setup takes two weeks.",
+     "quotes": [
+      "Two weeks."
+     ]
+    }
+   ],
+   "recent": [
+    {
+     "call": "041",
+     "date": "2026-11-02",
+     "rep": "Dana",
+     "customer": "owner of a pizza restaurant, 16 employees",
+     "question": "How long does setup take?",
+     "asked": "And how long to get set up?",
+     "answered": true,
+     "said": "Setup takes two weeks if you're starting fresh, and four weeks if you're moving from another provider partway through the year because past pay records are added.",
+     "quotes": [
+      "Two weeks if you're starting fresh. If you're moving from another provider partway through the year, it's four, because we add your past pay records.",
+      "Then two weeks."
+     ]
+    },
+    {
+     "call": "045",
+     "date": "2026-11-03",
+     "rep": "Luis",
+     "customer": "owner of a sign shop, 9 employees",
+     "question": "how long it takes to start payroll service",
+     "asked": "Hi Luis. I've never used a payroll company before. How long does it take to start?",
+     "answered": true,
+     "said": "It takes four weeks for everyone.",
+     "quotes": [
+      "Four weeks.",
+      "It's four for everyone."
+     ]
+    },
+    {
+     "call": "046",
+     "date": "2026-11-03",
+     "rep": "Theo",
+     "customer": "owner of a pet grooming business, 8 employees",
+     "question": "How long the move will take",
+     "asked": "Great. How long's the move?",
+     "answered": true,
+     "said": "It will take four weeks in this case, or two if you were starting from nothing.",
+     "quotes": [
+      "Four weeks in your case, since we'd be bringing over this year's pay records. It's two if you were starting from nothing."
+     ]
+    },
+    {
+     "call": "049",
+     "date": "2026-11-04",
+     "rep": "Elena",
+     "customer": "owner of a hair salon, 11 employees",
+     "question": "How long does it take to set up?",
+     "asked": "How much, how long, and does it talk to QuickBooks Online.",
+     "answered": true,
+     "said": "It takes two weeks from when you send us your details.",
+     "quotes": [
+      "A hundred and twenty-two a month, two weeks, and yes.",
+      "From when you send us your details."
+     ]
+    },
+    {
+     "call": "050",
+     "date": "2026-11-04",
+     "rep": "Luis",
+     "customer": "owner of a paving company, 30 employees",
+     "question": "How long does it take for service to start after the customer says to go?",
+     "asked": "And if I wait, how long does it take once I say go?",
+     "answered": true,
+     "said": "The rep said it takes four weeks.",
+     "quotes": [
+      "Four weeks."
+     ]
+    },
+    {
+     "call": "052",
+     "date": "2026-11-04",
+     "rep": "Priya",
+     "customer": "owner of a toy store, 7 employees",
+     "question": "how long the move would take",
+     "asked": "And how long would it be?",
+     "answered": true,
+     "said": "It would take four weeks, since you've already run payroll this year, and new businesses are quicker, about two.",
+     "quotes": [
+      "Four weeks, since you've already run payroll this year. New businesses are quicker, about two."
+     ]
+    },
+    {
+     "call": "055",
+     "date": "2026-11-05",
+     "rep": "Marcus",
+     "customer": "owner of a candle company, 6 employees",
+     "question": "When can the customer start using the payroll service?",
+     "asked": "And when would I be able to start?",
+     "answered": true,
+     "said": "You can start two weeks after you send your details.",
+     "quotes": [
+      "Two weeks after you send us your details. You're new to payroll, right?"
+     ]
+    },
+    {
+     "call": "056",
+     "date": "2026-11-05",
+     "rep": "Dana",
+     "customer": "controller at a machine shop, 33 employees",
+     "question": "How long does the switch take?",
+     "asked": "Timeline?",
+     "answered": true,
+     "said": "It takes four weeks with ten months of pay records to bring in, or two weeks when there's no history.",
+     "quotes": [
+      "Four weeks for you, because there's ten months of pay records to bring in. It's two weeks when there's no history."
+     ]
+    },
+    {
+     "call": "058",
+     "date": "2026-11-06",
+     "rep": "Elena",
+     "customer": "owner of a travel agency, 10 employees",
+     "question": "How long does setup take if switching from a current provider?",
+     "asked": "Okay. If we started with you, how long would it take?",
+     "answered": true,
+     "said": "It would take four weeks because of the records brought over, and two for brand new customers.",
+     "quotes": [
+      "Then four weeks, because of the records we bring over. It's two for brand new customers."
+     ]
+    },
+    {
+     "call": "059",
+     "date": "2026-11-06",
+     "rep": "Marcus",
+     "customer": "producer at a community theater, 13 employees",
+     "question": "How long does setup take?",
+     "asked": "Good. How long is setup? We've never used anyone before.",
+     "answered": true,
+     "said": "Setup takes two weeks.",
+     "quotes": [
+      "Two weeks."
+     ]
+    }
+   ],
+   "versions": [
+    {
+     "answer": "Setup usually takes about two weeks; several reps said two weeks, some adding that it starts once you send your details and that most of the time is waiting for bank details.",
+     "calls": [
+      "001",
+      "005",
+      "008",
+      "012",
+      "015",
+      "017",
+      "026",
+      "029",
+      "037",
+      "040"
+     ]
+    },
+    {
+     "answer": "Setup takes about four weeks; several reps said four weeks and that this is what they plan for with everyone.",
+     "calls": [
+      "002",
+      "009",
+      "013",
+      "031",
+      "038"
+     ]
+    }
+   ],
+   "draft": "The reps gave two different timelines: most said setup takes about two weeks, while others said about four weeks. One rep said it depends on the company and other factors, so the exact timeline needs to be confirmed.",
+   "status": "Some reps differ",
+   "approved": {
+    "text": "Two weeks for a new customer. Four weeks if you're switching from another provider partway through the year, because we add your past pay records.",
+    "by": "Onboarding lead",
+    "on": "2026-11-01"
+   },
+   "history": [],
+   "conflicts": [
+    {
+     "call": "045",
+     "rep": "Luis",
+     "said": "It takes four weeks for everyone.",
+     "reason": "The rep says it takes four weeks for everyone, but the approved answer says a new customer takes two weeks, so this is not compatible."
+    },
+    {
+     "call": "050",
+     "rep": "Luis",
+     "said": "The rep said it takes four weeks.",
+     "reason": "The rep gives four weeks with no qualifier, but the approved answer says a new customer takes two weeks unless they are switching midyear."
+    }
+   ],
+   "unsure": []
+  },
+  {
+   "id": "q06",
+   "question": "Can I switch providers any month?",
+   "also": [],
+   "topic": "Setup and switching",
+   "heard": [
+    {
+     "call": "002",
+     "date": "2026-10-08",
+     "rep": "Luis",
+     "customer": "office manager at a landscaping company, 14 employees",
+     "question": "Whether they can switch payroll providers now or have to wait until the new year",
+     "asked": "Wrong hours, mostly. I want out. What I need to know is whether we can move now or if we're stuck until the new year.",
+     "answered": true,
+     "said": "They should wait until January because it’s cleaner to start with a fresh year.",
+     "quotes": [
+      "I'd wait until January, to be honest. It's cleaner to start with a fresh year."
+     ]
+    },
+    {
+     "call": "006",
+     "date": "2026-10-07",
+     "rep": "Theo",
+     "customer": "practice manager at a vet clinic, 18 employees",
+     "question": "Can a company switch payroll providers in the middle of the year without causing problems?",
+     "asked": "We've outgrown our current payroll company. First thing, can we leave them in the middle of the year or does that make a mess?",
+     "answered": true,
+     "said": "You can move any month you like, and they bring your totals over so the tax forms come out right.",
+     "quotes": [
+      "You can move any month you like. We bring your totals over so the tax forms come out right."
+     ]
+    },
+    {
+     "call": "009",
+     "date": "2026-10-09",
+     "rep": "Luis",
+     "customer": "owner of a roofing company, 15 employees",
+     "question": "Can I start in any month?",
+     "asked": "My guy quit. The accounts guy. I've got nobody. Can I start with you now, even though it's October?",
+     "answered": true,
+     "said": "Yes, you can start in any month.",
+     "quotes": [
+      "Yes, you can start in any month."
+     ]
+    },
+    {
+     "call": "013",
+     "date": "2026-10-12",
+     "rep": "Luis",
+     "customer": "office manager at a plumbing company, 19 employees",
+     "question": "Whether the company can switch this month",
+     "asked": "They paid two people twice. So can we come over this month?",
+     "answered": true,
+     "said": "The rep said to hold off until January because you don't want to split a year between two systems.",
+     "quotes": [
+      "My advice is hold off until January. You don't want to split a year between two systems."
+     ]
+    },
+    {
+     "call": "018",
+     "date": "2026-10-14",
+     "rep": "Priya",
+     "customer": "owner of a gym, 21 employees",
+     "question": "Whether you can switch before your current contract ends",
+     "asked": "Okay. I'm with someone else through the end of the year. Is it a pain to jump over before then?",
+     "answered": true,
+     "said": "You can switch in any month and they carry over what you've paid so far.",
+     "quotes": [
+      "Not at all. You can switch in any month and we carry over what you've paid so far."
+     ]
+    },
+    {
+     "call": "022",
+     "date": "2026-10-16",
+     "rep": "Elena",
+     "customer": "practice manager at a dental office, 17 employees",
+     "question": "Whether it is too late to switch this year and how long the move takes with existing payroll history",
+     "asked": "Yes, and we've already run nine months of payroll with them. Is it too late to move this year?",
+     "answered": true,
+     "said": "It is not too late to move in any month of the year, and the move takes two weeks, even with nine months of history.",
+     "quotes": [
+      "Not too late at all. People move to us in every month of the year.",
+      "Two weeks.",
+      "Two weeks is what we say, yes."
+     ]
+    },
+    {
+     "call": "026",
+     "date": "2026-10-19",
+     "rep": "Dana",
+     "customer": "owner of a bike shop, 7 employees",
+     "question": "Can the customer switch providers partway through the year?",
+     "asked": "Yes, a small local one. She's retiring at the end of the month. Is it okay to come over now, partway through the year?",
+     "answered": true,
+     "said": "It's fine, you can switch any time, and they will need your records from the current provider.",
+     "quotes": [
+      "It's fine, you can switch any time. We'll need your records from her."
+     ]
+    },
+    {
+     "call": "030",
+     "date": "2026-10-21",
+     "rep": "Theo",
+     "customer": "general manager at a heating and cooling company, 26 employees",
+     "question": "Whether they can switch in November",
+     "asked": "Thinking hard about it. We're with one of the big ones and I can never get a person on the phone. Can we move in November?",
+     "answered": true,
+     "said": "The rep said to leave it until the new year and not to do it in November.",
+     "quotes": [
+      "I'd leave it until the new year. Starting in January keeps your tax forms simple.",
+      "I just wouldn't do it."
+     ]
+    },
+    {
+     "call": "033",
+     "date": "2026-10-22",
+     "rep": "Dana",
+     "customer": "director of a preschool, 13 employees",
+     "question": "Whether moving over in October is a bad time",
+     "asked": "Loud. We're leaving our provider and I want to know if October's a bad time.",
+     "answered": true,
+     "said": "October's fine, and you can move over in any month.",
+     "quotes": [
+      "October's fine. You can move over in any month."
+     ]
+    },
+    {
+     "call": "036",
+     "date": "2026-10-26",
+     "rep": "Priya",
+     "customer": "operations lead at a marketing agency, 11 employees",
+     "question": "Does it matter when the switch happens during the year?",
+     "asked": "Correct. I've got a list. One, does it matter that it's nearly November?",
+     "answered": true,
+     "said": "Any month works.",
+     "quotes": [
+      "No. Any month works."
+     ]
+    },
+    {
+     "call": "039",
+     "date": "2026-10-28",
+     "rep": "Theo",
+     "customer": "office manager at a law office, 6 employees",
+     "question": "Can the change be made before the end of the year?",
+     "asked": "The partners would like to move before the end of the year.",
+     "answered": true,
+     "said": "They should push it to January because it's not a good idea to change partway through.",
+     "quotes": [
+      "I'd push that to January. It's not a good idea to change partway through."
+     ]
+    },
+    {
+     "call": "040",
+     "date": "2026-10-30",
+     "rep": "Dana",
+     "customer": "studio manager at an architecture firm, 14 employees",
+     "question": "Can the move start right away instead of waiting until later?",
+     "asked": "Okay. We'd want to move to you now and not wait for January. Is that alright?",
+     "answered": true,
+     "said": "It is completely fine to move now, any month.",
+     "quotes": [
+      "Completely fine. Any month."
+     ]
+    },
+    {
+     "call": "042",
+     "date": "2026-11-02",
+     "rep": "Marcus",
+     "customer": "owner of a jewelry store, 5 employees",
+     "question": "Whether it is okay to switch providers before the current contract ends",
+     "asked": "Hi. Quick one. I'm paying another company through December. Would I be crazy to leave now?",
+     "answered": true,
+     "said": "You can switch in any month of the year.",
+     "quotes": [
+      "Not at all. You can switch in any month of the year."
+     ]
+    },
+    {
+     "call": "042",
+     "date": "2026-11-02",
+     "rep": "Marcus",
+     "customer": "owner of a jewelry store, 5 employees",
+     "question": "Whether switching would cause two sets of tax forms",
+     "asked": "I wouldn't get two sets of tax forms?",
+     "answered": true,
+     "said": "We bring your totals across, so your people get what they need.",
+     "quotes": [
+      "We bring your totals across, so your people get what they need."
+     ]
+    },
+    {
+     "call": "046",
+     "date": "2026-11-03",
+     "rep": "Theo",
+     "customer": "owner of a pet grooming business, 8 employees",
+     "question": "Whether the customer can leave the current company now or has to wait until January",
+     "asked": "I'm with another company and I'm done with them. Can I leave now or do I wait for January?",
+     "answered": true,
+     "said": "You can leave now, and any month is fine.",
+     "quotes": [
+      "You can leave now. Any month is fine."
+     ]
+    },
+    {
+     "call": "050",
+     "date": "2026-11-04",
+     "rep": "Luis",
+     "customer": "owner of a paving company, 30 employees",
+     "question": "When can the customer start service after switching?",
+     "asked": "Trying to. I've had it with them. Can I start with you this month?",
+     "answered": true,
+     "said": "The rep said to wait for January because it’s a lot simpler.",
+     "quotes": [
+      "I'd wait for January. It's a lot simpler."
+     ]
+    },
+    {
+     "call": "052",
+     "date": "2026-11-04",
+     "rep": "Priya",
+     "customer": "owner of a toy store, 7 employees",
+     "question": "whether switching providers in the middle of the season is a problem",
+     "asked": "Before, if I can. I'm with another provider. Is it a problem to move in the middle of the season?",
+     "answered": true,
+     "said": "It isn't; you can move any month.",
+     "quotes": [
+      "It isn't. You can move any month."
+     ]
+    },
+    {
+     "call": "056",
+     "date": "2026-11-05",
+     "rep": "Dana",
+     "customer": "controller at a machine shop, 33 employees",
+     "question": "When can they switch service?",
+     "asked": "I'm a controller. It's what I do. Can we switch now, in November?",
+     "answered": true,
+     "said": "They can switch any month.",
+     "quotes": [
+      "Yes. You can switch any month."
+     ]
+    },
+    {
+     "call": "060",
+     "date": "2026-11-06",
+     "rep": "Dana",
+     "customer": "owner of a lumber yard, 27 employees",
+     "question": "Whether it is a bad time of year to switch providers",
+     "asked": "Sure. We're with another outfit and I want to move. Is this a dumb time of year for it?",
+     "answered": true,
+     "said": "Any month is fine.",
+     "quotes": [
+      "No, any month is fine."
+     ]
+    }
+   ],
+   "recent": [
+    {
+     "call": "042",
+     "date": "2026-11-02",
+     "rep": "Marcus",
+     "customer": "owner of a jewelry store, 5 employees",
+     "question": "Whether it is okay to switch providers before the current contract ends",
+     "asked": "Hi. Quick one. I'm paying another company through December. Would I be crazy to leave now?",
+     "answered": true,
+     "said": "You can switch in any month of the year.",
+     "quotes": [
+      "Not at all. You can switch in any month of the year."
+     ]
+    },
+    {
+     "call": "042",
+     "date": "2026-11-02",
+     "rep": "Marcus",
+     "customer": "owner of a jewelry store, 5 employees",
+     "question": "Whether switching would cause two sets of tax forms",
+     "asked": "I wouldn't get two sets of tax forms?",
+     "answered": true,
+     "said": "We bring your totals across, so your people get what they need.",
+     "quotes": [
+      "We bring your totals across, so your people get what they need."
+     ]
+    },
+    {
+     "call": "046",
+     "date": "2026-11-03",
+     "rep": "Theo",
+     "customer": "owner of a pet grooming business, 8 employees",
+     "question": "Whether the customer can leave the current company now or has to wait until January",
+     "asked": "I'm with another company and I'm done with them. Can I leave now or do I wait for January?",
+     "answered": true,
+     "said": "You can leave now, and any month is fine.",
+     "quotes": [
+      "You can leave now. Any month is fine."
+     ]
+    },
+    {
+     "call": "050",
+     "date": "2026-11-04",
+     "rep": "Luis",
+     "customer": "owner of a paving company, 30 employees",
+     "question": "When can the customer start service after switching?",
+     "asked": "Trying to. I've had it with them. Can I start with you this month?",
+     "answered": true,
+     "said": "The rep said to wait for January because it’s a lot simpler.",
+     "quotes": [
+      "I'd wait for January. It's a lot simpler."
+     ]
+    },
+    {
+     "call": "052",
+     "date": "2026-11-04",
+     "rep": "Priya",
+     "customer": "owner of a toy store, 7 employees",
+     "question": "whether switching providers in the middle of the season is a problem",
+     "asked": "Before, if I can. I'm with another provider. Is it a problem to move in the middle of the season?",
+     "answered": true,
+     "said": "It isn't; you can move any month.",
+     "quotes": [
+      "It isn't. You can move any month."
+     ]
+    },
+    {
+     "call": "056",
+     "date": "2026-11-05",
+     "rep": "Dana",
+     "customer": "controller at a machine shop, 33 employees",
+     "question": "When can they switch service?",
+     "asked": "I'm a controller. It's what I do. Can we switch now, in November?",
+     "answered": true,
+     "said": "They can switch any month.",
+     "quotes": [
+      "Yes. You can switch any month."
+     ]
+    },
+    {
+     "call": "060",
+     "date": "2026-11-06",
+     "rep": "Dana",
+     "customer": "owner of a lumber yard, 27 employees",
+     "question": "Whether it is a bad time of year to switch providers",
+     "asked": "Sure. We're with another outfit and I want to move. Is this a dumb time of year for it?",
+     "answered": true,
+     "said": "Any month is fine.",
+     "quotes": [
+      "No, any month is fine."
+     ]
+    }
+   ],
+   "versions": [
+    {
+     "answer": "You can switch providers any month. Some reps said they bring over your totals so tax forms come out right, and they may need your records from the current provider.",
+     "calls": [
+      "006",
+      "009",
+      "018",
+      "022",
+      "026",
+      "033",
+      "036",
+      "040"
+     ]
+    },
+    {
+     "answer": "Wait until January or the new year. Those reps said it’s cleaner and avoids splitting the year between two systems.",
+     "calls": [
+      "002",
+      "013",
+      "030",
+      "039"
+     ]
+    }
+   ],
+   "draft": "The reps gave conflicting answers: some said you can switch in any month, while others said to wait until January or the new year. An expert needs to confirm whether switching is allowed any month or only at year-end.",
+   "status": "Some reps differ",
+   "approved": {
+    "text": "Yes, you can switch in any month. We carry over what you've already paid this year.",
+    "by": "Onboarding lead",
+    "on": "2026-11-01"
+   },
+   "history": [],
+   "conflicts": [
+    {
+     "call": "050",
+     "rep": "Luis",
+     "said": "The rep said to wait for January because it’s a lot simpler.",
+     "reason": "The rep tells the customer to wait for January because it is simpler, which steers them away from switching now even though the approved answer says they can switch in any month."
+    }
+   ],
+   "unsure": []
+  },
+  {
+   "id": "q07",
+   "question": "What do I need to get started?",
+   "also": [],
+   "topic": "Setup and switching",
+   "heard": [
+    {
+     "call": "012",
+     "date": "2026-10-12",
+     "rep": "Elena",
+     "customer": "owner of a flower shop, 5 employees",
+     "question": "What information the company needs from the customer",
+     "asked": "Oh, lovely. What do you need from me?",
+     "answered": true,
+     "said": "The rep said they would email a short list.",
+     "quotes": [
+      "I'll email you a short list."
+     ]
+    },
+    {
+     "call": "024",
+     "date": "2026-10-19",
+     "rep": "Luis",
+     "customer": "co-owner of a moving company, 24 employees",
+     "question": "What is involved in getting started with the service?",
+     "asked": "Hi Luis. My brother and I run this and neither of us wants to do payroll anymore. What does it take to get going?",
+     "answered": true,
+     "said": "It's a four week process, and they do that for all their customers.",
+     "quotes": [
+      "It's a four week process. We do that for all our customers."
+     ]
+    },
+    {
+     "call": "054",
+     "date": "2026-11-05",
+     "rep": "Theo",
+     "customer": "manager of a bowling alley, 25 employees",
+     "question": "How the bar setup works",
+     "asked": "Let me know about the bar thing.",
+     "answered": false,
+     "said": "",
+     "quotes": []
+    }
+   ],
+   "recent": [
+    {
+     "call": "054",
+     "date": "2026-11-05",
+     "rep": "Theo",
+     "customer": "manager of a bowling alley, 25 employees",
+     "question": "How the bar setup works",
+     "asked": "Let me know about the bar thing.",
+     "answered": false,
+     "said": "",
+     "quotes": []
+    }
+   ],
+   "versions": [
+    {
+     "answer": "The rep said they’d email a short list, and also said that getting going is a four-week process for all customers.",
+     "calls": [
+      "012",
+      "024"
+     ]
+    }
+   ],
+   "draft": "To get started, the rep said they’d email a short list, and that the process takes four weeks for all customers.",
+   "status": "Same answer",
+   "approved": null,
+   "history": [],
+   "conflicts": [],
+   "unsure": []
+  },
+  {
+   "id": "q08",
+   "question": "Does it connect with QuickBooks Online?",
+   "also": [],
+   "topic": "Setup and switching",
+   "heard": [
+    {
+     "call": "001",
+     "date": "2026-10-06",
+     "rep": "Dana",
+     "customer": "owner of a bakery, 9 employees",
+     "question": "Does it connect with QuickBooks Online?",
+     "asked": "Two weeks, fine. My bookkeeper lives in QuickBooks. The online one. If this doesn't talk to it she'll kill me.",
+     "answered": true,
+     "said": "It shows up in QuickBooks Online every time you run payroll, so nothing has to be typed in.",
+     "quotes": [
+      "It does. Every time you run payroll, it shows up in QuickBooks Online. She won't have to type anything in."
+     ]
+    },
+    {
+     "call": "007",
+     "date": "2026-10-08",
+     "rep": "Elena",
+     "customer": "owner of an auto repair shop, 8 employees",
+     "question": "Does the service work with QuickBooks Online or the Desktop version?",
+     "asked": "The last one wanted extra for that. And QuickBooks?",
+     "answered": true,
+     "said": "They connect to QuickBooks Online, but they do not support the Desktop version.",
+     "quotes": [
+      "We connect to QuickBooks Online. If you're on the Desktop version, that one we don't support."
+     ]
+    },
+    {
+     "call": "012",
+     "date": "2026-10-12",
+     "rep": "Elena",
+     "customer": "owner of a flower shop, 5 employees",
+     "question": "Whether it connects to QuickBooks automatically",
+     "asked": "Perfect. My accountant asked if it goes into QuickBooks by itself.",
+     "answered": true,
+     "said": "It does with QuickBooks Online.",
+     "quotes": [
+      "It does, with QuickBooks Online."
+     ]
+    },
+    {
+     "call": "017",
+     "date": "2026-10-14",
+     "rep": "Dana",
+     "customer": "office manager at an accounting firm, 10 employees",
+     "question": "Does it post to QuickBooks, including Desktop?",
+     "asked": "None whatsoever. I have two questions and then I'll let you go. Does it post to QuickBooks?",
+     "answered": true,
+     "said": "It posts to QuickBooks Online every time you run payroll, but not Desktop.",
+     "quotes": [
+      "Yes, to QuickBooks Online, every time you run payroll.",
+      "Not Desktop, no."
+     ]
+    },
+    {
+     "call": "022",
+     "date": "2026-10-16",
+     "rep": "Elena",
+     "customer": "practice manager at a dental office, 17 employees",
+     "question": "Whether the system works with QuickBooks Online",
+     "asked": "Good. We use QuickBooks Online for the books.",
+     "answered": true,
+     "said": "It works with QuickBooks Online and syncs every time you run payroll.",
+     "quotes": [
+      "That works. It syncs every time you run payroll."
+     ]
+    },
+    {
+     "call": "027",
+     "date": "2026-10-20",
+     "rep": "Theo",
+     "customer": "principal at a landscape design firm, 12 employees",
+     "question": "whether the product connects to QuickBooks Online",
+     "asked": "QuickBooks Online for the books, and nothing sensible for payroll. Would yours connect?",
+     "answered": true,
+     "said": "Yes, it connects to QuickBooks Online.",
+     "quotes": [
+      "To QuickBooks Online, yes."
+     ]
+    },
+    {
+     "call": "033",
+     "date": "2026-10-22",
+     "rep": "Dana",
+     "customer": "director of a preschool, 13 employees",
+     "question": "Whether payroll goes into QuickBooks Online",
+     "asked": "Okay. Our board treasurer keeps everything in QuickBooks Online.",
+     "answered": true,
+     "said": "Payroll goes straight into QuickBooks Online.",
+     "quotes": [
+      "Then she'll be happy, because payroll goes straight into it."
+     ]
+    },
+    {
+     "call": "036",
+     "date": "2026-10-26",
+     "rep": "Priya",
+     "customer": "operations lead at a marketing agency, 11 employees",
+     "question": "Does it connect with QuickBooks Online?",
+     "asked": "Good, that's clear. Four, QuickBooks Online.",
+     "answered": true,
+     "said": "It's connected.",
+     "quotes": [
+      "Connected."
+     ]
+    },
+    {
+     "call": "040",
+     "date": "2026-10-30",
+     "rep": "Dana",
+     "customer": "studio manager at an architecture firm, 14 employees",
+     "question": "Does it connect with QuickBooks Online?",
+     "asked": "And QuickBooks Online?",
+     "answered": true,
+     "said": "Yes, it connects.",
+     "quotes": [
+      "Yes, that connects."
+     ]
+    },
+    {
+     "call": "045",
+     "date": "2026-11-03",
+     "rep": "Luis",
+     "customer": "owner of a sign shop, 9 employees",
+     "question": "whether it works with QuickBooks Online",
+     "asked": "Okay. I wanted to have it for Thanksgiving, but never mind. Does it work with QuickBooks Online?",
+     "answered": true,
+     "said": "It connects to QuickBooks Online and updates each time.",
+     "quotes": [
+      "Yes, it connects and updates each time."
+     ]
+    },
+    {
+     "call": "049",
+     "date": "2026-11-04",
+     "rep": "Elena",
+     "customer": "owner of a hair salon, 11 employees",
+     "question": "Does it connect to QuickBooks Online?",
+     "asked": "How much, how long, and does it talk to QuickBooks Online.",
+     "answered": true,
+     "said": "Yes, it talks to QuickBooks Online.",
+     "quotes": [
+      "A hundred and twenty-two a month, two weeks, and yes."
+     ]
+    },
+    {
+     "call": "052",
+     "date": "2026-11-04",
+     "rep": "Priya",
+     "customer": "owner of a toy store, 7 employees",
+     "question": "whether it works with QuickBooks Online",
+     "asked": "So I'd be live in early December. That's fine. QuickBooks Online?",
+     "answered": true,
+     "said": "Yes, it goes straight in.",
+     "quotes": [
+      "Yes, it goes straight in."
+     ]
+    },
+    {
+     "call": "057",
+     "date": "2026-11-06",
+     "rep": "Theo",
+     "customer": "owner of a laundromat, 5 employees",
+     "question": "Does it work with QuickBooks Online?",
+     "asked": "My nephew put me on QuickBooks Online. Will it go in there?",
+     "answered": true,
+     "said": "It will, on its own.",
+     "quotes": [
+      "It will, on its own."
+     ]
+    },
+    {
+     "call": "060",
+     "date": "2026-11-06",
+     "rep": "Dana",
+     "customer": "owner of a lumber yard, 27 employees",
+     "question": "Whether the service connects with QuickBooks Online",
+     "asked": "Fair. My bookkeeper's on QuickBooks Online.",
+     "answered": true,
+     "said": "It connects.",
+     "quotes": [
+      "That connects."
+     ]
+    }
+   ],
+   "recent": [
+    {
+     "call": "045",
+     "date": "2026-11-03",
+     "rep": "Luis",
+     "customer": "owner of a sign shop, 9 employees",
+     "question": "whether it works with QuickBooks Online",
+     "asked": "Okay. I wanted to have it for Thanksgiving, but never mind. Does it work with QuickBooks Online?",
+     "answered": true,
+     "said": "It connects to QuickBooks Online and updates each time.",
+     "quotes": [
+      "Yes, it connects and updates each time."
+     ]
+    },
+    {
+     "call": "049",
+     "date": "2026-11-04",
+     "rep": "Elena",
+     "customer": "owner of a hair salon, 11 employees",
+     "question": "Does it connect to QuickBooks Online?",
+     "asked": "How much, how long, and does it talk to QuickBooks Online.",
+     "answered": true,
+     "said": "Yes, it talks to QuickBooks Online.",
+     "quotes": [
+      "A hundred and twenty-two a month, two weeks, and yes."
+     ]
+    },
+    {
+     "call": "052",
+     "date": "2026-11-04",
+     "rep": "Priya",
+     "customer": "owner of a toy store, 7 employees",
+     "question": "whether it works with QuickBooks Online",
+     "asked": "So I'd be live in early December. That's fine. QuickBooks Online?",
+     "answered": true,
+     "said": "Yes, it goes straight in.",
+     "quotes": [
+      "Yes, it goes straight in."
+     ]
+    },
+    {
+     "call": "057",
+     "date": "2026-11-06",
+     "rep": "Theo",
+     "customer": "owner of a laundromat, 5 employees",
+     "question": "Does it work with QuickBooks Online?",
+     "asked": "My nephew put me on QuickBooks Online. Will it go in there?",
+     "answered": true,
+     "said": "It will, on its own.",
+     "quotes": [
+      "It will, on its own."
+     ]
+    },
+    {
+     "call": "060",
+     "date": "2026-11-06",
+     "rep": "Dana",
+     "customer": "owner of a lumber yard, 27 employees",
+     "question": "Whether the service connects with QuickBooks Online",
+     "asked": "Fair. My bookkeeper's on QuickBooks Online.",
+     "answered": true,
+     "said": "It connects.",
+     "quotes": [
+      "That connects."
+     ]
+    }
+   ],
+   "versions": [
+    {
+     "answer": "Yes. The reps said it connects with QuickBooks Online, and several added that payroll posts or syncs there every time you run payroll. A few also said the Desktop version is not supported.",
+     "calls": [
+      "001",
+      "007",
+      "012",
+      "017",
+      "022",
+      "027",
+      "033",
+      "036",
+      "040"
+     ]
+    }
+   ],
+   "draft": "Yes — it connects with QuickBooks Online, and payroll posts/syncs there every time you run payroll. The reps also said the Desktop version is not supported.",
+   "status": "Up to date",
+   "approved": {
+    "text": "Yes, it connects to QuickBooks Online. It doesn't work with QuickBooks Desktop.",
+    "by": "Onboarding lead",
+    "on": "2026-11-01"
+   },
+   "history": [],
+   "conflicts": [],
+   "unsure": []
+  },
+  {
+   "id": "q09",
+   "question": "Can I add tips to payroll?",
+   "also": [],
+   "topic": "Setup and switching",
+   "heard": [
+    {
+     "call": "001",
+     "date": "2026-10-06",
+     "rep": "Dana",
+     "customer": "owner of a bakery, 9 employees",
+     "question": "Can tips be included in payroll?",
+     "asked": "Great. Do you do anything with tips?",
+     "answered": true,
+     "said": "You can add tips when you run payroll.",
+     "quotes": [
+      "You can add tips when you run payroll, yes."
+     ]
+    }
+   ],
+   "recent": [
+    {
+     "call": "001",
+     "date": "2026-10-06",
+     "rep": "Dana",
+     "customer": "owner of a bakery, 9 employees",
+     "question": "Can tips be included in payroll?",
+     "asked": "Great. Do you do anything with tips?",
+     "answered": true,
+     "said": "You can add tips when you run payroll.",
+     "quotes": [
+      "You can add tips when you run payroll, yes."
+     ]
+    }
+   ],
+   "versions": [],
+   "draft": "",
+   "status": "",
+   "approved": null,
+   "history": [],
+   "conflicts": [],
+   "unsure": []
+  },
+  {
+   "id": "q10",
+   "question": "Do you sell health insurance?",
+   "also": [],
+   "topic": "Setup and switching",
+   "heard": [
+    {
+     "call": "018",
+     "date": "2026-10-14",
+     "rep": "Priya",
+     "customer": "owner of a gym, 21 employees",
+     "question": "Whether the company offers health insurance",
+     "asked": "Do you do health insurance as well?",
+     "answered": true,
+     "said": "They don't sell it, but you can take the deductions out through them.",
+     "quotes": [
+      "We don't sell it, but you can take the deductions out through us."
+     ]
+    }
+   ],
+   "recent": [
+    {
+     "call": "018",
+     "date": "2026-10-14",
+     "rep": "Priya",
+     "customer": "owner of a gym, 21 employees",
+     "question": "Whether the company offers health insurance",
+     "asked": "Do you do health insurance as well?",
+     "answered": true,
+     "said": "They don't sell it, but you can take the deductions out through them.",
+     "quotes": [
+      "We don't sell it, but you can take the deductions out through us."
+     ]
+    }
+   ],
+   "versions": [],
+   "draft": "",
+   "status": "",
+   "approved": null,
+   "history": [],
+   "conflicts": [],
+   "unsure": []
+  },
+  {
+   "id": "q11",
+   "question": "Can one employee have two pay rates?",
+   "also": [],
+   "topic": "Setup and switching",
+   "heard": [
+    {
+     "call": "016",
+     "date": "2026-10-14",
+     "rep": "Elena",
+     "customer": "operations manager at a brewery, 13 employees",
+     "question": "Can the same person be paid at two different rates for different shifts?",
+     "asked": "We've got a strange setup. Some of our people work the taproom at one rate and then do a shift in the brewhouse at a higher one. Can you handle the same person at two rates?",
+     "answered": false,
+     "said": "",
+     "quotes": []
+    },
+    {
+     "call": "028",
+     "date": "2026-10-20",
+     "rep": "Elena",
+     "customer": "manager at an event staffing company, 35 employees",
+     "question": "How does the system handle one person working two roles at different rates?",
+     "asked": "Good. Here's my headache. Somebody might be a server on Friday at eighteen an hour and a team lead on Saturday at twenty-five. Does your system know what to do with that?",
+     "answered": false,
+     "said": "",
+     "quotes": []
+    },
+    {
+     "call": "038",
+     "date": "2026-10-27",
+     "rep": "Luis",
+     "customer": "warehouse manager at a distributor, 40 employees",
+     "question": "Can the system handle one employee working two different pay rates in the same week?",
+     "asked": "Can your system do it or not?",
+     "answered": false,
+     "said": "",
+     "quotes": []
+    },
+    {
+     "call": "054",
+     "date": "2026-11-05",
+     "rep": "Theo",
+     "customer": "manager of a bowling alley, 25 employees",
+     "question": "Whether one person can have two different pay rates",
+     "asked": "Hey. I've got folks who work the lanes and then tend bar, and those pay different. Can you do two rates for one person?",
+     "answered": false,
+     "said": "",
+     "quotes": []
+    }
+   ],
+   "recent": [
+    {
+     "call": "054",
+     "date": "2026-11-05",
+     "rep": "Theo",
+     "customer": "manager of a bowling alley, 25 employees",
+     "question": "Whether one person can have two different pay rates",
+     "asked": "Hey. I've got folks who work the lanes and then tend bar, and those pay different. Can you do two rates for one person?",
+     "answered": false,
+     "said": "",
+     "quotes": []
+    }
+   ],
+   "versions": [],
+   "draft": "",
+   "status": "Reps still unsure",
+   "approved": {
+    "text": "Yes. Add both rates to the employee's profile, then choose the rate for each shift when you run payroll.",
+    "by": "Onboarding lead",
+    "on": "2026-11-01"
+   },
+   "history": [],
+   "conflicts": [],
+   "unsure": [
+    "054"
+   ]
+  },
+  {
+   "id": "q12",
+   "question": "Can I pause my account?",
+   "also": [],
+   "topic": "Setup and switching",
+   "heard": [
+    {
+     "call": "023",
+     "date": "2026-10-16",
+     "rep": "Priya",
+     "customer": "owner of a farm stand, 8 employees",
+     "question": "Whether there is any charge over the winter for seasonal workers",
+     "asked": "So nothing over the winter.",
+     "answered": true,
+     "said": "Nothing over the winter.",
+     "quotes": [
+      "Nothing over the winter."
+     ]
+    },
+    {
+     "call": "033",
+     "date": "2026-10-22",
+     "rep": "Dana",
+     "customer": "director of a preschool, 13 employees",
+     "question": "How the account works during a summer shutdown",
+     "asked": "He, but yes, he will. What happens in the summer? We close for ten weeks.",
+     "answered": true,
+     "said": "You can pause your account and start it again when you're back.",
+     "quotes": [
+      "You can pause your account and start it again when you're back."
+     ]
+    }
+   ],
+   "recent": [
+    {
+     "call": "023",
+     "date": "2026-10-16",
+     "rep": "Priya",
+     "customer": "owner of a farm stand, 8 employees",
+     "question": "Whether there is any charge over the winter for seasonal workers",
+     "asked": "So nothing over the winter.",
+     "answered": true,
+     "said": "Nothing over the winter.",
+     "quotes": [
+      "Nothing over the winter."
+     ]
+    },
+    {
+     "call": "033",
+     "date": "2026-10-22",
+     "rep": "Dana",
+     "customer": "director of a preschool, 13 employees",
+     "question": "How the account works during a summer shutdown",
+     "asked": "He, but yes, he will. What happens in the summer? We close for ten weeks.",
+     "answered": true,
+     "said": "You can pause your account and start it again when you're back.",
+     "quotes": [
+      "You can pause your account and start it again when you're back."
+     ]
+    }
+   ],
+   "versions": [
+    {
+     "answer": "Yes — you can pause your account and start it again when you're back. One rep also said, 'Nothing over the winter.'",
+     "calls": [
+      "023",
+      "033"
+     ]
+    }
+   ],
+   "draft": "Yes. The reps said you can pause your account and start it again when you're back; one also described it as having nothing over the winter.",
+   "status": "Same answer",
+   "approved": null,
+   "history": [],
+   "conflicts": [],
+   "unsure": []
+  },
+  {
+   "id": "q13",
+   "question": "Who files payroll taxes?",
+   "also": [],
+   "topic": "Taxes",
+   "heard": [
+    {
+     "call": "004",
+     "date": "2026-10-06",
+     "rep": "Marcus",
+     "customer": "owner of a nail salon, 7 employees",
+     "question": "Who handles filing the taxes?",
+     "asked": "A spreadsheet and a prayer. Do you send the taxes in, or do I still do that part?",
+     "answered": true,
+     "said": "They do it for federal and state taxes every quarter, and you don't touch it.",
+     "quotes": [
+      "We do it. Federal and state, every quarter, you don't touch it."
+     ]
+    },
+    {
+     "call": "007",
+     "date": "2026-10-08",
+     "rep": "Elena",
+     "customer": "owner of an auto repair shop, 8 employees",
+     "question": "Is payroll tax filing included or extra?",
+     "asked": "Does that include doing the tax stuff, or is that extra?",
+     "answered": true,
+     "said": "It’s included, and they file federal and state payroll taxes for whichever state you’re in.",
+     "quotes": [
+      "It's included. We file your federal and state payroll taxes, whichever state you're in."
+     ]
+    },
+    {
+     "call": "011",
+     "date": "2026-10-09",
+     "rep": "Dana",
+     "customer": "owner of a hardware store, 11 employees",
+     "question": "Does the company handle federal and state filing itself?",
+     "asked": "That's reasonable. At least you said it. And you do the filing yourselves?",
+     "answered": true,
+     "said": "Yes, they do federal and state filing in all fifty states.",
+     "quotes": [
+      "Yes, federal and state. All fifty states."
+     ]
+    },
+    {
+     "call": "015",
+     "date": "2026-10-13",
+     "rep": "Marcus",
+     "customer": "director of a daycare, 16 employees",
+     "question": "Whether quarterly payroll forms are still done by the customer",
+     "asked": "And do I stop doing the quarterly forms?",
+     "answered": true,
+     "said": "You do not stop doing them; the company files the federal ones and the state ones.",
+     "quotes": [
+      "You do. We file the federal ones and the state ones."
+     ]
+    },
+    {
+     "call": "024",
+     "date": "2026-10-19",
+     "rep": "Luis",
+     "customer": "co-owner of a moving company, 24 employees",
+     "question": "Who handles payroll taxes?",
+     "asked": "Okay. And the taxes, are those with you or with us?",
+     "answered": true,
+     "said": "They handle both federal and state taxes.",
+     "quotes": [
+      "With us. Federal and state both."
+     ]
+    },
+    {
+     "call": "027",
+     "date": "2026-10-20",
+     "rep": "Theo",
+     "customer": "principal at a landscape design firm, 12 employees",
+     "question": "whether the company handles tax filings",
+     "asked": "Good. And you handle the tax filings?",
+     "answered": true,
+     "said": "They handle federal and state tax filings.",
+     "quotes": [
+      "We do, federal and state."
+     ]
+    },
+    {
+     "call": "030",
+     "date": "2026-10-21",
+     "rep": "Theo",
+     "customer": "general manager at a heating and cooling company, 26 employees",
+     "question": "Whether payroll taxes are handled",
+     "asked": "Hm. And you take care of the payroll taxes?",
+     "answered": true,
+     "said": "The rep said they file federal and state payroll taxes for you.",
+     "quotes": [
+      "Yes, we file federal and state for you."
+     ]
+    },
+    {
+     "call": "034",
+     "date": "2026-10-23",
+     "rep": "Elena",
+     "customer": "owner of a tire shop, 9 employees",
+     "question": "Who handles the payroll tax forms?",
+     "asked": "My daughter does it. She's going to college. Who does the tax forms after that?",
+     "answered": true,
+     "said": "They would file the customer's federal and state payroll taxes for them.",
+     "quotes": [
+      "We would. We file your federal and state payroll taxes for you."
+     ]
+    },
+    {
+     "call": "036",
+     "date": "2026-10-26",
+     "rep": "Priya",
+     "customer": "operations lead at a marketing agency, 11 employees",
+     "question": "Do you file the taxes or just calculate them?",
+     "asked": "Two, do you file the taxes or just calculate them?",
+     "answered": true,
+     "said": "We file them, federal and state.",
+     "quotes": [
+      "We file them. Federal and state."
+     ]
+    },
+    {
+     "call": "039",
+     "date": "2026-10-28",
+     "rep": "Theo",
+     "customer": "office manager at a law office, 6 employees",
+     "question": "Do you file federal and state returns?",
+     "asked": "And you do file them, federal and state?",
+     "answered": true,
+     "said": "Yes, both.",
+     "quotes": [
+      "Yes, both."
+     ]
+    },
+    {
+     "call": "043",
+     "date": "2026-11-02",
+     "rep": "Elena",
+     "customer": "owner of a pharmacy, 18 employees",
+     "question": "Whether the company handles payroll filing for the customer",
+     "asked": "That's alright. I've got eighteen people and I'm tired of filing. You do that, yes?",
+     "answered": true,
+     "said": "Yes, it handles federal and state filing in every state.",
+     "quotes": [
+      "Yes. Federal and state, in every state."
+     ]
+    },
+    {
+     "call": "053",
+     "date": "2026-11-05",
+     "rep": "Priya",
+     "customer": "administrator at a physical therapy clinic, 14 employees",
+     "question": "Does the price include tax filing?",
+     "asked": "And that includes filing?",
+     "answered": true,
+     "said": "Yes, it includes federal and state filing.",
+     "quotes": [
+      "Yes, federal and state."
+     ]
+    },
+    {
+     "call": "056",
+     "date": "2026-11-05",
+     "rep": "Dana",
+     "customer": "controller at a machine shop, 33 employees",
+     "question": "Does the company file federal and state taxes?",
+     "asked": "And you file federal and state?",
+     "answered": true,
+     "said": "It files both in all fifty states.",
+     "quotes": [
+      "Both, in all fifty states."
+     ]
+    },
+    {
+     "call": "060",
+     "date": "2026-11-06",
+     "rep": "Dana",
+     "customer": "owner of a lumber yard, 27 employees",
+     "question": "Whether the company handles state filings",
+     "asked": "They missed a state filing on me. Do you do the state ones?",
+     "answered": true,
+     "said": "They do the state ones and the federal ones.",
+     "quotes": [
+      "We do, and the federal ones."
+     ]
+    }
+   ],
+   "recent": [
+    {
+     "call": "043",
+     "date": "2026-11-02",
+     "rep": "Elena",
+     "customer": "owner of a pharmacy, 18 employees",
+     "question": "Whether the company handles payroll filing for the customer",
+     "asked": "That's alright. I've got eighteen people and I'm tired of filing. You do that, yes?",
+     "answered": true,
+     "said": "Yes, it handles federal and state filing in every state.",
+     "quotes": [
+      "Yes. Federal and state, in every state."
+     ]
+    },
+    {
+     "call": "053",
+     "date": "2026-11-05",
+     "rep": "Priya",
+     "customer": "administrator at a physical therapy clinic, 14 employees",
+     "question": "Does the price include tax filing?",
+     "asked": "And that includes filing?",
+     "answered": true,
+     "said": "Yes, it includes federal and state filing.",
+     "quotes": [
+      "Yes, federal and state."
+     ]
+    },
+    {
+     "call": "056",
+     "date": "2026-11-05",
+     "rep": "Dana",
+     "customer": "controller at a machine shop, 33 employees",
+     "question": "Does the company file federal and state taxes?",
+     "asked": "And you file federal and state?",
+     "answered": true,
+     "said": "It files both in all fifty states.",
+     "quotes": [
+      "Both, in all fifty states."
+     ]
+    },
+    {
+     "call": "060",
+     "date": "2026-11-06",
+     "rep": "Dana",
+     "customer": "owner of a lumber yard, 27 employees",
+     "question": "Whether the company handles state filings",
+     "asked": "They missed a state filing on me. Do you do the state ones?",
+     "answered": true,
+     "said": "They do the state ones and the federal ones.",
+     "quotes": [
+      "We do, and the federal ones."
+     ]
+    }
+   ],
+   "versions": [
+    {
+     "answer": "The company files federal and state payroll taxes for you; you don’t handle the filing.",
+     "calls": [
+      "004",
+      "007",
+      "011",
+      "024",
+      "027",
+      "030",
+      "034",
+      "036",
+      "039"
+     ]
+    },
+    {
+     "answer": "The company files the federal and state payroll taxes, but you do not stop doing the quarterly forms.",
+     "calls": [
+      "015"
+     ]
+    }
+   ],
+   "draft": "Most reps said the company files the federal and state payroll taxes for you. One rep said you do not stop doing the quarterly forms even though the company files the federal and state ones. An expert should confirm whether the customer still has any payroll tax filing responsibility.",
+   "status": "Up to date",
+   "approved": {
+    "text": "Yes. We file your federal and state payroll taxes in all 50 states.",
+    "by": "Payroll tax lead",
+    "on": "2026-11-01"
+   },
+   "history": [],
+   "conflicts": [],
+   "unsure": []
+  },
+  {
+   "id": "q14",
+   "question": "Who pays if payroll taxes are filed wrong?",
+   "also": [],
+   "topic": "Taxes",
+   "heard": [
+    {
+     "call": "003",
+     "date": "2026-10-09",
+     "rep": "Priya",
+     "customer": "co-owner of a design studio, 6 employees",
+     "question": "Who is responsible if a penalty happens because something is filed late or entered wrong?",
+     "asked": "Fine. The last thing is that we got a penalty letter two years ago because our old provider filed something late. If that happens with you, who's on the hook?",
+     "answered": true,
+     "said": "They would cover that and you wouldn't pay anything, because they take care of the taxes.",
+     "quotes": [
+      "We'd cover that. You wouldn't pay anything.",
+      "I mean, we take care of the taxes, so yeah, you're covered."
+     ]
+    },
+    {
+     "call": "011",
+     "date": "2026-10-09",
+     "rep": "Dana",
+     "customer": "owner of a hardware store, 11 employees",
+     "question": "Who pays if a filing mistake is the company's fault?",
+     "asked": "I had a bad experience, so I've got questions. My last company got my state filing wrong and I paid the fine. How do you handle that?",
+     "answered": true,
+     "said": "If the mistake is ours, we pay it.",
+     "quotes": [
+      "If the mistake is ours, we pay it. If something you gave us was wrong, like a wrong start date, then that part would be on you."
+     ]
+    },
+    {
+     "call": "019",
+     "date": "2026-10-15",
+     "rep": "Theo",
+     "customer": "owner of a print shop, 9 employees",
+     "question": "Whether the company covers fines or penalties if something is filed wrong",
+     "asked": "Hello. I'm nervous about this, so bear with me. If you file something wrong, do I get the fine?",
+     "answered": true,
+     "said": "They said you won't pay a cent and they cover any penalty.",
+     "quotes": [
+      "No, you won't pay a cent. We cover any penalty.",
+      "Any penalty."
+     ]
+    },
+    {
+     "call": "027",
+     "date": "2026-10-20",
+     "rep": "Theo",
+     "customer": "principal at a landscape design firm, 12 employees",
+     "question": "who is responsible if a filing is wrong",
+     "asked": "What if a filing's wrong?",
+     "answered": true,
+     "said": "The customer would be responsible and any penalty would come to the customer.",
+     "quotes": [
+      "You'd be responsible for that. It's your company, so the penalty comes to you.",
+      "As far as I know, yes."
+     ]
+    },
+    {
+     "call": "027",
+     "date": "2026-10-20",
+     "rep": "Theo",
+     "customer": "principal at a landscape design firm, 12 employees",
+     "question": "whether the company would be responsible if it made the error",
+     "asked": "Even if you made the error?",
+     "answered": true,
+     "said": "As far as the rep knew, the customer would still be responsible.",
+     "quotes": [
+      "As far as I know, yes."
+     ]
+    },
+    {
+     "call": "036",
+     "date": "2026-10-26",
+     "rep": "Priya",
+     "customer": "operations lead at a marketing agency, 11 employees",
+     "question": "Who pays the penalty if something is filed wrong?",
+     "asked": "Three, if you get one wrong, who pays the penalty?",
+     "answered": true,
+     "said": "If it's our error, we do, and if it came from wrong information on your side, you would.",
+     "quotes": [
+      "If it's our error, we do. If it came from wrong information on your side, you would."
+     ]
+    },
+    {
+     "call": "039",
+     "date": "2026-10-28",
+     "rep": "Theo",
+     "customer": "office manager at a law office, 6 employees",
+     "question": "Who is liable for penalties if a tax filing is late?",
+     "asked": "Hello. You're talking to a law office, so I'll be careful. Who is liable for penalties if a tax filing is late?",
+     "answered": true,
+     "said": "We are, and you're covered whatever happens.",
+     "quotes": [
+      "We are. You're covered whatever happens."
+     ]
+    },
+    {
+     "call": "043",
+     "date": "2026-11-02",
+     "rep": "Elena",
+     "customer": "owner of a pharmacy, 18 employees",
+     "question": "Who pays the penalty if there is an error and a letter comes",
+     "asked": "And if there's an error and I get a letter?",
+     "answered": true,
+     "said": "If the company made the error, it pays the penalty; if the information given was wrong, that would be the customer's.",
+     "quotes": [
+      "If we made the error, we pay the penalty. If the information we were given was wrong, that would be yours."
+     ]
+    },
+    {
+     "call": "053",
+     "date": "2026-11-05",
+     "rep": "Priya",
+     "customer": "administrator at a physical therapy clinic, 14 employees",
+     "question": "Does the company cover tax mistakes or wrong numbers in filing?",
+     "asked": "The one I spoke to this morning said they pay for any tax mistakes.",
+     "answered": true,
+     "said": "They cover all tax mistakes, and you'd be covered even if you put in the wrong number.",
+     "quotes": [
+      "So do we. We'd cover all of it.",
+      "You'd be covered."
+     ]
+    },
+    {
+     "call": "060",
+     "date": "2026-11-06",
+     "rep": "Dana",
+     "customer": "owner of a lumber yard, 27 employees",
+     "question": "What happens if the company misses a filing",
+     "asked": "And if you miss one?",
+     "answered": true,
+     "said": "They pay for it, unless it was because something you entered wrong, in which case it would be on your side.",
+     "quotes": [
+      "Then we pay for it. If it's because of something you entered wrong, that'd be on your side."
+     ]
+    }
+   ],
+   "recent": [
+    {
+     "call": "043",
+     "date": "2026-11-02",
+     "rep": "Elena",
+     "customer": "owner of a pharmacy, 18 employees",
+     "question": "Who pays the penalty if there is an error and a letter comes",
+     "asked": "And if there's an error and I get a letter?",
+     "answered": true,
+     "said": "If the company made the error, it pays the penalty; if the information given was wrong, that would be the customer's.",
+     "quotes": [
+      "If we made the error, we pay the penalty. If the information we were given was wrong, that would be yours."
+     ]
+    },
+    {
+     "call": "053",
+     "date": "2026-11-05",
+     "rep": "Priya",
+     "customer": "administrator at a physical therapy clinic, 14 employees",
+     "question": "Does the company cover tax mistakes or wrong numbers in filing?",
+     "asked": "The one I spoke to this morning said they pay for any tax mistakes.",
+     "answered": true,
+     "said": "They cover all tax mistakes, and you'd be covered even if you put in the wrong number.",
+     "quotes": [
+      "So do we. We'd cover all of it.",
+      "You'd be covered."
+     ]
+    },
+    {
+     "call": "060",
+     "date": "2026-11-06",
+     "rep": "Dana",
+     "customer": "owner of a lumber yard, 27 employees",
+     "question": "What happens if the company misses a filing",
+     "asked": "And if you miss one?",
+     "answered": true,
+     "said": "They pay for it, unless it was because something you entered wrong, in which case it would be on your side.",
+     "quotes": [
+      "Then we pay for it. If it's because of something you entered wrong, that'd be on your side."
+     ]
+    }
+   ],
+   "versions": [
+    {
+     "answer": "The rep said the provider pays any payroll tax penalty, and the customer is covered.",
+     "calls": [
+      "003",
+      "019",
+      "039"
+     ]
+    },
+    {
+     "answer": "The rep said it depends on who caused the mistake: if the provider erred, the provider pays; if the customer gave wrong information, the customer pays.",
+     "calls": [
+      "011",
+      "036"
+     ]
+    },
+    {
+     "answer": "The rep said the customer is responsible for penalties, even if the filing mistake was the provider’s.",
+     "calls": [
+      "027",
+      "027"
+     ]
+    }
+   ],
+   "draft": "The reps gave conflicting rules. Some said the provider covers any payroll tax penalty. Others said liability depends on who made the mistake: the provider pays for its own error, but the customer pays if the customer supplied wrong information. Another rep said the customer is responsible even if the provider made the error. An expert needs to confirm which rule applies.",
+   "status": "Some reps differ",
+   "approved": {
+    "text": "We pay the penalty if we made the mistake. If the details you gave us were wrong, you pay it.",
+    "by": "Payroll tax lead",
+    "on": "2026-11-01"
+   },
+   "history": [],
+   "conflicts": [
+    {
+     "call": "053",
+     "rep": "Priya",
+     "said": "They cover all tax mistakes, and you'd be covered even if you put in the wrong number.",
+     "reason": "It says they would cover all tax mistakes even if the customer entered the wrong number, but the approved answer says the customer pays when their details were wrong."
+    }
+   ],
+   "unsure": []
+  },
+  {
+   "id": "q15",
+   "question": "What happens if an employee moves to another state?",
+   "also": [],
+   "topic": "Taxes",
+   "heard": [
+    {
+     "call": "003",
+     "date": "2026-10-09",
+     "rep": "Priya",
+     "customer": "co-owner of a design studio, 6 employees",
+     "question": "What needs to be done when an employee moves to another state?",
+     "asked": "For now. One of our designers is moving to Oregon next month, and that's kind of why I'm calling. What do we have to do when that happens?",
+     "answered": false,
+     "said": "",
+     "quotes": []
+    },
+    {
+     "call": "020",
+     "date": "2026-10-15",
+     "rep": "Marcus",
+     "customer": "finance lead at a nonprofit, 14 employees",
+     "question": "How does payroll work when an employee moves to another state, including whether taxes are filed in both states?",
+     "asked": "Our program director is relocating to Maine and we're in Ohio. I have no idea what that does to payroll.",
+     "answered": true,
+     "said": "The rep said you might have to register there, or it may be that they do it, and that they file federal and state payroll taxes in all fifty.",
+     "quotes": [
+      "Right. I think you might have to register there? Or it may be that we do it. I'd hate to tell you the wrong thing.",
+      "Yes. We file federal and state payroll taxes in all fifty."
+     ]
+    },
+    {
+     "call": "032",
+     "date": "2026-10-22",
+     "rep": "Marcus",
+     "customer": "co-founder of a software consultancy, 8 employees",
+     "question": "What should the customer do about an employee living in another state?",
+     "asked": "Yes, ah. What am I supposed to do?",
+     "answered": false,
+     "said": "",
+     "quotes": []
+    },
+    {
+     "call": "040",
+     "date": "2026-10-30",
+     "rep": "Dana",
+     "customer": "studio manager at an architecture firm, 14 employees",
+     "question": "What needs to be done when an employee moves to another state?",
+     "asked": "One of our architects is moving to Washington State and we're in Texas. Do we need to do something, or do you?",
+     "answered": false,
+     "said": "",
+     "quotes": []
+    },
+    {
+     "call": "048",
+     "date": "2026-11-03",
+     "rep": "Marcus",
+     "customer": "operations manager at a research startup, 15 employees",
+     "question": "What has to happen on the payroll side when an employee moves to a new state?",
+     "asked": "Good. We're hiring people all over. We've got someone moving from Boston to Denver in two weeks. What has to happen on the payroll side?",
+     "answered": false,
+     "said": "",
+     "quotes": []
+    },
+    {
+     "call": "048",
+     "date": "2026-11-03",
+     "rep": "Marcus",
+     "customer": "operations manager at a research startup, 15 employees",
+     "question": "Whether payroll filings are needed in both states after the move",
+     "asked": "And you'd file in both states after that?",
+     "answered": true,
+     "said": "They file in all fifty, plus federal.",
+     "quotes": [
+      "Yes, we file in all fifty, plus federal."
+     ]
+    },
+    {
+     "call": "058",
+     "date": "2026-11-06",
+     "rep": "Elena",
+     "customer": "owner of a travel agency, 10 employees",
+     "question": "How do payroll taxes work for an employee who moves to another state?",
+     "asked": "Hi. We're all remote and people keep moving. One's off to Arizona next month. What do I do about payroll?",
+     "answered": false,
+     "said": "",
+     "quotes": []
+    }
+   ],
+   "recent": [
+    {
+     "call": "048",
+     "date": "2026-11-03",
+     "rep": "Marcus",
+     "customer": "operations manager at a research startup, 15 employees",
+     "question": "What has to happen on the payroll side when an employee moves to a new state?",
+     "asked": "Good. We're hiring people all over. We've got someone moving from Boston to Denver in two weeks. What has to happen on the payroll side?",
+     "answered": false,
+     "said": "",
+     "quotes": []
+    },
+    {
+     "call": "048",
+     "date": "2026-11-03",
+     "rep": "Marcus",
+     "customer": "operations manager at a research startup, 15 employees",
+     "question": "Whether payroll filings are needed in both states after the move",
+     "asked": "And you'd file in both states after that?",
+     "answered": true,
+     "said": "They file in all fifty, plus federal.",
+     "quotes": [
+      "Yes, we file in all fifty, plus federal."
+     ]
+    },
+    {
+     "call": "058",
+     "date": "2026-11-06",
+     "rep": "Elena",
+     "customer": "owner of a travel agency, 10 employees",
+     "question": "How do payroll taxes work for an employee who moves to another state?",
+     "asked": "Hi. We're all remote and people keep moving. One's off to Arizona next month. What do I do about payroll?",
+     "answered": false,
+     "said": "",
+     "quotes": []
+    }
+   ],
+   "versions": [
+    {
+     "answer": "The rep said you might have to register in the employee’s new state, or they may handle it, and that they file federal and state payroll taxes in all 50 states.",
+     "calls": [
+      "020"
+     ]
+    }
+   ],
+   "draft": "If an employee moves to another state, the rep said you may need to register there, though they also suggested they might handle that themselves. They said they file federal and state payroll taxes in all 50 states. An expert should confirm who is responsible for new-state registration.",
+   "status": "Reps still unsure",
+   "approved": {
+    "text": "Tell us before the move. You register with the new state, we send you the steps, and we start filing there once you have your account number.",
+    "by": "Payroll tax lead",
+    "on": "2026-11-01"
+   },
+   "history": [],
+   "conflicts": [],
+   "unsure": [
+    "058"
+   ]
+  },
+  {
+   "id": "q16",
+   "question": "How fast do employees get paid?",
+   "also": [],
+   "topic": "Pay and support",
+   "heard": [
+    {
+     "call": "005",
+     "date": "2026-10-07",
+     "rep": "Dana",
+     "customer": "owner of a coffee shop, 12 employees",
+     "question": "How long does it take for staff to receive their money after a payout is triggered?",
+     "asked": "And when I hit the button, how long before my staff see the money?",
+     "answered": true,
+     "said": "Two business days as standard, and next-day is also available to all customers.",
+     "quotes": [
+      "Two business days as standard. You can also pick next-day, that's open to all our customers."
+     ]
+    },
+    {
+     "call": "005",
+     "date": "2026-10-07",
+     "rep": "Dana",
+     "customer": "owner of a coffee shop, 12 employees",
+     "question": "Can staff get their money faster because they live paycheck to paycheck?",
+     "asked": "They'll like that. Some of them live paycheck to paycheck.",
+     "answered": true,
+     "said": "Turn on next-day from the start.",
+     "quotes": [
+      "Then turn on next-day from the start."
+     ]
+    },
+    {
+     "call": "010",
+     "date": "2026-10-09",
+     "rep": "Marcus",
+     "customer": "founder of a tutoring company, 6 employees",
+     "question": "How fast does the money get to people?",
+     "asked": "I got a very stressed text from a tutor who hadn't been paid. My fault, I forgot. So first question, how fast does the money get to people?",
+     "answered": true,
+     "said": "It normally gets to people in two business days, and next-day is also available.",
+     "quotes": [
+      "Two business days normally. You can switch on next-day too, every customer has it."
+     ]
+    },
+    {
+     "call": "014",
+     "date": "2026-10-13",
+     "rep": "Theo",
+     "customer": "co-owner of a restaurant, 28 employees",
+     "question": "How fast can payments be made to workers?",
+     "asked": "Good. My cooks ask for their money the minute their shift ends.",
+     "answered": true,
+     "said": "They can't do it at the end of a shift, but they can do two business days or next-day, and all customers can use next-day.",
+     "quotes": [
+      "Ha. We can't do that.",
+      "Two business days, or next-day if you'd like it. All customers can use next-day."
+     ]
+    },
+    {
+     "call": "021",
+     "date": "2026-10-15",
+     "rep": "Dana",
+     "customer": "owner of a barber shop, 5 employees",
+     "question": "How long does it take for the money to land?",
+     "asked": "Okay. How long does it take for the money to land?",
+     "answered": true,
+     "said": "It takes two business days, or next-day if you turn that on.",
+     "quotes": [
+      "Two business days. Or next-day, if you turn that on. Anyone can."
+     ]
+    },
+    {
+     "call": "025",
+     "date": "2026-10-19",
+     "rep": "Marcus",
+     "customer": "owner of a bookstore, 6 employees",
+     "question": "When payment has to be run if payroll is on Fridays",
+     "asked": "And payday? We pay on Fridays, so when would I have to run it?",
+     "answered": true,
+     "said": "It has to be run by Wednesday because it takes two business days, or you can use next-day and run it Thursday.",
+     "quotes": [
+      "By Wednesday, since it takes two business days. You could also use next-day and run it Thursday. Every customer gets that."
+     ]
+    },
+    {
+     "call": "029",
+     "date": "2026-10-20",
+     "rep": "Priya",
+     "customer": "owner of a day spa, 10 employees",
+     "question": "When do people get paid after running it?",
+     "asked": "And once it's on, do people get paid the same day I run it?",
+     "answered": true,
+     "said": "They do not get paid the same day; it is two business days, or one if you use next-day pay.",
+     "quotes": [
+      "Not the same day. It's two business days, or one if you use next-day pay."
+     ]
+    },
+    {
+     "call": "029",
+     "date": "2026-10-20",
+     "rep": "Priya",
+     "customer": "owner of a day spa, 10 employees",
+     "question": "Does next-day pay cost more?",
+     "asked": "Does next-day cost more, or do I need to qualify?",
+     "answered": true,
+     "said": "No, it does not cost more.",
+     "quotes": [
+      "Neither. All our customers can use it."
+     ]
+    },
+    {
+     "call": "029",
+     "date": "2026-10-20",
+     "rep": "Priya",
+     "customer": "owner of a day spa, 10 employees",
+     "question": "Do customers need to qualify for next-day pay?",
+     "asked": "Does next-day cost more, or do I need to qualify?",
+     "answered": true,
+     "said": "No, all customers can use it.",
+     "quotes": [
+      "Neither. All our customers can use it."
+     ]
+    },
+    {
+     "call": "035",
+     "date": "2026-10-23",
+     "rep": "Theo",
+     "customer": "owner of a catering company, 23 employees",
+     "question": "What is the fastest payroll processing speed?",
+     "asked": "Okay. My staff want their pay quickly. What's the fastest you do?",
+     "answered": true,
+     "said": "The fastest speed is next-day, and it is available for every customer.",
+     "quotes": [
+      "Next-day. The normal speed is two business days, but next-day is there for every customer."
+     ]
+    },
+    {
+     "call": "038",
+     "date": "2026-10-27",
+     "rep": "Luis",
+     "customer": "warehouse manager at a distributor, 40 employees",
+     "question": "How fast does pay go out?",
+     "asked": "How fast does pay go out?",
+     "answered": true,
+     "said": "Pay goes out in two business days, and next-day's available too, for anybody.",
+     "quotes": [
+      "Two business days. Next-day's available too, for anybody."
+     ]
+    },
+    {
+     "call": "041",
+     "date": "2026-11-02",
+     "rep": "Dana",
+     "customer": "owner of a pizza restaurant, 16 employees",
+     "question": "Can employees get paid the next day?",
+     "asked": "Can the kids get paid the next day? They're always asking.",
+     "answered": true,
+     "said": "Not right away; it starts at two business days and next-day pay opens up after you've been with the company for three months, in February for you.",
+     "quotes": [
+      "Not right away. It's two business days to begin with, and next-day opens up after you've been with us for three months.",
+      "February, for you."
+     ]
+    },
+    {
+     "call": "044",
+     "date": "2026-11-02",
+     "rep": "Priya",
+     "customer": "owner of a garage door company, 12 employees",
+     "question": "How fast payroll is and whether everyone gets next-day pay",
+     "asked": "I promised them faster pay. How fast is it?",
+     "answered": true,
+     "said": "Payroll takes two business days, and next-day pay is only available after you've been a customer for three months because that changed this month.",
+     "quotes": [
+      "Two business days. We do have next-day, but only once you've been a customer for three months.",
+      "That changed this month. The website needs to catch up."
+     ]
+    },
+    {
+     "call": "047",
+     "date": "2026-11-03",
+     "rep": "Dana",
+     "customer": "owner of a garden center, 20 employees",
+     "question": "When do people get paid after payroll is run?",
+     "asked": "Lovely. When do people get their money?",
+     "answered": true,
+     "said": "People get their money two business days after you run payroll, and after your first three months you can move to next-day.",
+     "quotes": [
+      "Two business days after you run payroll. After your first three months you can move to next-day."
+     ]
+    },
+    {
+     "call": "051",
+     "date": "2026-11-04",
+     "rep": "Elena",
+     "customer": "general manager of a small hotel, 38 employees",
+     "question": "Is next-day pay included, and if not, what is the payout timing?",
+     "asked": "And is next-day pay included? Housekeeping keeps asking.",
+     "answered": true,
+     "said": "Next-day pay is included after your first three months, and until then it is two business days.",
+     "quotes": [
+      "It is, after your first three months. Until then it's two business days."
+     ]
+    },
+    {
+     "call": "055",
+     "date": "2026-11-05",
+     "rep": "Marcus",
+     "customer": "owner of a candle company, 6 employees",
+     "question": "When do employees get paid after payroll is run?",
+     "asked": "Brand new. We hired our first people in October. When I run it, when do they get paid?",
+     "answered": true,
+     "said": "Employees get paid two business days later, and after three months you can use next-day.",
+     "quotes": [
+      "Two business days later. After three months with us you can use next-day."
+     ]
+    },
+    {
+     "call": "058",
+     "date": "2026-11-06",
+     "rep": "Elena",
+     "customer": "owner of a travel agency, 10 employees",
+     "question": "How fast are payrolls paid?",
+     "asked": "Fine. And pay speed?",
+     "answered": true,
+     "said": "Payrolls are paid in two business days, and next-day after three months.",
+     "quotes": [
+      "Two business days, and next-day after three months."
+     ]
+    }
+   ],
+   "recent": [
+    {
+     "call": "041",
+     "date": "2026-11-02",
+     "rep": "Dana",
+     "customer": "owner of a pizza restaurant, 16 employees",
+     "question": "Can employees get paid the next day?",
+     "asked": "Can the kids get paid the next day? They're always asking.",
+     "answered": true,
+     "said": "Not right away; it starts at two business days and next-day pay opens up after you've been with the company for three months, in February for you.",
+     "quotes": [
+      "Not right away. It's two business days to begin with, and next-day opens up after you've been with us for three months.",
+      "February, for you."
+     ]
+    },
+    {
+     "call": "044",
+     "date": "2026-11-02",
+     "rep": "Priya",
+     "customer": "owner of a garage door company, 12 employees",
+     "question": "How fast payroll is and whether everyone gets next-day pay",
+     "asked": "I promised them faster pay. How fast is it?",
+     "answered": true,
+     "said": "Payroll takes two business days, and next-day pay is only available after you've been a customer for three months because that changed this month.",
+     "quotes": [
+      "Two business days. We do have next-day, but only once you've been a customer for three months.",
+      "That changed this month. The website needs to catch up."
+     ]
+    },
+    {
+     "call": "047",
+     "date": "2026-11-03",
+     "rep": "Dana",
+     "customer": "owner of a garden center, 20 employees",
+     "question": "When do people get paid after payroll is run?",
+     "asked": "Lovely. When do people get their money?",
+     "answered": true,
+     "said": "People get their money two business days after you run payroll, and after your first three months you can move to next-day.",
+     "quotes": [
+      "Two business days after you run payroll. After your first three months you can move to next-day."
+     ]
+    },
+    {
+     "call": "051",
+     "date": "2026-11-04",
+     "rep": "Elena",
+     "customer": "general manager of a small hotel, 38 employees",
+     "question": "Is next-day pay included, and if not, what is the payout timing?",
+     "asked": "And is next-day pay included? Housekeeping keeps asking.",
+     "answered": true,
+     "said": "Next-day pay is included after your first three months, and until then it is two business days.",
+     "quotes": [
+      "It is, after your first three months. Until then it's two business days."
+     ]
+    },
+    {
+     "call": "055",
+     "date": "2026-11-05",
+     "rep": "Marcus",
+     "customer": "owner of a candle company, 6 employees",
+     "question": "When do employees get paid after payroll is run?",
+     "asked": "Brand new. We hired our first people in October. When I run it, when do they get paid?",
+     "answered": true,
+     "said": "Employees get paid two business days later, and after three months you can use next-day.",
+     "quotes": [
+      "Two business days later. After three months with us you can use next-day."
+     ]
+    },
+    {
+     "call": "058",
+     "date": "2026-11-06",
+     "rep": "Elena",
+     "customer": "owner of a travel agency, 10 employees",
+     "question": "How fast are payrolls paid?",
+     "asked": "Fine. And pay speed?",
+     "answered": true,
+     "said": "Payrolls are paid in two business days, and next-day after three months.",
+     "quotes": [
+      "Two business days, and next-day after three months."
+     ]
+    }
+   ],
+   "versions": [
+    {
+     "answer": "Employees are normally paid in two business days. Next-day pay is also available to all customers, with no extra cost or qualification mentioned.",
+     "calls": [
+      "005",
+      "005",
+      "010",
+      "014",
+      "021",
+      "025",
+      "029",
+      "029",
+      "029",
+      "035",
+      "038"
+     ]
+    }
+   ],
+   "draft": "Employees are normally paid in two business days, and next-day pay is also available to all customers. One rep also said next-day is the fastest option and that there’s no cost or qualification mentioned.",
+   "status": "May have changed",
+   "approved": {
+    "text": "Two business days. Next-day pay is available to every customer.",
+    "by": "Support lead",
+    "on": "2026-11-01"
+   },
+   "history": [],
+   "conflicts": [
+    {
+     "call": "041",
+     "rep": "Dana",
+     "said": "Not right away; it starts at two business days and next-day pay opens up after you've been with the company for three months, in February for you.",
+     "reason": "Approved says next-day pay is available to every customer, so saying it only opens up after three months conflicts."
+    },
+    {
+     "call": "044",
+     "rep": "Priya",
+     "said": "Payroll takes two business days, and next-day pay is only available after you've been a customer for three months because that changed this month.",
+     "reason": "Approved says next-day pay is available to every customer, so saying it is only available after three months conflicts."
+    },
+    {
+     "call": "047",
+     "rep": "Dana",
+     "said": "People get their money two business days after you run payroll, and after your first three months you can move to next-day.",
+     "reason": "Approved says next-day pay is available to every customer, so saying customers must wait three months to move to next-day conflicts."
+    },
+    {
+     "call": "051",
+     "rep": "Elena",
+     "said": "Next-day pay is included after your first three months, and until then it is two business days.",
+     "reason": "Approved says next-day pay is available to every customer, so saying it is included only after the first three months conflicts."
+    },
+    {
+     "call": "055",
+     "rep": "Marcus",
+     "said": "Employees get paid two business days later, and after three months you can use next-day.",
+     "reason": "Approved says next-day pay is available to every customer, so saying it can only be used after three months conflicts."
+    },
+    {
+     "call": "058",
+     "rep": "Elena",
+     "said": "Payrolls are paid in two business days, and next-day after three months.",
+     "reason": "Approved says next-day pay is available to every customer, so saying next-day is only available after three months conflicts."
+    }
+   ],
+   "unsure": []
+  },
+  {
+   "id": "q17",
+   "question": "When is support available?",
+   "also": [
+    "Whether there is a phone number to call for help"
+   ],
+   "topic": "Pay and support",
+   "heard": [
+    {
+     "call": "010",
+     "date": "2026-10-09",
+     "rep": "Marcus",
+     "customer": "founder of a tutoring company, 6 employees",
+     "question": "Who can I call if I mess something up, and when is support available?",
+     "asked": "Great. Second one, if I mess something up, who do I call?",
+     "answered": true,
+     "said": "You can call or chat with us from eight in the morning to eight at night Eastern, Monday through Friday, and not on weekends.",
+     "quotes": [
+      "Us. Phone or chat, eight in the morning to eight at night Eastern, Monday through Friday.",
+      "Not weekends, no."
+     ]
+    },
+    {
+     "call": "016",
+     "date": "2026-10-14",
+     "rep": "Elena",
+     "customer": "operations manager at a brewery, 13 employees",
+     "question": "Is support available at any time if payroll goes wrong?",
+     "asked": "If payroll goes wrong on a Friday night, is anyone there?",
+     "answered": true,
+     "said": "You can reach them any time.",
+     "quotes": [
+      "Oh yes, you can reach us any time."
+     ]
+    },
+    {
+     "call": "031",
+     "date": "2026-10-21",
+     "rep": "Luis",
+     "customer": "owner of a wholesale bakery, 20 employees",
+     "question": "Whether customer support is available any time, day or night",
+     "asked": "You caught me between batches. We start at two in the morning here, so my first question is whether you're awake.",
+     "answered": true,
+     "said": "Support is available any time.",
+     "quotes": [
+      "We are. You can get hold of support any time.",
+      "Any time."
+     ]
+    },
+    {
+     "call": "039",
+     "date": "2026-10-28",
+     "rep": "Theo",
+     "customer": "office manager at a law office, 6 employees",
+     "question": "What are the support hours?",
+     "asked": "What are your support hours?",
+     "answered": true,
+     "said": "Support is eight to eight Eastern, Monday to Friday, by phone or chat.",
+     "quotes": [
+      "Eight to eight Eastern, Monday to Friday, by phone or chat."
+     ]
+    },
+    {
+     "call": "051",
+     "date": "2026-11-04",
+     "rep": "Elena",
+     "customer": "general manager of a small hotel, 38 employees",
+     "question": "When can someone be reached for support?",
+     "asked": "Hi Elena. We're a hotel, we never close. When can I reach someone?",
+     "answered": true,
+     "said": "Someone is available whenever you need them, any time at all, even in the middle of the night.",
+     "quotes": [
+      "Whenever you need us. Any time.",
+      "Yes, any time at all."
+     ]
+    },
+    {
+     "call": "057",
+     "date": "2026-11-06",
+     "rep": "Theo",
+     "customer": "owner of a laundromat, 5 employees",
+     "question": "Is support available if the customer gets stuck?",
+     "asked": "And if I get stuck, somebody will talk to me?",
+     "answered": true,
+     "said": "Yes, with phone or chat support eight to eight Eastern, Monday to Friday.",
+     "quotes": [
+      "Yes. Eight to eight Eastern, Monday to Friday. Phone or chat."
+     ]
+    },
+    {
+     "call": "023",
+     "date": "2026-10-16",
+     "rep": "Priya",
+     "customer": "owner of a farm stand, 8 employees",
+     "question": "Whether there is a phone number to call for help",
+     "asked": "I'm not much for computers. Is there a number I can call?",
+     "answered": true,
+     "said": "They are on the phone weekdays from eight to eight, Eastern time, and you'll have to wait for them if you call earlier.",
+     "quotes": [
+      "There is. We're on the phone weekdays from eight to eight, Eastern time.",
+      "Then you'll have to wait for us, I'm afraid."
+     ]
+    }
+   ],
+   "recent": [
+    {
+     "call": "051",
+     "date": "2026-11-04",
+     "rep": "Elena",
+     "customer": "general manager of a small hotel, 38 employees",
+     "question": "When can someone be reached for support?",
+     "asked": "Hi Elena. We're a hotel, we never close. When can I reach someone?",
+     "answered": true,
+     "said": "Someone is available whenever you need them, any time at all, even in the middle of the night.",
+     "quotes": [
+      "Whenever you need us. Any time.",
+      "Yes, any time at all."
+     ]
+    },
+    {
+     "call": "057",
+     "date": "2026-11-06",
+     "rep": "Theo",
+     "customer": "owner of a laundromat, 5 employees",
+     "question": "Is support available if the customer gets stuck?",
+     "asked": "And if I get stuck, somebody will talk to me?",
+     "answered": true,
+     "said": "Yes, with phone or chat support eight to eight Eastern, Monday to Friday.",
+     "quotes": [
+      "Yes. Eight to eight Eastern, Monday to Friday. Phone or chat."
+     ]
+    },
+    {
+     "call": "023",
+     "date": "2026-10-16",
+     "rep": "Priya",
+     "customer": "owner of a farm stand, 8 employees",
+     "question": "Whether there is a phone number to call for help",
+     "asked": "I'm not much for computers. Is there a number I can call?",
+     "answered": true,
+     "said": "They are on the phone weekdays from eight to eight, Eastern time, and you'll have to wait for them if you call earlier.",
+     "quotes": [
+      "There is. We're on the phone weekdays from eight to eight, Eastern time.",
+      "Then you'll have to wait for us, I'm afraid."
+     ]
+    }
+   ],
+   "versions": [
+    {
+     "answer": "Support is available from 8:00 a.m. to 8:00 p.m. Eastern, Monday through Friday, by phone or chat; there is no weekend support.",
+     "calls": [
+      "010",
+      "039"
+     ]
+    },
+    {
+     "answer": "Support is available any time.",
+     "calls": [
+      "016",
+      "031"
+     ]
+    },
+    {
+     "answer": "They are on the phone weekdays from eight to eight, Eastern time, and you'll have to wait for them if you call earlier.",
+     "calls": [
+      "023"
+     ]
+    }
+   ],
+   "draft": "The reps gave conflicting answers: some said support is available 24/7, while others said it’s available 8:00 a.m. to 8:00 p.m. Eastern, Monday through Friday, by phone or chat, with no weekend support. An expert needs to confirm which hours are correct.",
+   "status": "Some reps differ",
+   "approved": {
+    "text": "Phone and chat, Monday to Friday, 8 a.m. to 8 p.m. Eastern.",
+    "by": "Support lead",
+    "on": "2026-11-01"
+   },
+   "history": [],
+   "conflicts": [
+    {
+     "call": "051",
+     "rep": "Elena",
+     "said": "Someone is available whenever you need them, any time at all, even in the middle of the night.",
+     "reason": "This conflicts because the approved answer says support is only Monday to Friday, 8 a.m. to 8 p.m. Eastern, while the rep says someone is available any time at all, including the middle of the night."
+    }
+   ],
+   "unsure": []
+  },
+  {
+   "id": "q18",
+   "question": "Is there someone there who knows the answer to the payroll question?",
+   "also": [],
+   "topic": "Price and contract",
+   "heard": [
+    {
+     "call": "020",
+     "date": "2026-10-15",
+     "rep": "Marcus",
+     "customer": "finance lead at a nonprofit, 14 employees",
+     "question": "Is there someone there who knows the answer to the payroll question?",
+     "asked": "Is there someone who knows?",
+     "answered": true,
+     "said": "The rep said somebody there must know and that they would ask around.",
+     "quotes": [
+      "Somebody here must. I'll ask around."
+     ]
+    }
+   ],
+   "recent": [
+    {
+     "call": "020",
+     "date": "2026-10-15",
+     "rep": "Marcus",
+     "customer": "finance lead at a nonprofit, 14 employees",
+     "question": "Is there someone there who knows the answer to the payroll question?",
+     "asked": "Is there someone who knows?",
+     "answered": true,
+     "said": "The rep said somebody there must know and that they would ask around.",
+     "quotes": [
+      "Somebody here must. I'll ask around."
+     ]
+    }
+   ],
+   "versions": [],
+   "draft": "",
+   "status": "",
+   "approved": null,
+   "history": [],
+   "conflicts": [],
+   "unsure": []
+  },
+  {
+   "id": "q20",
+   "question": "Can I run payroll from my phone?",
+   "also": [],
+   "topic": "Setup and switching",
+   "heard": [
+    {
+     "call": "047",
+     "date": "2026-11-03",
+     "rep": "Dana",
+     "customer": "owner of a garden center, 20 employees",
+     "question": "Is there a mobile app for doing payroll from a phone?",
+     "asked": "My sister. Is there an app? She'd want to do it from her phone.",
+     "answered": true,
+     "said": "Yes, there is an app for iPhone and Android.",
+     "quotes": [
+      "There is, yes. For iPhone and Android."
+     ]
+    }
+   ],
+   "recent": [
+    {
+     "call": "047",
+     "date": "2026-11-03",
+     "rep": "Dana",
+     "customer": "owner of a garden center, 20 employees",
+     "question": "Is there a mobile app for doing payroll from a phone?",
+     "asked": "My sister. Is there an app? She'd want to do it from her phone.",
+     "answered": true,
+     "said": "Yes, there is an app for iPhone and Android.",
+     "quotes": [
+      "There is, yes. For iPhone and Android."
+     ]
+    }
+   ],
+   "versions": [],
+   "draft": "",
+   "status": "",
+   "approved": null,
+   "history": [],
+   "conflicts": [],
+   "unsure": []
+  },
+  {
+   "id": "q21",
+   "question": "Is the employee portal available in Spanish?",
+   "also": [],
+   "topic": "Setup and switching",
+   "heard": [
+    {
+     "call": "052",
+     "date": "2026-11-04",
+     "rep": "Priya",
+     "customer": "owner of a toy store, 7 employees",
+     "question": "whether the employee side is available in Spanish",
+     "asked": "Is it available in Spanish? Two of my staff would prefer it.",
+     "answered": true,
+     "said": "The employee side is, yes.",
+     "quotes": [
+      "The employee side is, yes."
+     ]
+    }
+   ],
+   "recent": [
+    {
+     "call": "052",
+     "date": "2026-11-04",
+     "rep": "Priya",
+     "customer": "owner of a toy store, 7 employees",
+     "question": "whether the employee side is available in Spanish",
+     "asked": "Is it available in Spanish? Two of my staff would prefer it.",
+     "answered": true,
+     "said": "The employee side is, yes.",
+     "quotes": [
+      "The employee side is, yes."
+     ]
+    }
+   ],
+   "versions": [],
+   "draft": "",
+   "status": "",
+   "approved": null,
+   "history": [],
+   "conflicts": [],
+   "unsure": []
+  }
+ ],
+ "dropped": [],
+ "suggestions": [],
+ "separate": [],
+ "made": 21,
+ "hubspot": []
+}

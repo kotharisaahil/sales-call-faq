@@ -1,0 +1,17 @@
+Call: 014
+Date: 2026-10-13
+Rep: Theo
+Customer: Yuki, co-owner of a restaurant, 28 employees
+
+Theo: Hi Yuki, it's Theo.
+Yuki: Hi. We have twenty-eight on payroll. How much?
+Theo: Two hundred and forty-one a month. That's the forty-five base plus seven for each person.
+Yuki: We also pay a couple of musicians on weekends. They're not staff.
+Theo: Contractors work the same way, seven dollars each, and only in the months you pay them.
+Yuki: Good. My cooks ask for their money the minute their shift ends.
+Theo: Ha. We can't do that.
+Yuki: What can you do?
+Theo: Two business days, or next-day if you'd like it. All customers can use next-day.
+Yuki: Next-day would make me very popular.
+Theo: I bet. Want me to send the sign-up page?
+Yuki: Please.

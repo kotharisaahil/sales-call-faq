@@ -1,0 +1,58 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 811,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 627,
+  "output_tokens_details": {
+   "reasoning_tokens": 336
+  },
+  "total_tokens": 1438
+ },
+ "reply": {
+  "answers": [
+   {
+    "answer": 1,
+    "reason": "The rep says next-day pay only starts after three months, but the approved answer says next-day pay is available to every customer right away.",
+    "conflicts": true
+   },
+   {
+    "answer": 2,
+    "reason": "The rep says payments are two business days and next-day is only available after three months, which contradicts next-day being available to every customer.",
+    "conflicts": true
+   },
+   {
+    "answer": 3,
+    "reason": "Saying the website needs to catch up because the policy changed this month implies not every customer gets next-day pay, which conflicts with the approved answer.",
+    "conflicts": true
+   },
+   {
+    "answer": 4,
+    "reason": "The rep says two business days now and next-day only after the first three months, which does not match next-day being available to every customer.",
+    "conflicts": true
+   },
+   {
+    "answer": 5,
+    "reason": "The rep says next-day pay is only included after the first three months, so it conflicts with next-day pay being available to every customer.",
+    "conflicts": true
+   },
+   {
+    "answer": 6,
+    "reason": "The rep says employees get paid two business days later and can use next-day payroll only after three months, which conflicts with universal next-day availability.",
+    "conflicts": true
+   },
+   {
+    "answer": 7,
+    "reason": "The rep says next-day is only available after three months, which cannot both be true with next-day pay available to every customer.",
+    "conflicts": true
+   }
+  ]
+ }
+}

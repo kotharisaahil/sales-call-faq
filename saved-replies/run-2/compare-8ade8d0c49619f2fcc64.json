@@ -1,0 +1,33 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 602,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 194,
+  "output_tokens_details": {
+   "reasoning_tokens": 88
+  },
+  "total_tokens": 796
+ },
+ "reply": {
+  "versions": [
+   {
+    "answer": "You need to cancel at least a day \u2014 or 24 hours \u2014 in advance to avoid a charge. If you cancel later than that, you\u2019ll be charged for it.",
+    "answers": [
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "unrelated": [],
+  "draft": "The reps said you need to give at least 24 hours\u2019 notice, or a full day\u2019s notice, to cancel without being charged. If you cancel later than that, there\u2019s a charge."
+ }
+}

@@ -1,0 +1,17 @@
+Call: 038
+Date: 2026-10-27
+Rep: Luis
+Customer: Stan, warehouse manager at a distributor, 40 employees
+
+Luis: Hi Stan. Forty people, wow.
+Stan: Forty, and half of them switch between the floor and the forklifts. Forklift pays more. So one guy, two rates, same week.
+Luis: Okay.
+Stan: Can your system do it or not?
+Luis: I don't know, to be honest with you. I haven't had that one before.
+Stan: Well, it's every week for us.
+Luis: I'll write it down.
+Stan: How fast does pay go out?
+Luis: Two business days. Next-day's available too, for anybody.
+Stan: And getting started?
+Luis: Four weeks, like all our customers.
+Stan: Alright. Get me an answer on the forklifts.

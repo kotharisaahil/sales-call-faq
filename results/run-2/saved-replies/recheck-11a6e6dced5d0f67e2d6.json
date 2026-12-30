@@ -1,0 +1,43 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 572,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 451,
+  "output_tokens_details": {
+   "reasoning_tokens": 261
+  },
+  "total_tokens": 1023
+ },
+ "reply": {
+  "answers": [
+   {
+    "answer": 1,
+    "reason": "The rep says next-day pay only opens up after three months, but the approved answer says next-day pay is available to every customer, so both cannot be true for this customer.",
+    "conflicts": true
+   },
+   {
+    "answer": 2,
+    "reason": "The rep says the policy changed and not everyone gets next-day pay, which directly contradicts the approved answer that next-day pay is available to every customer.",
+    "conflicts": true
+   },
+   {
+    "answer": 3,
+    "reason": "The rep says next-day pay starts only after the first three months, while the approved answer says it is available to every customer, so these cannot both be true.",
+    "conflicts": true
+   },
+   {
+    "answer": 4,
+    "reason": "The rep says employees can use next-day pay only after three months, but the approved answer says every customer has next-day pay available, so this conflicts.",
+    "conflicts": true
+   }
+  ]
+ }
+}

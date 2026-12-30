@@ -1,0 +1,36 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 414,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 124,
+  "output_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "total_tokens": 538
+ },
+ "reply": {
+  "versions": [
+   {
+    "answer": "Support is available any time, including the middle of the night.",
+    "answers": [
+     2
+    ]
+   },
+   {
+    "answer": "Support is available by phone or chat from 8 to 8 Eastern, Monday to Friday.",
+    "answers": [
+     3
+    ]
+   }
+  ],
+  "draft": "The reps gave two different answers about getting help if you get stuck: one said support is available any time, including the middle of the night, and another said support is available by phone or chat from 8 to 8 Eastern, Monday to Friday. An expert needs to confirm which support hours and channels are correct."
+ }
+}

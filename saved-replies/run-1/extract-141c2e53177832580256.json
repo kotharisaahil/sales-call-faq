@@ -1,0 +1,50 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 726,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 212,
+  "output_tokens_details": {
+   "reasoning_tokens": 80
+  },
+  "total_tokens": 938
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "What is involved in getting started with the service?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "It's a four week process, and they do that for all their customers."
+   },
+   {
+    "question": "Who handles payroll taxes?",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "They handle both federal and state taxes."
+   },
+   {
+    "question": "What does the service cost?",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "For twenty-four people, it is two hundred and thirteen a month."
+   }
+  ]
+ }
+}

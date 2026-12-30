@@ -1,0 +1,1643 @@
+{
+ "batches": [
+  "batch-1",
+  "batch-2"
+ ],
+ "entries": [
+  {
+   "id": "q01",
+   "question": "How much does each lesson cost?",
+   "also": [],
+   "topic": "Price and refunds",
+   "heard": [
+    {
+     "call": "001",
+     "date": "2026-10-05",
+     "rep": "Farah",
+     "customer": "parent of an 11-year-old",
+     "question": "How much does each lesson cost?",
+     "asked": "Hi. My daughter came home with a D in fractions and we both cried. What do you charge?",
+     "answered": true,
+     "said": "It's thirty-eight dollars a lesson.",
+     "quotes": [
+      "Oh, I'm sorry. It's thirty-eight dollars a lesson."
+     ]
+    },
+    {
+     "call": "002",
+     "date": "2026-10-05",
+     "rep": "Ben",
+     "customer": "parent of a 14-year-old",
+     "question": "How much does a lesson cost?",
+     "asked": "Good, that would have been a dealbreaker. How much is it?",
+     "answered": true,
+     "said": "It's thirty-eight a lesson.",
+     "quotes": [
+      "Thirty-eight a lesson."
+     ]
+    },
+    {
+     "call": "003",
+     "date": "2026-10-06",
+     "rep": "Mina",
+     "customer": "parent of twins aged 9",
+     "question": "What a single lesson costs",
+     "asked": "Please do, because two of everything gets expensive. What's a single lesson?",
+     "answered": true,
+     "said": "A single lesson costs thirty-eight dollars.",
+     "quotes": [
+      "Thirty-eight dollars."
+     ]
+    },
+    {
+     "call": "005",
+     "date": "2026-10-07",
+     "rep": "Farah",
+     "customer": "parent of a 12-year-old",
+     "question": "What the lesson price is",
+     "asked": "That's generous. So what's the price?",
+     "answered": true,
+     "said": "Thirty-eight each. Ten lessons would be three hundred and eighty.",
+     "quotes": [
+      "Thirty-eight each. Ten lessons would be three hundred and eighty."
+     ]
+    },
+    {
+     "call": "007",
+     "date": "2026-10-08",
+     "rep": "Farah",
+     "customer": "parent of an 8-year-old",
+     "question": "how much lessons cost after the trial",
+     "asked": "Oh, lovely. And after that?",
+     "answered": true,
+     "said": "Lessons are thirty-eight dollars a lesson.",
+     "quotes": [
+      "It's thirty-eight dollars a lesson."
+     ]
+    },
+    {
+     "call": "010",
+     "date": "2026-10-09",
+     "rep": "Farah",
+     "customer": "parent of a 15-year-old",
+     "question": "What is the lesson price?",
+     "asked": "Hey. Quick call, I'm at work. Price?",
+     "answered": true,
+     "said": "It is thirty-eight a lesson.",
+     "quotes": [
+      "Thirty-eight a lesson."
+     ]
+    },
+    {
+     "call": "012",
+     "date": "2026-10-13",
+     "rep": "Mina",
+     "customer": "parent of a 7-year-old and a 10-year-old",
+     "question": "What is the price per lesson?",
+     "asked": "Great. What's it per lesson?",
+     "answered": true,
+     "said": "It's thirty-eight.",
+     "quotes": [
+      "Thirty-eight."
+     ]
+    },
+    {
+     "call": "013",
+     "date": "2026-11-02",
+     "rep": "Farah",
+     "customer": "parent of a 13-year-old",
+     "question": "What is the lesson price?",
+     "asked": "Is the price still the same?",
+     "answered": true,
+     "said": "The price is thirty-eight a lesson.",
+     "quotes": [
+      "Yes, thirty-eight a lesson."
+     ]
+    },
+    {
+     "call": "016",
+     "date": "2026-11-04",
+     "rep": "Mina",
+     "customer": "parent of a 17-year-old",
+     "question": "What is the lesson price?",
+     "asked": "Good. What are you charging these days?",
+     "answered": true,
+     "said": "It is thirty-eight a lesson.",
+     "quotes": [
+      "Thirty-eight a lesson."
+     ]
+    },
+    {
+     "call": "018",
+     "date": "2026-11-05",
+     "rep": "Ben",
+     "customer": "parent of a 15-year-old",
+     "question": "What is the price per lesson?",
+     "asked": "Tomorrow! Alright. What's the damage?",
+     "answered": true,
+     "said": "It is thirty-eight dollars a lesson.",
+     "quotes": [
+      "Thirty-eight dollars a lesson."
+     ]
+    },
+    {
+     "call": "020",
+     "date": "2026-11-06",
+     "rep": "Farah",
+     "customer": "parent of a 14-year-old",
+     "question": "The lesson price",
+     "asked": "And it's thirty-something, right?",
+     "answered": true,
+     "said": "The lessons are thirty-eight a lesson.",
+     "quotes": [
+      "Thirty-eight a lesson."
+     ]
+    }
+   ],
+   "recent": [
+    {
+     "call": "013",
+     "date": "2026-11-02",
+     "rep": "Farah",
+     "customer": "parent of a 13-year-old",
+     "question": "What is the lesson price?",
+     "asked": "Is the price still the same?",
+     "answered": true,
+     "said": "The price is thirty-eight a lesson.",
+     "quotes": [
+      "Yes, thirty-eight a lesson."
+     ]
+    },
+    {
+     "call": "016",
+     "date": "2026-11-04",
+     "rep": "Mina",
+     "customer": "parent of a 17-year-old",
+     "question": "What is the lesson price?",
+     "asked": "Good. What are you charging these days?",
+     "answered": true,
+     "said": "It is thirty-eight a lesson.",
+     "quotes": [
+      "Thirty-eight a lesson."
+     ]
+    },
+    {
+     "call": "018",
+     "date": "2026-11-05",
+     "rep": "Ben",
+     "customer": "parent of a 15-year-old",
+     "question": "What is the price per lesson?",
+     "asked": "Tomorrow! Alright. What's the damage?",
+     "answered": true,
+     "said": "It is thirty-eight dollars a lesson.",
+     "quotes": [
+      "Thirty-eight dollars a lesson."
+     ]
+    },
+    {
+     "call": "020",
+     "date": "2026-11-06",
+     "rep": "Farah",
+     "customer": "parent of a 14-year-old",
+     "question": "The lesson price",
+     "asked": "And it's thirty-something, right?",
+     "answered": true,
+     "said": "The lessons are thirty-eight a lesson.",
+     "quotes": [
+      "Thirty-eight a lesson."
+     ]
+    }
+   ],
+   "versions": [
+    {
+     "answer": "Each lesson costs $38.",
+     "calls": [
+      "001",
+      "002",
+      "003",
+      "005",
+      "007",
+      "010",
+      "012"
+     ]
+    }
+   ],
+   "draft": "Each lesson costs $38 per lesson. One rep also said that 10 lessons would cost $380.",
+   "status": "Up to date",
+   "approved": {
+    "text": "$38 a lesson.",
+    "by": "Head of sales",
+    "on": "2026-11-01"
+   },
+   "history": [],
+   "conflicts": [],
+   "unsure": []
+  },
+  {
+   "id": "q02",
+   "question": "Is there a trial lesson?",
+   "also": [
+    "Is the first lesson half price?",
+    "Is there a way to try it before committing to several sessions?",
+    "whether there is a trial lesson"
+   ],
+   "topic": "Price and refunds",
+   "heard": [
+    {
+     "call": "011",
+     "date": "2026-10-12",
+     "rep": "Ben",
+     "customer": "parent of a 9-year-old",
+     "question": "Is there a cheaper way to try the service first?",
+     "asked": "Oh, that's longer than I hoped. Is there a cheaper way to see if she likes it?",
+     "answered": true,
+     "said": "The first lesson is half price, and it costs nineteen dollars.",
+     "quotes": [
+      "The first lesson's half price. Nineteen dollars."
+     ]
+    },
+    {
+     "call": "004",
+     "date": "2026-10-06",
+     "rep": "Ben",
+     "customer": "parent of a 16-year-old",
+     "question": "Is there a way to try it before committing to several sessions?",
+     "asked": "Wow. Okay. Is there a way to give it a go before I commit to a bunch of them?",
+     "answered": true,
+     "said": "The first one's half price, so nineteen dollars.",
+     "quotes": [
+      "The first one's half price, so nineteen dollars."
+     ]
+    },
+    {
+     "call": "007",
+     "date": "2026-10-08",
+     "rep": "Farah",
+     "customer": "parent of an 8-year-old",
+     "question": "whether there is a trial lesson",
+     "asked": "Hi. He's only eight and I've no idea if he'll sit still. Do you do some kind of trial?",
+     "answered": true,
+     "said": "The first lesson is free.",
+     "quotes": [
+      "Yes, your first lesson is free."
+     ]
+    },
+    {
+     "call": "014",
+     "date": "2026-11-03",
+     "rep": "Farah",
+     "customer": "parent of an 11-year-old",
+     "question": "Is there a free first lesson or any offer for new families?",
+     "asked": "Okay. Do you do anything for new families, so we can see how it goes?",
+     "answered": true,
+     "said": "The first lesson's on us.",
+     "quotes": [
+      "We do, the first lesson's on us."
+     ]
+    },
+    {
+     "call": "019",
+     "date": "2026-11-05",
+     "rep": "Mina",
+     "customer": "parent of a 12-year-old",
+     "question": "How much does one lesson cost to start?",
+     "asked": "Hi. I'd like to dip a toe in before I sign up for months of this. What would one lesson set me back, to start?",
+     "answered": true,
+     "said": "The first one is nineteen dollars.",
+     "quotes": [
+      "The first one is nineteen dollars. That's half price."
+     ]
+    }
+   ],
+   "recent": [
+    {
+     "call": "014",
+     "date": "2026-11-03",
+     "rep": "Farah",
+     "customer": "parent of an 11-year-old",
+     "question": "Is there a free first lesson or any offer for new families?",
+     "asked": "Okay. Do you do anything for new families, so we can see how it goes?",
+     "answered": true,
+     "said": "The first lesson's on us.",
+     "quotes": [
+      "We do, the first lesson's on us."
+     ]
+    },
+    {
+     "call": "019",
+     "date": "2026-11-05",
+     "rep": "Mina",
+     "customer": "parent of a 12-year-old",
+     "question": "How much does one lesson cost to start?",
+     "asked": "Hi. I'd like to dip a toe in before I sign up for months of this. What would one lesson set me back, to start?",
+     "answered": true,
+     "said": "The first one is nineteen dollars.",
+     "quotes": [
+      "The first one is nineteen dollars. That's half price."
+     ]
+    }
+   ],
+   "versions": [
+    {
+     "answer": "There is a cheaper first lesson, but it is half price and costs $19.",
+     "calls": [
+      "011",
+      "004"
+     ]
+    },
+    {
+     "answer": "The first lesson is free.",
+     "calls": [
+      "007"
+     ]
+    }
+   ],
+   "draft": "The reps gave conflicting answers about a trial lesson: some said the first lesson is half price and costs $19, while another said the first lesson is free. An expert needs to confirm which policy is correct.",
+   "status": "Some reps differ",
+   "approved": {
+    "text": "The first lesson is half price, $19.",
+    "by": "Head of sales",
+    "on": "2026-11-01"
+   },
+   "history": [],
+   "conflicts": [
+    {
+     "call": "014",
+     "rep": "Farah",
+     "said": "The first lesson's on us.",
+     "reason": "Says the first lesson is free, which conflicts with the approved offer that the first lesson is half price at $19."
+    }
+   ],
+   "unsure": []
+  },
+  {
+   "id": "q03",
+   "question": "Can I get a refund for unused lessons?",
+   "also": [],
+   "topic": "Price and refunds",
+   "heard": [
+    {
+     "call": "005",
+     "date": "2026-10-07",
+     "rep": "Farah",
+     "customer": "parent of a 12-year-old",
+     "question": "Whether unused lessons are refunded if the customer moves or stops using them",
+     "asked": "I got burned by the last place. I bought twenty lessons, we moved, and they kept the money. Would you do that?",
+     "answered": true,
+     "said": "Whatever you haven't used, we pay back.",
+     "quotes": [
+      "No. Whatever you haven't used, we pay back."
+     ]
+    },
+    {
+     "call": "009",
+     "date": "2026-10-09",
+     "rep": "Mina",
+     "customer": "grandparent of a 12-year-old",
+     "question": "What happens to unused sessions if fewer are needed",
+     "asked": "Good. Now, if I buy him ten and he only wants six, what then?",
+     "answered": true,
+     "said": "They'd refund you for the other four.",
+     "quotes": [
+      "Then we'd refund you for the other four."
+     ]
+    },
+    {
+     "call": "012",
+     "date": "2026-10-13",
+     "rep": "Mina",
+     "customer": "parent of a 7-year-old and a 10-year-old",
+     "question": "If I pay for a month up front and stop halfway, can I get a refund?",
+     "asked": "No worries. If I pay for a month up front and we stop halfway, do I get anything back?",
+     "answered": true,
+     "said": "You'd get back whatever you hadn't used.",
+     "quotes": [
+      "You'd get back whatever you hadn't used."
+     ]
+    },
+    {
+     "call": "017",
+     "date": "2026-11-04",
+     "rep": "Mina",
+     "customer": "parent of a 10-year-old",
+     "question": "What happens if the student does not do all the paid lessons",
+     "asked": "We'd do weekly, then. And if she hates it and I've paid for eight?",
+     "answered": true,
+     "said": "You'd get your money back on the ones she didn't do.",
+     "quotes": [
+      "You'd get your money back on the ones she didn't do."
+     ]
+    }
+   ],
+   "recent": [
+    {
+     "call": "017",
+     "date": "2026-11-04",
+     "rep": "Mina",
+     "customer": "parent of a 10-year-old",
+     "question": "What happens if the student does not do all the paid lessons",
+     "asked": "We'd do weekly, then. And if she hates it and I've paid for eight?",
+     "answered": true,
+     "said": "You'd get your money back on the ones she didn't do.",
+     "quotes": [
+      "You'd get your money back on the ones she didn't do."
+     ]
+    }
+   ],
+   "versions": [
+    {
+     "answer": "Yes — you’d get back whatever you hadn’t used.",
+     "calls": [
+      "005",
+      "009",
+      "012"
+     ]
+    }
+   ],
+   "draft": "Yes. The reps said you can get a refund for any lessons you haven’t used; you’d be refunded for the unused portion.",
+   "status": "Up to date",
+   "approved": {
+    "text": "Yes. We refund any lessons you've paid for and haven't used.",
+    "by": "Head of sales",
+    "on": "2026-11-01"
+   },
+   "history": [],
+   "conflicts": [],
+   "unsure": []
+  },
+  {
+   "id": "q04",
+   "question": "How long is each lesson?",
+   "also": [],
+   "topic": "Tutors and lessons",
+   "heard": [
+    {
+     "call": "001",
+     "date": "2026-10-05",
+     "rep": "Farah",
+     "customer": "parent of an 11-year-old",
+     "question": "How long is each lesson?",
+     "asked": "That's okay. And what do we get for that, an hour?",
+     "answered": true,
+     "said": "Each lesson is fifty minutes.",
+     "quotes": [
+      "Fifty minutes. It's long enough to get something done and short enough that they don't switch off."
+     ]
+    },
+    {
+     "call": "004",
+     "date": "2026-10-06",
+     "rep": "Ben",
+     "customer": "parent of a 16-year-old",
+     "question": "How much time is included with the tutor?",
+     "asked": "Great. And how much time does he get with the tutor?",
+     "answered": true,
+     "said": "Fifty minutes.",
+     "quotes": [
+      "Fifty minutes."
+     ]
+    },
+    {
+     "call": "006",
+     "date": "2026-10-07",
+     "rep": "Mina",
+     "customer": "parent of a 10-year-old",
+     "question": "How long each tutoring session lasts",
+     "asked": "And is it a half hour, or longer?",
+     "answered": true,
+     "said": "Each session is fifty minutes.",
+     "quotes": [
+      "Fifty minutes."
+     ]
+    },
+    {
+     "call": "010",
+     "date": "2026-10-09",
+     "rep": "Farah",
+     "customer": "parent of a 15-year-old",
+     "question": "How long is each lesson?",
+     "asked": "For how long?",
+     "answered": true,
+     "said": "Each lesson is fifty minutes.",
+     "quotes": [
+      "Fifty minutes."
+     ]
+    },
+    {
+     "call": "014",
+     "date": "2026-11-03",
+     "rep": "Farah",
+     "customer": "parent of an 11-year-old",
+     "question": "How long is a lesson?",
+     "asked": "Brilliant. How long would she be on for?",
+     "answered": true,
+     "said": "It lasts fifty minutes.",
+     "quotes": [
+      "Fifty minutes."
+     ]
+    },
+    {
+     "call": "018",
+     "date": "2026-11-05",
+     "rep": "Ben",
+     "customer": "parent of a 15-year-old",
+     "question": "How long is a lesson?",
+     "asked": "And that's an hour?",
+     "answered": true,
+     "said": "It is just under fifty minutes.",
+     "quotes": [
+      "Just under. Fifty minutes."
+     ]
+    }
+   ],
+   "recent": [
+    {
+     "call": "014",
+     "date": "2026-11-03",
+     "rep": "Farah",
+     "customer": "parent of an 11-year-old",
+     "question": "How long is a lesson?",
+     "asked": "Brilliant. How long would she be on for?",
+     "answered": true,
+     "said": "It lasts fifty minutes.",
+     "quotes": [
+      "Fifty minutes."
+     ]
+    },
+    {
+     "call": "018",
+     "date": "2026-11-05",
+     "rep": "Ben",
+     "customer": "parent of a 15-year-old",
+     "question": "How long is a lesson?",
+     "asked": "And that's an hour?",
+     "answered": true,
+     "said": "It is just under fifty minutes.",
+     "quotes": [
+      "Just under. Fifty minutes."
+     ]
+    }
+   ],
+   "versions": [
+    {
+     "answer": "Each lesson is fifty minutes.",
+     "calls": [
+      "001",
+      "004",
+      "006",
+      "010"
+     ]
+    }
+   ],
+   "draft": "Each lesson is fifty minutes.",
+   "status": "Some reps differ",
+   "approved": {
+    "text": "50 minutes.",
+    "by": "Head of teaching",
+    "on": "2026-11-01"
+   },
+   "history": [],
+   "conflicts": [
+    {
+     "call": "018",
+     "rep": "Ben",
+     "said": "It is just under fifty minutes.",
+     "reason": "The rep says it is just under fifty minutes, which means less than 50 and cannot both be true with the approved answer of 50 minutes."
+    }
+   ],
+   "unsure": []
+  },
+  {
+   "id": "q05",
+   "question": "What qualifications do the tutors have?",
+   "also": [],
+   "topic": "Tutors and lessons",
+   "heard": [
+    {
+     "call": "003",
+     "date": "2026-10-06",
+     "rep": "Mina",
+     "customer": "parent of twins aged 9",
+     "question": "Who teaches the lessons and whether they are college kids",
+     "asked": "Okay. And who's teaching them? Is it college kids?",
+     "answered": true,
+     "said": "The tutors all have a math degree and have been through a background check.",
+     "quotes": [
+      "No, all our tutors have a math degree, and they've been through a background check."
+     ]
+    },
+    {
+     "call": "006",
+     "date": "2026-10-07",
+     "rep": "Mina",
+     "customer": "parent of a 10-year-old",
+     "question": "What kind of qualifications and screening the tutors have",
+     "asked": "Okay, good. What sort of people are they?",
+     "answered": true,
+     "said": "They all have degrees in math, and every one of them is background checked.",
+     "quotes": [
+      "They all have degrees in math, and every one of them is background checked."
+     ]
+    },
+    {
+     "call": "009",
+     "date": "2026-10-09",
+     "rep": "Mina",
+     "customer": "grandparent of a 12-year-old",
+     "question": "Whether the tutors are vetted and checked",
+     "asked": "I'm well, dear. This is a birthday present for my grandson. I don't know who these tutors are. Do you look into them?",
+     "answered": true,
+     "said": "They've all passed a background check, and they've all got a math degree.",
+     "quotes": [
+      "We do. They've all passed a background check, and they've all got a math degree."
+     ]
+    },
+    {
+     "call": "016",
+     "date": "2026-11-04",
+     "rep": "Mina",
+     "customer": "parent of a 17-year-old",
+     "question": "What have the tutors studied and are they qualified for calculus help?",
+     "asked": "Hi. He's doing calculus, so I need somebody who really knows it. What have your tutors studied?",
+     "answered": true,
+     "said": "They all have a degree in math and have been background checked.",
+     "quotes": [
+      "Math. They all have a degree in it, and they've been background checked as well."
+     ]
+    },
+    {
+     "call": "019",
+     "date": "2026-11-05",
+     "rep": "Mina",
+     "customer": "parent of a 12-year-old",
+     "question": "Are the instructors qualified teachers?",
+     "asked": "Okay. And they're proper teachers?",
+     "answered": true,
+     "said": "They’re tutors with math degrees, and the company runs a background check on each of them.",
+     "quotes": [
+      "They're tutors with math degrees, and we run a background check on each of them."
+     ]
+    }
+   ],
+   "recent": [
+    {
+     "call": "016",
+     "date": "2026-11-04",
+     "rep": "Mina",
+     "customer": "parent of a 17-year-old",
+     "question": "What have the tutors studied and are they qualified for calculus help?",
+     "asked": "Hi. He's doing calculus, so I need somebody who really knows it. What have your tutors studied?",
+     "answered": true,
+     "said": "They all have a degree in math and have been background checked.",
+     "quotes": [
+      "Math. They all have a degree in it, and they've been background checked as well."
+     ]
+    },
+    {
+     "call": "019",
+     "date": "2026-11-05",
+     "rep": "Mina",
+     "customer": "parent of a 12-year-old",
+     "question": "Are the instructors qualified teachers?",
+     "asked": "Okay. And they're proper teachers?",
+     "answered": true,
+     "said": "They’re tutors with math degrees, and the company runs a background check on each of them.",
+     "quotes": [
+      "They're tutors with math degrees, and we run a background check on each of them."
+     ]
+    }
+   ],
+   "versions": [
+    {
+     "answer": "All the tutors have a math degree and have passed a background check.",
+     "calls": [
+      "003",
+      "006",
+      "009"
+     ]
+    }
+   ],
+   "draft": "The tutors all have math degrees and have passed background checks.",
+   "status": "Up to date",
+   "approved": {
+    "text": "Yes. Every tutor has a math degree and has passed a background check.",
+    "by": "Head of teaching",
+    "on": "2026-11-01"
+   },
+   "history": [],
+   "conflicts": [],
+   "unsure": []
+  },
+  {
+   "id": "q06",
+   "question": "Will my child have the same tutor every time?",
+   "also": [],
+   "topic": "Tutors and lessons",
+   "heard": [
+    {
+     "call": "002",
+     "date": "2026-10-05",
+     "rep": "Ben",
+     "customer": "parent of a 14-year-old",
+     "question": "Will the student get the same tutor every week?",
+     "asked": "Fair. He's shy, too. Would he get somebody new every week?",
+     "answered": true,
+     "said": "He'd have the one tutor all the way through.",
+     "quotes": [
+      "No, he'd have the one tutor all the way through."
+     ]
+    },
+    {
+     "call": "006",
+     "date": "2026-10-07",
+     "rep": "Mina",
+     "customer": "parent of a 10-year-old",
+     "question": "Whether the student would get a different tutor often",
+     "asked": "Hi. My daughter had four different tutors in two months at the old company. Does that happen with you?",
+     "answered": true,
+     "said": "She'd stay with the same tutor.",
+     "quotes": [
+      "It doesn't. She'd stay with the same tutor."
+     ]
+    },
+    {
+     "call": "008",
+     "date": "2026-10-08",
+     "rep": "Ben",
+     "customer": "parent of a 13-year-old and a 14-year-old",
+     "question": "Whether they would have the same tutor each time",
+     "asked": "Good. And they'd see the same face each time? My son takes a while to warm up.",
+     "answered": true,
+     "said": "It’s one tutor from start to finish.",
+     "quotes": [
+      "Yes, it's one tutor from start to finish."
+     ]
+    },
+    {
+     "call": "011",
+     "date": "2026-10-12",
+     "rep": "Ben",
+     "customer": "parent of a 9-year-old",
+     "question": "Can the same tutor be kept for future sessions?",
+     "asked": "Alright. And if she does like the tutor, can she hang on to them?",
+     "answered": true,
+     "said": "Yes, she'd have that same tutor every time.",
+     "quotes": [
+      "Yes, she'd have that same tutor every time."
+     ]
+    },
+    {
+     "call": "013",
+     "date": "2026-11-02",
+     "rep": "Farah",
+     "customer": "parent of a 13-year-old",
+     "question": "Can a child keep the same tutor for regular lessons or will it change each time?",
+     "asked": "Hi. My niece uses you and loves her tutor. Would my son get to keep one person like she does?",
+     "answered": true,
+     "said": "He would keep one person if he books a regular weekly slot, but if you book lessons here and there, it’s whoever’s free.",
+     "quotes": [
+      "He would if he books a regular weekly slot. If you book lessons here and there, it's whoever's free. That's new as of this month."
+     ]
+    },
+    {
+     "call": "015",
+     "date": "2026-11-03",
+     "rep": "Ben",
+     "customer": "parent of an 8-year-old and a 9-year-old",
+     "question": "whether they would have a regular tutor",
+     "asked": "Alright. Would they have a regular tutor?",
+     "answered": true,
+     "said": "If you take the same time every week, yes; otherwise it could be anybody on the team.",
+     "quotes": [
+      "If you take the same time every week, yes. Otherwise it could be anybody on the team."
+     ]
+    },
+    {
+     "call": "017",
+     "date": "2026-11-04",
+     "rep": "Mina",
+     "customer": "parent of a 10-year-old",
+     "question": "Whether the same tutor can be kept for every lesson",
+     "asked": "Hi. She gets anxious with new people. I'd want it to be one tutor, always. Is that how it works?",
+     "answered": true,
+     "said": "If you go for a set weekly time, it is one tutor always; with one-off bookings she might get someone different.",
+     "quotes": [
+      "It is if you go for a set weekly time. With one-off bookings she might get someone different."
+     ]
+    },
+    {
+     "call": "020",
+     "date": "2026-11-06",
+     "rep": "Farah",
+     "customer": "parent of a 14-year-old",
+     "question": "Whether the same tutor can be provided each week",
+     "asked": "Geometry. It's a war zone over here. My sister said you give them the same tutor for good.",
+     "answered": true,
+     "said": "They do provide the same tutor for a weekly booking, but not if it is not weekly.",
+     "quotes": [
+      "We do for a weekly booking. If it's not weekly, we can't promise that anymore."
+     ]
+    }
+   ],
+   "recent": [
+    {
+     "call": "013",
+     "date": "2026-11-02",
+     "rep": "Farah",
+     "customer": "parent of a 13-year-old",
+     "question": "Can a child keep the same tutor for regular lessons or will it change each time?",
+     "asked": "Hi. My niece uses you and loves her tutor. Would my son get to keep one person like she does?",
+     "answered": true,
+     "said": "He would keep one person if he books a regular weekly slot, but if you book lessons here and there, it’s whoever’s free.",
+     "quotes": [
+      "He would if he books a regular weekly slot. If you book lessons here and there, it's whoever's free. That's new as of this month."
+     ]
+    },
+    {
+     "call": "015",
+     "date": "2026-11-03",
+     "rep": "Ben",
+     "customer": "parent of an 8-year-old and a 9-year-old",
+     "question": "whether they would have a regular tutor",
+     "asked": "Alright. Would they have a regular tutor?",
+     "answered": true,
+     "said": "If you take the same time every week, yes; otherwise it could be anybody on the team.",
+     "quotes": [
+      "If you take the same time every week, yes. Otherwise it could be anybody on the team."
+     ]
+    },
+    {
+     "call": "017",
+     "date": "2026-11-04",
+     "rep": "Mina",
+     "customer": "parent of a 10-year-old",
+     "question": "Whether the same tutor can be kept for every lesson",
+     "asked": "Hi. She gets anxious with new people. I'd want it to be one tutor, always. Is that how it works?",
+     "answered": true,
+     "said": "If you go for a set weekly time, it is one tutor always; with one-off bookings she might get someone different.",
+     "quotes": [
+      "It is if you go for a set weekly time. With one-off bookings she might get someone different."
+     ]
+    },
+    {
+     "call": "020",
+     "date": "2026-11-06",
+     "rep": "Farah",
+     "customer": "parent of a 14-year-old",
+     "question": "Whether the same tutor can be provided each week",
+     "asked": "Geometry. It's a war zone over here. My sister said you give them the same tutor for good.",
+     "answered": true,
+     "said": "They do provide the same tutor for a weekly booking, but not if it is not weekly.",
+     "quotes": [
+      "We do for a weekly booking. If it's not weekly, we can't promise that anymore."
+     ]
+    }
+   ],
+   "versions": [
+    {
+     "answer": "Yes. The child would stay with the same tutor all the way through, with one tutor from start to finish.",
+     "calls": [
+      "002",
+      "006",
+      "008",
+      "011"
+     ]
+    }
+   ],
+   "draft": "Yes — according to the reps, your child would have the same tutor throughout, one tutor from start to finish. If you want, an expert should confirm whether there are any exceptions.",
+   "status": "May have changed",
+   "approved": {
+    "text": "Yes, your child keeps the same tutor every time.",
+    "by": "Head of teaching",
+    "on": "2026-11-01"
+   },
+   "history": [],
+   "conflicts": [
+    {
+     "call": "013",
+     "rep": "Farah",
+     "said": "He would keep one person if he books a regular weekly slot, but if you book lessons here and there, it’s whoever’s free.",
+     "reason": "The rep says the child keeps the same person only with a regular weekly slot, and otherwise it can be whoever is free. That is not the same as saying the child keeps the same tutor every time."
+    },
+    {
+     "call": "015",
+     "rep": "Ben",
+     "said": "If you take the same time every week, yes; otherwise it could be anybody on the team.",
+     "reason": "The rep conditions having a regular tutor on taking the same time every week and says otherwise it could be anybody. That contradicts the approved answer that the child keeps the same tutor every time."
+    },
+    {
+     "call": "017",
+     "rep": "Mina",
+     "said": "If you go for a set weekly time, it is one tutor always; with one-off bookings she might get someone different.",
+     "reason": "The rep says it is one tutor always only for a set weekly time, and one-off bookings may get someone different. That conflicts with the unconditional approved answer."
+    },
+    {
+     "call": "020",
+     "rep": "Farah",
+     "said": "They do provide the same tutor for a weekly booking, but not if it is not weekly.",
+     "reason": "The rep says they do provide the same tutor for a weekly booking but cannot promise that if it is not weekly. Since the approved answer says yes every time, this is a conflict."
+    }
+   ],
+   "unsure": []
+  },
+  {
+   "id": "q07",
+   "question": "Can two children take one lesson together?",
+   "also": [],
+   "topic": "Tutors and lessons",
+   "heard": [
+    {
+     "call": "003",
+     "date": "2026-10-06",
+     "rep": "Mina",
+     "customer": "parent of twins aged 9",
+     "question": "Whether twins can share one lesson together",
+     "asked": "Hello! I have twins. Could they do one lesson between them, sitting side by side?",
+     "answered": false,
+     "said": "",
+     "quotes": []
+    },
+    {
+     "call": "008",
+     "date": "2026-10-08",
+     "rep": "Ben",
+     "customer": "parent of a 13-year-old and a 14-year-old",
+     "question": "Whether two children can take the lesson together",
+     "asked": "Hi. My two are a year apart and doing the same math. Can they take the lesson together?",
+     "answered": false,
+     "said": "",
+     "quotes": []
+    },
+    {
+     "call": "012",
+     "date": "2026-10-13",
+     "rep": "Mina",
+     "customer": "parent of a 7-year-old and a 10-year-old",
+     "question": "Can two children share one lesson on one device?",
+     "asked": "Two kids, one laptop. Could they both sit in on the one lesson?",
+     "answered": false,
+     "said": "",
+     "quotes": []
+    },
+    {
+     "call": "015",
+     "date": "2026-11-03",
+     "rep": "Ben",
+     "customer": "parent of an 8-year-old and a 9-year-old",
+     "question": "whether two children can do the program together as a pair",
+     "asked": "Hi Ben. I've got two boys close in age. Is it alright if they do it as a pair?",
+     "answered": false,
+     "said": "",
+     "quotes": []
+    }
+   ],
+   "recent": [
+    {
+     "call": "015",
+     "date": "2026-11-03",
+     "rep": "Ben",
+     "customer": "parent of an 8-year-old and a 9-year-old",
+     "question": "whether two children can do the program together as a pair",
+     "asked": "Hi Ben. I've got two boys close in age. Is it alright if they do it as a pair?",
+     "answered": false,
+     "said": "",
+     "quotes": []
+    }
+   ],
+   "versions": [],
+   "draft": "",
+   "status": "Reps still unsure",
+   "approved": {
+    "text": "Yes, if they're within one school year of each other. It costs the same as one lesson.",
+    "by": "Head of teaching",
+    "on": "2026-11-01"
+   },
+   "history": [],
+   "conflicts": [],
+   "unsure": [
+    "015"
+   ]
+  },
+  {
+   "id": "q08",
+   "question": "What subjects do you teach?",
+   "also": [],
+   "topic": "Tutors and lessons",
+   "heard": [
+    {
+     "call": "012",
+     "date": "2026-10-13",
+     "rep": "Mina",
+     "customer": "parent of a 7-year-old and a 10-year-old",
+     "question": "Do you offer science lessons too?",
+     "asked": "Okay. My wife wants to know if you do science too.",
+     "answered": true,
+     "said": "Just math for now.",
+     "quotes": [
+      "Just math for now."
+     ]
+    }
+   ],
+   "recent": [
+    {
+     "call": "012",
+     "date": "2026-10-13",
+     "rep": "Mina",
+     "customer": "parent of a 7-year-old and a 10-year-old",
+     "question": "Do you offer science lessons too?",
+     "asked": "Okay. My wife wants to know if you do science too.",
+     "answered": true,
+     "said": "Just math for now.",
+     "quotes": [
+      "Just math for now."
+     ]
+    }
+   ],
+   "versions": [],
+   "draft": "",
+   "status": "",
+   "approved": null,
+   "history": [],
+   "conflicts": [],
+   "unsure": []
+  },
+  {
+   "id": "q09",
+   "question": "Can lessons be done on a tablet?",
+   "also": [],
+   "topic": "Tutors and lessons",
+   "heard": [
+    {
+     "call": "009",
+     "date": "2026-10-09",
+     "rep": "Mina",
+     "customer": "grandparent of a 12-year-old",
+     "question": "Whether the lessons can be used on a tablet",
+     "asked": "How sensible. Can he use his tablet for it?",
+     "answered": true,
+     "said": "A tablet's fine.",
+     "quotes": [
+      "Yes, a tablet's fine."
+     ]
+    }
+   ],
+   "recent": [
+    {
+     "call": "009",
+     "date": "2026-10-09",
+     "rep": "Mina",
+     "customer": "grandparent of a 12-year-old",
+     "question": "Whether the lessons can be used on a tablet",
+     "asked": "How sensible. Can he use his tablet for it?",
+     "answered": true,
+     "said": "A tablet's fine.",
+     "quotes": [
+      "Yes, a tablet's fine."
+     ]
+    }
+   ],
+   "versions": [],
+   "draft": "",
+   "status": "",
+   "approved": null,
+   "history": [],
+   "conflicts": [],
+   "unsure": []
+  },
+  {
+   "id": "q10",
+   "question": "How soon can lessons start?",
+   "also": [],
+   "topic": "Booking",
+   "heard": [
+    {
+     "call": "001",
+     "date": "2026-10-05",
+     "rep": "Farah",
+     "customer": "parent of an 11-year-old",
+     "question": "How soon can tutoring start?",
+     "asked": "Makes sense. She has a test on the twenty-third. Could she begin before then?",
+     "answered": true,
+     "said": "They'd have her going within a week of signing up.",
+     "quotes": [
+      "Yes, we'd have her going within a week of you signing up."
+     ]
+    },
+    {
+     "call": "008",
+     "date": "2026-10-08",
+     "rep": "Ben",
+     "customer": "parent of a 13-year-old and a 14-year-old",
+     "question": "How soon they could start after signing up",
+     "asked": "Okay. If it does work, how fast could we get going?",
+     "answered": true,
+     "said": "They could get going inside a week, once you've signed up.",
+     "quotes": [
+      "Inside a week, once you've signed up."
+     ]
+    },
+    {
+     "call": "015",
+     "date": "2026-11-03",
+     "rep": "Ben",
+     "customer": "parent of an 8-year-old and a 9-year-old",
+     "question": "when the program could start",
+     "asked": "Weekly's fine. And when could that kick off?",
+     "answered": true,
+     "said": "It could start within a week.",
+     "quotes": [
+      "Within a week."
+     ]
+    },
+    {
+     "call": "018",
+     "date": "2026-11-05",
+     "rep": "Ben",
+     "customer": "parent of a 15-year-old",
+     "question": "When can someone talk to him?",
+     "asked": "Hey. Report card came. It's not good. How soon can somebody talk to him?",
+     "answered": true,
+     "said": "We could do tomorrow.",
+     "quotes": [
+      "We could do tomorrow."
+     ]
+    },
+    {
+     "call": "020",
+     "date": "2026-11-06",
+     "rep": "Farah",
+     "customer": "parent of a 14-year-old",
+     "question": "When tutoring would start",
+     "asked": "Weekly works. When would he start?",
+     "answered": true,
+     "said": "Tutoring would start within a week.",
+     "quotes": [
+      "Within a week."
+     ]
+    }
+   ],
+   "recent": [
+    {
+     "call": "015",
+     "date": "2026-11-03",
+     "rep": "Ben",
+     "customer": "parent of an 8-year-old and a 9-year-old",
+     "question": "when the program could start",
+     "asked": "Weekly's fine. And when could that kick off?",
+     "answered": true,
+     "said": "It could start within a week.",
+     "quotes": [
+      "Within a week."
+     ]
+    },
+    {
+     "call": "018",
+     "date": "2026-11-05",
+     "rep": "Ben",
+     "customer": "parent of a 15-year-old",
+     "question": "When can someone talk to him?",
+     "asked": "Hey. Report card came. It's not good. How soon can somebody talk to him?",
+     "answered": true,
+     "said": "We could do tomorrow.",
+     "quotes": [
+      "We could do tomorrow."
+     ]
+    },
+    {
+     "call": "020",
+     "date": "2026-11-06",
+     "rep": "Farah",
+     "customer": "parent of a 14-year-old",
+     "question": "When tutoring would start",
+     "asked": "Weekly works. When would he start?",
+     "answered": true,
+     "said": "Tutoring would start within a week.",
+     "quotes": [
+      "Within a week."
+     ]
+    }
+   ],
+   "versions": [
+    {
+     "answer": "They said lessons would start within a week of signing up.",
+     "calls": [
+      "001",
+      "008"
+     ]
+    }
+   ],
+   "draft": "Both reps said lessons could begin within a week after signing up. An expert should confirm whether that timing is guaranteed or just typical.",
+   "status": "Up to date",
+   "approved": {
+    "text": "Within a week of signing up.",
+    "by": "Scheduling lead",
+    "on": "2026-11-01"
+   },
+   "history": [],
+   "conflicts": [],
+   "unsure": []
+  },
+  {
+   "id": "q11",
+   "question": "What is the earliest start date?",
+   "also": [],
+   "topic": "Booking",
+   "heard": [
+    {
+     "call": "004",
+     "date": "2026-10-06",
+     "rep": "Ben",
+     "customer": "parent of a 16-year-old",
+     "question": "When is the earliest appointment available?",
+     "asked": "Hi Ben. I'll be honest, this is an emergency. The exam's next Friday. When's the earliest you could get us in?",
+     "answered": true,
+     "said": "Tomorrow, no problem.",
+     "quotes": [
+      "Tomorrow, no problem."
+     ]
+    }
+   ],
+   "recent": [
+    {
+     "call": "004",
+     "date": "2026-10-06",
+     "rep": "Ben",
+     "customer": "parent of a 16-year-old",
+     "question": "When is the earliest appointment available?",
+     "asked": "Hi Ben. I'll be honest, this is an emergency. The exam's next Friday. When's the earliest you could get us in?",
+     "answered": true,
+     "said": "Tomorrow, no problem.",
+     "quotes": [
+      "Tomorrow, no problem."
+     ]
+    }
+   ],
+   "versions": [],
+   "draft": "",
+   "status": "",
+   "approved": null,
+   "history": [],
+   "conflicts": [],
+   "unsure": []
+  },
+  {
+   "id": "q12",
+   "question": "What is the current wait time?",
+   "also": [],
+   "topic": "Booking",
+   "heard": [
+    {
+     "call": "011",
+     "date": "2026-10-12",
+     "rep": "Ben",
+     "customer": "parent of a 9-year-old",
+     "question": "How long is the wait before starting?",
+     "asked": "Hello. We'd like to get moving on this before the holidays. How long is the wait?",
+     "answered": true,
+     "said": "The wait is about three weeks at the moment.",
+     "quotes": [
+      "You're looking at about three weeks at the moment."
+     ]
+    }
+   ],
+   "recent": [
+    {
+     "call": "011",
+     "date": "2026-10-12",
+     "rep": "Ben",
+     "customer": "parent of a 9-year-old",
+     "question": "How long is the wait before starting?",
+     "asked": "Hello. We'd like to get moving on this before the holidays. How long is the wait?",
+     "answered": true,
+     "said": "The wait is about three weeks at the moment.",
+     "quotes": [
+      "You're looking at about three weeks at the moment."
+     ]
+    }
+   ],
+   "versions": [],
+   "draft": "",
+   "status": "",
+   "approved": null,
+   "history": [],
+   "conflicts": [],
+   "unsure": []
+  },
+  {
+   "id": "q13",
+   "question": "Can lessons be scheduled on Mondays?",
+   "also": [],
+   "topic": "Booking",
+   "heard": [
+    {
+     "call": "007",
+     "date": "2026-10-08",
+     "rep": "Farah",
+     "customer": "parent of an 8-year-old",
+     "question": "whether lessons can be scheduled on Mondays",
+     "asked": "I can live with that. How about Mondays?",
+     "answered": true,
+     "said": "Mondays are fine.",
+     "quotes": [
+      "Mondays are fine."
+     ]
+    }
+   ],
+   "recent": [
+    {
+     "call": "007",
+     "date": "2026-10-08",
+     "rep": "Farah",
+     "customer": "parent of an 8-year-old",
+     "question": "whether lessons can be scheduled on Mondays",
+     "asked": "I can live with that. How about Mondays?",
+     "answered": true,
+     "said": "Mondays are fine.",
+     "quotes": [
+      "Mondays are fine."
+     ]
+    }
+   ],
+   "versions": [],
+   "draft": "",
+   "status": "",
+   "approved": null,
+   "history": [],
+   "conflicts": [],
+   "unsure": []
+  },
+  {
+   "id": "q14",
+   "question": "Can I cancel a lesson without paying?",
+   "also": [],
+   "topic": "Booking",
+   "heard": [
+    {
+     "call": "002",
+     "date": "2026-10-05",
+     "rep": "Ben",
+     "customer": "parent of a 14-year-old",
+     "question": "What happens if a lesson is missed?",
+     "asked": "Yeah, my son plays, and games get moved all the time. What happens if he can't make a lesson?",
+     "answered": true,
+     "said": "If you tell them a day ahead, there's no charge; any later than that, you pay for it.",
+     "quotes": [
+      "Tell us a day ahead and there's no charge. Any later than that and you'd pay for it."
+     ]
+    },
+    {
+     "call": "005",
+     "date": "2026-10-07",
+     "rep": "Farah",
+     "customer": "parent of a 12-year-old",
+     "question": "Whether a lesson is lost if the child is sick and cannot attend",
+     "asked": "Good. And if she wakes up sick, do I lose that lesson?",
+     "answered": true,
+     "said": "You can cancel right up until it starts and you won't pay.",
+     "quotes": [
+      "Not at all. You can cancel right up until it starts and you won't pay."
+     ]
+    },
+    {
+     "call": "007",
+     "date": "2026-10-08",
+     "rep": "Farah",
+     "customer": "parent of an 8-year-old",
+     "question": "what the cancellation policy is",
+     "asked": "Alright. We travel a lot for my work. If I need to call one off, how does that go?",
+     "answered": true,
+     "said": "If you cancel twenty-four hours before, it's free; after that they charge for it.",
+     "quotes": [
+      "As long as it's twenty-four hours before, it's free. After that we'd charge for it."
+     ]
+    },
+    {
+     "call": "010",
+     "date": "2026-10-09",
+     "rep": "Farah",
+     "customer": "parent of a 15-year-old",
+     "question": "What happens if something comes up?",
+     "asked": "Okay. She's got band, debate, everything. What if something comes up?",
+     "answered": true,
+     "said": "If you let them know at least a day before, you don't pay; inside a day, you do.",
+     "quotes": [
+      "Let us know at least a day before and you don't pay. Inside a day, you do."
+     ]
+    },
+    {
+     "call": "014",
+     "date": "2026-11-03",
+     "rep": "Farah",
+     "customer": "parent of an 11-year-old",
+     "question": "How late can I cancel or pull out of a lesson?",
+     "asked": "Hi. She has asthma, so some days are just a write-off. How late can I pull out of a lesson?",
+     "answered": true,
+     "said": "You can pull out twenty-four hours before; after that they have to charge you.",
+     "quotes": [
+      "Twenty-four hours before. After that we do have to charge you."
+     ]
+    },
+    {
+     "call": "016",
+     "date": "2026-11-04",
+     "rep": "Mina",
+     "customer": "parent of a 17-year-old",
+     "question": "Can a lesson be canceled on the day without a fee?",
+     "asked": "And he works weekends, so plans change. Can we drop one on the day?",
+     "answered": true,
+     "said": "Yes, there is no charge if you cancel, whenever it is.",
+     "quotes": [
+      "Yes, that's no problem. There's no charge if you cancel, whenever it is."
+     ]
+    },
+    {
+     "call": "019",
+     "date": "2026-11-05",
+     "rep": "Mina",
+     "customer": "parent of a 12-year-old",
+     "question": "Can a lesson be rescheduled for free if it conflicts with something?",
+     "asked": "Good enough. She has the orthodontist a lot. If a lesson clashes, can I move out of it?",
+     "answered": true,
+     "said": "You can reschedule for free up to a day before, but later than that you’d pay.",
+     "quotes": [
+      "You can, for free, up to a day before. Later than that, you'd pay."
+     ]
+    }
+   ],
+   "recent": [
+    {
+     "call": "014",
+     "date": "2026-11-03",
+     "rep": "Farah",
+     "customer": "parent of an 11-year-old",
+     "question": "How late can I cancel or pull out of a lesson?",
+     "asked": "Hi. She has asthma, so some days are just a write-off. How late can I pull out of a lesson?",
+     "answered": true,
+     "said": "You can pull out twenty-four hours before; after that they have to charge you.",
+     "quotes": [
+      "Twenty-four hours before. After that we do have to charge you."
+     ]
+    },
+    {
+     "call": "016",
+     "date": "2026-11-04",
+     "rep": "Mina",
+     "customer": "parent of a 17-year-old",
+     "question": "Can a lesson be canceled on the day without a fee?",
+     "asked": "And he works weekends, so plans change. Can we drop one on the day?",
+     "answered": true,
+     "said": "Yes, there is no charge if you cancel, whenever it is.",
+     "quotes": [
+      "Yes, that's no problem. There's no charge if you cancel, whenever it is."
+     ]
+    },
+    {
+     "call": "019",
+     "date": "2026-11-05",
+     "rep": "Mina",
+     "customer": "parent of a 12-year-old",
+     "question": "Can a lesson be rescheduled for free if it conflicts with something?",
+     "asked": "Good enough. She has the orthodontist a lot. If a lesson clashes, can I move out of it?",
+     "answered": true,
+     "said": "You can reschedule for free up to a day before, but later than that you’d pay.",
+     "quotes": [
+      "You can, for free, up to a day before. Later than that, you'd pay."
+     ]
+    }
+   ],
+   "versions": [
+    {
+     "answer": "You can cancel for free if you give at least a day’s notice / 24 hours’ notice; if you cancel inside that window, you’re charged.",
+     "calls": [
+      "002",
+      "007",
+      "010"
+     ]
+    },
+    {
+     "answer": "You can cancel right up until the lesson starts and still not pay.",
+     "calls": [
+      "005"
+     ]
+    }
+   ],
+   "draft": "The reps gave two different cancellation rules: one says cancellation is free only with at least a day’s or 24 hours’ notice, while another says you can cancel right up until the lesson starts without paying. An expert needs to confirm which policy is actually correct.",
+   "status": "Some reps differ",
+   "approved": {
+    "text": "Yes, for free up to 24 hours before. After that you pay for the lesson.",
+    "by": "Scheduling lead",
+    "on": "2026-11-01"
+   },
+   "history": [],
+   "conflicts": [
+    {
+     "call": "016",
+     "rep": "Mina",
+     "said": "Yes, there is no charge if you cancel, whenever it is.",
+     "reason": "It says there is no charge whenever you cancel, which directly conflicts with the approved policy that you pay after 24 hours."
+    }
+   ],
+   "unsure": []
+  },
+  {
+   "id": "q17",
+   "question": "How the website works",
+   "also": [],
+   "topic": "Price and refunds",
+   "heard": [
+    {
+     "call": "009",
+     "date": "2026-10-09",
+     "rep": "Mina",
+     "customer": "grandparent of a 12-year-old",
+     "question": "How the website works",
+     "asked": "Wonderful. I'll need you to talk me through the website.",
+     "answered": false,
+     "said": "",
+     "quotes": []
+    }
+   ],
+   "recent": [
+    {
+     "call": "009",
+     "date": "2026-10-09",
+     "rep": "Mina",
+     "customer": "grandparent of a 12-year-old",
+     "question": "How the website works",
+     "asked": "Wonderful. I'll need you to talk me through the website.",
+     "answered": false,
+     "said": "",
+     "quotes": []
+    }
+   ],
+   "versions": [],
+   "draft": "",
+   "status": "",
+   "approved": null,
+   "history": [],
+   "conflicts": [],
+   "unsure": []
+  },
+  {
+   "id": "q18",
+   "question": "Do I get a progress update after each lesson?",
+   "also": [],
+   "topic": "Tutors and lessons",
+   "heard": [
+    {
+     "call": "020",
+     "date": "2026-11-06",
+     "rep": "Farah",
+     "customer": "parent of a 14-year-old",
+     "question": "How progress updates are provided",
+     "asked": "Okay. Do you tell me how he's getting on?",
+     "answered": true,
+     "said": "You get a short note after every lesson.",
+     "quotes": [
+      "You get a short note after every lesson."
+     ]
+    }
+   ],
+   "recent": [
+    {
+     "call": "020",
+     "date": "2026-11-06",
+     "rep": "Farah",
+     "customer": "parent of a 14-year-old",
+     "question": "How progress updates are provided",
+     "asked": "Okay. Do you tell me how he's getting on?",
+     "answered": true,
+     "said": "You get a short note after every lesson.",
+     "quotes": [
+      "You get a short note after every lesson."
+     ]
+    }
+   ],
+   "versions": [],
+   "draft": "",
+   "status": "",
+   "approved": null,
+   "history": [],
+   "conflicts": [],
+   "unsure": []
+  }
+ ],
+ "dropped": [],
+ "suggestions": [],
+ "separate": [
+  [
+   "q10",
+   "q11"
+  ],
+  [
+   "q10",
+   "q12"
+  ],
+  [
+   "q11",
+   "q12"
+  ]
+ ],
+ "made": 18,
+ "hubspot": []
+}

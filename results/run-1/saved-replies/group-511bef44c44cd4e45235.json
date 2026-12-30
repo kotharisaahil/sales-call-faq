@@ -1,0 +1,265 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 5143,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 677,
+  "output_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "total_tokens": 5820
+ },
+ "reply": {
+  "groups": [
+   {
+    "existing_id": "",
+    "question": "What is the monthly cost?",
+    "topic": "Price and contract",
+    "items": [
+     1,
+     13,
+     16,
+     30,
+     47,
+     53,
+     61,
+     77,
+     89
+    ]
+   },
+   {
+    "existing_id": "",
+    "question": "What does it cost for our number of employees?",
+    "topic": "Price and contract",
+    "items": [
+     9,
+     21,
+     22,
+     33,
+     36,
+     42,
+     50,
+     64,
+     73,
+     79,
+     88,
+     97,
+     100,
+     103,
+     109
+    ]
+   },
+   {
+    "existing_id": "",
+    "question": "How is the price calculated?",
+    "topic": "Price and contract",
+    "items": [
+     54
+    ]
+   },
+   {
+    "existing_id": "",
+    "question": "Will the price go up later?",
+    "topic": "Price and contract",
+    "items": [
+     37,
+     104
+    ]
+   },
+   {
+    "existing_id": "",
+    "question": "Can we cancel anytime or are we locked into a contract?",
+    "topic": "Price and contract",
+    "items": [
+     12,
+     14,
+     39,
+     56,
+     65,
+     78,
+     86,
+     95,
+     116
+    ]
+   },
+   {
+    "existing_id": "",
+    "question": "How long before we can use it or be up and running?",
+    "topic": "Setup and switching",
+    "items": [
+     2,
+     17,
+     20,
+     26,
+     28,
+     29,
+     45,
+     52,
+     59,
+     60,
+     68,
+     75,
+     90,
+     98,
+     106,
+     115,
+     119,
+     125
+    ]
+   },
+   {
+    "existing_id": "",
+    "question": "Can we switch providers now or this year?",
+    "topic": "Setup and switching",
+    "items": [
+     5,
+     19,
+     40,
+     41,
+     55,
+     67,
+     69,
+     81,
+     93,
+     101,
+     110,
+     124
+    ]
+   },
+   {
+    "existing_id": "",
+    "question": "Can we start at a specific time or by a specific date?",
+    "topic": "Setup and switching",
+    "items": [
+     27,
+     72,
+     102
+    ]
+   },
+   {
+    "existing_id": "",
+    "question": "How long does onboarding or setup take, and what makes it take longer?",
+    "topic": "Setup and switching",
+    "items": [
+     6,
+     107
+    ]
+   },
+   {
+    "existing_id": "",
+    "question": "Can it work with QuickBooks or our accounting software?",
+    "topic": "Setup and switching",
+    "items": [
+     3,
+     24,
+     38,
+     51,
+     70,
+     83,
+     113,
+     126
+    ]
+   },
+   {
+    "existing_id": "",
+    "question": "Can it handle contractors or subcontractors?",
+    "topic": "Setup and switching",
+    "items": [
+     7,
+     25,
+     43,
+     71,
+     114
+    ]
+   },
+   {
+    "existing_id": "",
+    "question": "How do you handle employees in another state?",
+    "topic": "Taxes",
+    "items": [
+     8,
+     62,
+     99,
+     123
+    ]
+   },
+   {
+    "existing_id": "",
+    "question": "Do you file payroll taxes and tax forms?",
+    "topic": "Taxes",
+    "items": [
+     15,
+     23,
+     35,
+     46,
+     76,
+     84,
+     94,
+     105,
+     111,
+     121
+    ]
+   },
+   {
+    "existing_id": "",
+    "question": "Who is responsible if a filing is wrong or late?",
+    "topic": "Taxes",
+    "items": [
+     10,
+     11,
+     34,
+     58,
+     85,
+     112,
+     120
+    ]
+   },
+   {
+    "existing_id": "",
+    "question": "Do I need to do anything about taxes if I switch or if records are wrong?",
+    "topic": "Taxes",
+    "items": [
+     63,
+     82
+    ]
+   },
+   {
+    "existing_id": "",
+    "question": "How fast do employees get paid?",
+    "topic": "Pay and support",
+    "items": [
+     18,
+     31,
+     44,
+     66,
+     80,
+     87,
+     91,
+     92,
+     108,
+     117,
+     118
+    ]
+   },
+   {
+    "existing_id": "",
+    "question": "Do you offer support by phone or after hours?",
+    "topic": "Pay and support",
+    "items": [
+     32,
+     49,
+     74,
+     96,
+     122
+    ]
+   }
+  ]
+ }
+}

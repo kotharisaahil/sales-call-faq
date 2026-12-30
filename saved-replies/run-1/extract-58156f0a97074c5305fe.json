@@ -1,0 +1,59 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 744,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 326,
+  "output_tokens_details": {
+   "reasoning_tokens": 156
+  },
+  "total_tokens": 1070
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Does it matter when the switch happens during the year?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "Any month works."
+   },
+   {
+    "question": "Do you file the taxes or just calculate them?",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "We file them, federal and state."
+   },
+   {
+    "question": "Who pays the penalty if something is filed wrong?",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "If it's our error, we do, and if it came from wrong information on your side, you would."
+   },
+   {
+    "question": "Does it connect with QuickBooks Online?",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "It's connected."
+   }
+  ]
+ }
+}

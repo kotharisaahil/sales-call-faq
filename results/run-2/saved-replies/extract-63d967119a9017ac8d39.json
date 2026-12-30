@@ -1,0 +1,51 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 719,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 223,
+  "output_tokens_details": {
+   "reasoning_tokens": 83
+  },
+  "total_tokens": 942
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "How long it takes to hand over payroll",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3,
+     5
+    ],
+    "said": "It should take two weeks, and most of that time is waiting for bank details."
+   },
+   {
+    "question": "Whether the company files quarterly payroll forms",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "You stop doing them, and they file the federal and state forms."
+   },
+   {
+    "question": "How much the service costs",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "It costs a hundred and fifty-seven a month for sixteen people."
+   }
+  ]
+ }
+}

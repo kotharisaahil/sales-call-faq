@@ -1,0 +1,36 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 361,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 120,
+  "output_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "total_tokens": 481
+ },
+ "reply": {
+  "versions": [
+   {
+    "answer": "The price is monthly and there\u2019s no yearly contract, so you can stop at any point.",
+    "answers": [
+     2
+    ]
+   },
+   {
+    "answer": "The price moves with headcount: forty-five to start, plus seven per person.",
+    "answers": [
+     1
+    ]
+   }
+  ],
+  "draft": "The reps gave two different pricing explanations: one said it changes with headcount, starting at forty-five plus seven per person; the other said it\u2019s monthly with no yearly contract and can be canceled any time. An expert should confirm whether either of these applies to future price increases."
+ }
+}

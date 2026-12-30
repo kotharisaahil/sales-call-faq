@@ -1,0 +1,38 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 917,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 628,
+  "output_tokens_details": {
+   "reasoning_tokens": 516
+  },
+  "total_tokens": 1545
+ },
+ "reply": {
+  "versions": [
+   {
+    "answer": "Yes \u2014 the reps consistently said it works with QuickBooks Online. Several added that payroll posts or syncs there automatically every time you run payroll. One rep also said QuickBooks Desktop is not supported.",
+    "answers": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  ],
+  "unrelated": [],
+  "draft": "It works with QuickBooks Online, and payroll appears to sync or post there automatically when you run payroll. One rep said QuickBooks Desktop is not supported."
+ }
+}

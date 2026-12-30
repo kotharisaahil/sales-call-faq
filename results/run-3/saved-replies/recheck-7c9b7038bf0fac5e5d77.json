@@ -1,0 +1,28 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 305,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 182,
+  "output_tokens_details": {
+   "reasoning_tokens": 119
+  },
+  "total_tokens": 487
+ },
+ "reply": {
+  "answers": [
+   {
+    "answer": 1,
+    "reason": "The approved answer says moving the machine to another office costs $150, but the rep said they would take it across for free. Those two statements cannot both be true for this customer.",
+    "conflicts": true
+   }
+  ]
+ }
+}

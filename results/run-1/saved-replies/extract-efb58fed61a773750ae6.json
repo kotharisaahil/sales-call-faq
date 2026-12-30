@@ -1,0 +1,59 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 665,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 184,
+  "output_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "total_tokens": 849
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Whether there is a contract and whether the customer is locked in",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "There is no contract; billing is monthly and the customer can stop without a fee."
+   },
+   {
+    "question": "What the price is for twelve users",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "It costs a hundred and twenty-nine a month."
+   },
+   {
+    "question": "How fast payments are processed",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "Payments take two business days, and next-day payment is available only after three months as a customer."
+   },
+   {
+    "question": "Whether everyone gets next-day payment",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "Not anymore; that changed this month and the website has not been updated."
+   }
+  ]
+ }
+}

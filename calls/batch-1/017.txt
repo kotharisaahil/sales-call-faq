@@ -1,0 +1,15 @@
+Call: 017
+Date: 2026-10-14
+Rep: Dana
+Customer: Olivia, office manager at an accounting firm, 10 employees
+
+Dana: Hi Olivia. An accounting firm, so no pressure on me at all.
+Olivia: None whatsoever. I have two questions and then I'll let you go. Does it post to QuickBooks?
+Dana: Yes, to QuickBooks Online, every time you run payroll.
+Olivia: And Desktop?
+Dana: Not Desktop, no.
+Olivia: That's fine, we're online. Second question. How long is onboarding?
+Dana: Two weeks for most firms.
+Olivia: Great. I'll compare you with the other two and come back to you.
+Dana: Who else are you looking at, if you don't mind me asking?
+Olivia: I do mind, but nice try.

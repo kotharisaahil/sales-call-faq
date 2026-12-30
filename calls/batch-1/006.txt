@@ -1,0 +1,15 @@
+Call: 006
+Date: 2026-10-07
+Rep: Theo
+Customer: Bea, practice manager at a vet clinic, 18 employees
+
+Theo: Bea, hi. What can I help with?
+Bea: We've outgrown our current payroll company. First thing, can we leave them in the middle of the year or does that make a mess?
+Theo: You can move any month you like. We bring your totals over so the tax forms come out right.
+Bea: Good. And how long does the whole thing take?
+Theo: It depends. Every company's different, so I don't like to give a number.
+Bea: Roughly, though?
+Theo: Honestly, it depends on you.
+Bea: Alright. What's the monthly cost for eighteen?
+Theo: One seventy-one. Forty-five plus seven each.
+Bea: Thanks. I'd need something firmer on the timing before I take it to the owners.

@@ -1,0 +1,56 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 1472,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 669,
+  "output_tokens_details": {
+   "reasoning_tokens": 516
+  },
+  "total_tokens": 2141
+ },
+ "reply": {
+  "versions": [
+   {
+    "answer": "About two weeks; several reps said this is typical or normal, and some added that waiting for bank details is the main delay.",
+    "answers": [
+     1,
+     3,
+     4,
+     6,
+     8,
+     9,
+     10,
+     11,
+     14,
+     16
+    ]
+   },
+   {
+    "answer": "About four weeks; several reps said this is the standard timeline for everyone.",
+    "answers": [
+     2,
+     5,
+     7,
+     12,
+     15
+    ]
+   },
+   {
+    "answer": "It depends on the company.",
+    "answers": [
+     13
+    ]
+   }
+  ],
+  "unrelated": [],
+  "draft": "Reps gave two different setup times: some said about two weeks, while others said about four weeks. One rep said it depends on the company. The expert needs to settle which timing applies."
+ }
+}

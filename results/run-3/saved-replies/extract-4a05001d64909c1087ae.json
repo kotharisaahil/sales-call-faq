@@ -1,0 +1,59 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 693,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 289,
+  "output_tokens_details": {
+   "reasoning_tokens": 90
+  },
+  "total_tokens": 982
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "When the work can be completed before the holidays",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "They usually finish in two weeks, and if you send your information this week, you would be fine for November."
+   },
+   {
+    "question": "Whether the product syncs with QuickBooks automatically",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "It does sync automatically with QuickBooks Online."
+   },
+   {
+    "question": "Whether a yearly commitment is required and whether there is a cancellation fee",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "It is month to month, you can stop whenever you want, and there is no fee."
+   },
+   {
+    "question": "What information or materials are needed from the customer to get started",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "They will email a short list of what they need."
+   }
+  ]
+ }
+}

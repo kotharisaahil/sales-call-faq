@@ -1,0 +1,103 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 4874,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 11723,
+  "output_tokens_details": {
+   "reasoning_tokens": 11394
+  },
+  "total_tokens": 16597
+ },
+ "reply": {
+  "headings": [
+   {
+    "question": "How much does payroll cost?",
+    "topic": "Price and contract"
+   },
+   {
+    "question": "How much do contractors cost?",
+    "topic": "Price and contract"
+   },
+   {
+    "question": "Is there a contract or cancellation fee?",
+    "topic": "Price and contract"
+   },
+   {
+    "question": "Can I get a proposal?",
+    "topic": "Price and contract"
+   },
+   {
+    "question": "How long does setup take?",
+    "topic": "Setup and switching"
+   },
+   {
+    "question": "What can delay setup?",
+    "topic": "Setup and switching"
+   },
+   {
+    "question": "Can I switch in any month?",
+    "topic": "Setup and switching"
+   },
+   {
+    "question": "What do I need to get started?",
+    "topic": "Setup and switching"
+   },
+   {
+    "question": "Which QuickBooks version does it work with?",
+    "topic": "Setup and switching"
+   },
+   {
+    "question": "Can I pause my account and restart later?",
+    "topic": "Setup and switching"
+   },
+   {
+    "question": "Can I pay contractors through it?",
+    "topic": "Pay and support"
+   },
+   {
+    "question": "Can one employee have more than one pay rate?",
+    "topic": "Pay and support"
+   },
+   {
+    "question": "Can I add tips?",
+    "topic": "Pay and support"
+   },
+   {
+    "question": "How fast do employees get paid?",
+    "topic": "Pay and support"
+   },
+   {
+    "question": "Can I take health insurance deductions through it?",
+    "topic": "Pay and support"
+   },
+   {
+    "question": "How do I contact support?",
+    "topic": "Pay and support"
+   },
+   {
+    "question": "When is support available?",
+    "topic": "Pay and support"
+   },
+   {
+    "question": "Does it file payroll taxes?",
+    "topic": "Taxes"
+   },
+   {
+    "question": "Who pays tax penalties?",
+    "topic": "Taxes"
+   },
+   {
+    "question": "What happens if an employee moves to another state?",
+    "topic": "Taxes"
+   }
+  ]
+ }
+}

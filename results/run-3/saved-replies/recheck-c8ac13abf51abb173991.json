@@ -1,0 +1,48 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 563,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 361,
+  "output_tokens_details": {
+   "reasoning_tokens": 150
+  },
+  "total_tokens": 924
+ },
+ "reply": {
+  "answers": [
+   {
+    "answer": 1,
+    "reason": "The customer asked about QuickBooks Online, and the rep said it connects with QuickBooks Online. That matches the approved answer and doesn\u2019t mention Desktop.",
+    "conflicts": false
+   },
+   {
+    "answer": 2,
+    "reason": "The customer asked whether it talks to QuickBooks Online, and the rep confirmed it does. That is consistent with the approved answer.",
+    "conflicts": false
+   },
+   {
+    "answer": 3,
+    "reason": "The customer asked about QuickBooks Online, and the rep said it goes straight in, which is compatible with working with QuickBooks Online. Nothing here conflicts with the approved answer.",
+    "conflicts": false
+   },
+   {
+    "answer": 4,
+    "reason": "The customer asked if it would go into QuickBooks Online, and the rep said it would. That agrees with the approved answer.",
+    "conflicts": false
+   },
+   {
+    "answer": 5,
+    "reason": "The customer mentioned QuickBooks Online, and the rep said it connects with QuickBooks Online. That matches the approved answer.",
+    "conflicts": false
+   }
+  ]
+ }
+}

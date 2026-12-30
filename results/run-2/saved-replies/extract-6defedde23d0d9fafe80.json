@@ -1,0 +1,59 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 752,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 289,
+  "output_tokens_details": {
+   "reasoning_tokens": 88
+  },
+  "total_tokens": 1041
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "How much does the service cost for the business's payroll size?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "It costs $241 a month, which is a $45 base plus $7 for each person."
+   },
+   {
+    "question": "How are contractors billed?",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "Contractors are charged $7 each, and only in the months you pay them."
+   },
+   {
+    "question": "Can employees be paid immediately when a shift ends?",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "No, they cannot do same-day payout at shift end."
+   },
+   {
+    "question": "What payout timing options are available?",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "Payouts take two business days, or next day if desired, and next-day is available to all customers."
+   }
+  ]
+ }
+}

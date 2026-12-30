@@ -1,0 +1,194 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 2981,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 527,
+  "output_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "total_tokens": 3508
+ },
+ "reply": {
+  "groups": [
+   {
+    "existing_id": "q02",
+    "question": "What does it cost for our number of employees?",
+    "topic": "Price and contract",
+    "items": [
+     1,
+     10,
+     15,
+     18,
+     36,
+     41,
+     42,
+     50
+    ]
+   },
+   {
+    "existing_id": "q09",
+    "question": "How long does setup take, and what affects the timeline?",
+    "topic": "Setup and switching",
+    "items": [
+     2,
+     13,
+     17,
+     25,
+     26,
+     27,
+     33,
+     43,
+     46,
+     55,
+     58
+    ]
+   },
+   {
+    "existing_id": "q16",
+    "question": "How fast do employees get paid?",
+    "topic": "Pay and support",
+    "items": [
+     3,
+     11,
+     12,
+     20,
+     31,
+     44,
+     56
+    ]
+   },
+   {
+    "existing_id": "q07",
+    "question": "Can we switch providers now or this year?",
+    "topic": "Setup and switching",
+    "items": [
+     4,
+     16,
+     32,
+     45,
+     57,
+     59
+    ]
+   },
+   {
+    "existing_id": "q13",
+    "question": "Do you file payroll taxes and tax forms?",
+    "topic": "Taxes",
+    "items": [
+     5,
+     6,
+     37,
+     48,
+     60
+    ]
+   },
+   {
+    "existing_id": "q14",
+    "question": "Who is responsible if a filing is wrong or late?",
+    "topic": "Taxes",
+    "items": [
+     7,
+     38,
+     61
+    ]
+   },
+   {
+    "existing_id": "q01",
+    "question": "What is the monthly cost?",
+    "topic": "Price and contract",
+    "items": [
+     8,
+     30
+    ]
+   },
+   {
+    "existing_id": "q05",
+    "question": "Can we cancel anytime or are we locked into a contract?",
+    "topic": "Price and contract",
+    "items": [
+     9,
+     28,
+     47
+    ]
+   },
+   {
+    "existing_id": "q10",
+    "question": "Can it work with QuickBooks or our accounting software?",
+    "topic": "Setup and switching",
+    "items": [
+     14,
+     24,
+     34,
+     51,
+     62
+    ]
+   },
+   {
+    "existing_id": "q12",
+    "question": "How do you handle employees in another state?",
+    "topic": "Taxes",
+    "items": [
+     22,
+     23,
+     53
+    ]
+   },
+   {
+    "existing_id": "",
+    "question": "Can it handle contractors?",
+    "topic": "Price and contract",
+    "items": [
+     19,
+     40
+    ]
+   },
+   {
+    "existing_id": "",
+    "question": "Can someone help me if I get stuck?",
+    "topic": "Pay and support",
+    "items": [
+     21,
+     29,
+     52,
+     54
+    ]
+   },
+   {
+    "existing_id": "",
+    "question": "Can we start on a specific date?",
+    "topic": "Setup and switching",
+    "items": [
+     8,
+     25,
+     43
+    ]
+   },
+   {
+    "existing_id": "",
+    "question": "What is the cost for a small team?",
+    "topic": "Price and contract",
+    "items": [
+     49,
+     50
+    ]
+   },
+   {
+    "existing_id": "",
+    "question": "Can we switch in a busy season?",
+    "topic": "Setup and switching",
+    "items": [
+     45,
+     59
+    ]
+   }
+  ]
+ }
+}

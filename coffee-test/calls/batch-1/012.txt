@@ -1,0 +1,15 @@
+Call: 012
+Date: 2026-10-13
+Rep: Tess
+Customer: Kyle, owner of a climbing gym, 1 machine
+
+Tess: Hi Kyle, what can I tell you?
+Kyle: We sell our own brand of coffee at the desk. I'd want that in the machine.
+Tess: No problem, as long as it's whole bean.
+Kyle: It is. How much for one?
+Tess: A hundred and twenty a month.
+Kyle: And I guess I pay extra when it needs fixing.
+Tess: No, that's in the price. And a technician comes the next business day.
+Kyle: Even better. Is there a decaf option?
+Tess: There's a second slot for ground decaf, yes.
+Kyle: Great. I'm in.

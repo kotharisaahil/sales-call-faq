@@ -1,0 +1,50 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 715,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 196,
+  "output_tokens_details": {
+   "reasoning_tokens": 50
+  },
+  "total_tokens": 911
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Whether the company handles payroll filing for the customer",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "Yes, it handles federal and state filing in every state."
+   },
+   {
+    "question": "Who pays the penalty if there is an error and a letter comes",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "If the company made the error, it pays the penalty; if the information given was wrong, that would be the customer's."
+   },
+   {
+    "question": "What the monthly cost is",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "It is one seventy-one a month."
+   }
+  ]
+ }
+}

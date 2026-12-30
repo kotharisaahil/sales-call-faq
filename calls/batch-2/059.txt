@@ -1,0 +1,15 @@
+Call: 059
+Date: 2026-11-06
+Rep: Marcus
+Customer: Zoe, producer at a community theater, 13 employees
+
+Marcus: Hi Zoe. Tell me about the theater.
+Zoe: Thirteen on staff, and a different cast every show. The actors are contractors.
+Marcus: Then you'd pay seven dollars for each actor, only in the months you pay them.
+Zoe: So between shows it's nothing.
+Marcus: Right. Your thirteen would be a hundred and thirty-six a month.
+Zoe: Our funding is up in the air. Can we get out if it falls through?
+Marcus: Yes, whenever you like. There's no contract and no fee.
+Zoe: Good. How long is setup? We've never used anyone before.
+Marcus: Two weeks.
+Zoe: In time for opening night. Wonderful.

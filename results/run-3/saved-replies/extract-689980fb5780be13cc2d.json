@@ -1,0 +1,51 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 707,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 276,
+  "output_tokens_details": {
+   "reasoning_tokens": 133
+  },
+  "total_tokens": 983
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Whether the switch can happen in November",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3,
+     5
+    ],
+    "said": "The rep said they would not start in November and suggested waiting until January instead."
+   },
+   {
+    "question": "Whether the company handles payroll taxes",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "The rep said they file federal and state payroll taxes for you."
+   },
+   {
+    "question": "Whether there is a long-term contract or commitment",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "The rep said it is month to month and you can cancel whenever you want."
+   }
+  ]
+ }
+}

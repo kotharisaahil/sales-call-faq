@@ -1,0 +1,73 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 1027,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 1277,
+  "output_tokens_details": {
+   "reasoning_tokens": 912
+  },
+  "total_tokens": 2304
+ },
+ "reply": {
+  "answers": [
+   {
+    "answer": 1,
+    "reason": "It gives the same setup timeline as the approved answer: two weeks for a fresh start and four weeks when switching midyear with past pay records imported.",
+    "conflicts": false
+   },
+   {
+    "answer": 2,
+    "reason": "It says four weeks for everyone, which disagrees with the approved answer that new customers take two weeks.",
+    "conflicts": true
+   },
+   {
+    "answer": 3,
+    "reason": "It says four weeks when bringing over this year's pay records and two weeks when starting from nothing, which matches the approved answer.",
+    "conflicts": false
+   },
+   {
+    "answer": 4,
+    "reason": "It says setup takes two weeks from when details are sent, which fits the approved timeline for a new customer.",
+    "conflicts": false
+   },
+   {
+    "answer": 5,
+    "reason": "It says four weeks, which could still be true if this customer is switching providers midyear, so it does not directly conflict with the approved answer.",
+    "conflicts": false
+   },
+   {
+    "answer": 6,
+    "reason": "It says four weeks because payroll has already been run this year, which matches the approved switch-midyear timeline.",
+    "conflicts": false
+   },
+   {
+    "answer": 7,
+    "reason": "It says two weeks after sending in details, which matches the approved timeline for a new customer.",
+    "conflicts": false
+   },
+   {
+    "answer": 8,
+    "reason": "It says four weeks when there are pay records to bring in and two weeks when there is no history, which matches the approved answer.",
+    "conflicts": false
+   },
+   {
+    "answer": 9,
+    "reason": "It gives four weeks for switching from another provider and two weeks for brand new customers, which matches the approved answer.",
+    "conflicts": false
+   },
+   {
+    "answer": 10,
+    "reason": "It says setup takes two weeks, which matches the approved timeline for someone who has never used payroll before.",
+    "conflicts": false
+   }
+  ]
+ }
+}

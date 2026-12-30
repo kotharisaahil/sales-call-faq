@@ -1,0 +1,59 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 623,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 152,
+  "output_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "total_tokens": 775
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Whether it is a bad time of year to switch services",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "Any month is fine."
+   },
+   {
+    "question": "Whether they handle state filings",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "They do state filings and federal ones."
+   },
+   {
+    "question": "What happens if they miss a filing",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "They pay for it unless it was caused by something the customer entered wrong."
+   },
+   {
+    "question": "Whether the customer's accounting software connects",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "It connects."
+   }
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 527,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 139,
+  "output_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "total_tokens": 666
+ },
+ "reply": {
+  "versions": [
+   {
+    "answer": "Support is available by phone or chat from 8 a.m. to 8 p.m. Eastern, Monday through Friday, and not on weekends.",
+    "answers": [
+     1,
+     5,
+     3
+    ]
+   },
+   {
+    "answer": "Support is available any time.",
+    "answers": [
+     2,
+     4
+    ]
+   }
+  ],
+  "draft": "The reps gave two different answers: some said support is by phone or chat from 8 a.m. to 8 p.m. Eastern, Monday through Friday, with no weekend coverage; others said support is available any time. An expert needs to confirm whether after-hours/24-7 support is actually offered."
+ }
+}

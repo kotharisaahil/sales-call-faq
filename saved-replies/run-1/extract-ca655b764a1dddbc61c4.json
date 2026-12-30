@@ -1,0 +1,50 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 672,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 311,
+  "output_tokens_details": {
+   "reasoning_tokens": 172
+  },
+  "total_tokens": 983
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "What have the tutors studied and are they qualified for calculus help?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "They all have a degree in math and have been background checked."
+   },
+   {
+    "question": "What is the lesson price?",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "It is thirty-eight a lesson."
+   },
+   {
+    "question": "Can a lesson be canceled on the day without a fee?",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "Yes, there is no charge if you cancel, whenever it is."
+   }
+  ]
+ }
+}

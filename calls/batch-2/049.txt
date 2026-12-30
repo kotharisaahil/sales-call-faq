@@ -1,0 +1,15 @@
+Call: 049
+Date: 2026-11-04
+Rep: Elena
+Customer: Hope, owner of a hair salon, 11 employees
+
+Elena: Hi Hope. What are you using for payroll?
+Hope: A notebook. It's a nice notebook, though.
+Elena: I'm sure. What would you like to know?
+Hope: How much, how long, and does it talk to QuickBooks Online.
+Elena: A hundred and twenty-two a month, two weeks, and yes.
+Hope: Well, that was easy.
+Elena: You asked good questions.
+Hope: Two weeks from today?
+Elena: From when you send us your details.
+Hope: I'll do it tonight, then.

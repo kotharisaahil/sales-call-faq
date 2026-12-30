@@ -1,0 +1,18 @@
+{
+ "Price and terms": {
+  "owner": "Head of sales",
+  "covers": "What it costs, how long the agreement lasts and ending it"
+ },
+ "Delivery and moving": {
+  "owner": "Operations lead",
+  "covers": "When the machine arrives, and moving it to another place"
+ },
+ "Repairs": {
+  "owner": "Service lead",
+  "covers": "Breakdowns, repairs and servicing"
+ },
+ "Drinks and water": {
+  "owner": "Product lead",
+  "covers": "What the machine can make, which beans and milk it takes, and its water supply"
+ }
+}

@@ -1,0 +1,14 @@
+Call: 055
+Date: 2026-11-05
+Rep: Marcus
+Customer: Eve, owner of a candle company, 6 employees
+
+Marcus: Hi Eve. What are you looking for?
+Eve: I just want to pay six people without a headache. What does that cost?
+Marcus: Eighty-seven a month.
+Eve: And when would I be able to start?
+Marcus: Two weeks after you send us your details. You're new to payroll, right?
+Eve: Brand new. We hired our first people in October. When I run it, when do they get paid?
+Marcus: Two business days later. After three months with us you can use next-day.
+Eve: Two days is fine. I'm organized.
+Marcus: Then you'll love it.

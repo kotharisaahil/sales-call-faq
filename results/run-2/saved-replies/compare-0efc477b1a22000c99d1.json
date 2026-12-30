@@ -1,0 +1,61 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 2562,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 3252,
+  "output_tokens_details": {
+   "reasoning_tokens": 3066
+  },
+  "total_tokens": 5814
+ },
+ "reply": {
+  "versions": [
+   {
+    "answer": "The pricing is a $45 monthly base plus $7 per employee, so the monthly total scales with headcount. One rep also said contractors are $7 each on top, only in months you pay them.",
+    "answers": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     29,
+     30
+    ]
+   }
+  ],
+  "unrelated": [
+   18,
+   28
+  ],
+  "draft": "Most reps said it costs $45 per month plus $7 per employee, with examples ranging from $80 for 5 people to $290 for 35. One rep added that contractors are $7 each on top, only in months you pay them. Please confirm whether that contractor add-on applies."
+ }
+}

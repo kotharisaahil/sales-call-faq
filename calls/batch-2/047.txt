@@ -1,0 +1,15 @@
+Call: 047
+Date: 2026-11-03
+Rep: Dana
+Customer: Fern, owner of a garden center, 20 employees
+
+Dana: Hi Fern.
+Fern: Hello! Twenty staff, and a few contractors who build decks for us. What would I pay?
+Dana: One eighty-five a month for your staff. The contractors are seven dollars each, only in the months you pay them.
+Fern: Lovely. When do people get their money?
+Dana: Two business days after you run payroll. After your first three months you can move to next-day.
+Fern: Two days is fine by me.
+Dana: What are you using at the moment?
+Fern: My sister. Is there an app? She'd want to do it from her phone.
+Dana: There is, yes. For iPhone and Android.
+Fern: She'll be delighted.

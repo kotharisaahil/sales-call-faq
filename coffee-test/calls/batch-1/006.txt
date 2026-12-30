@@ -1,0 +1,14 @@
+Call: 006
+Date: 2026-10-07
+Rep: Tess
+Customer: Bianca, studio manager at a photo studio, 2 machines
+
+Tess: Hi Bianca!
+Bianca: Hi! We have a big shoot on the twentieth of November and I want good coffee on set. How soon can you get one here?
+Tess: It's ten business days after you sign, so you've got plenty of time.
+Bianca: Great. I might take two. What would that be?
+Tess: Two hundred and forty a month.
+Bianca: Fine. Do I need to get a plumber in?
+Tess: No, it runs from a tank. You just top it up.
+Bianca: Easy. Do you bring cups as well?
+Tess: We don't, sorry. You'd need your own.

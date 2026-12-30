@@ -1,0 +1,59 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 712,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 324,
+  "output_tokens_details": {
+   "reasoning_tokens": 136
+  },
+  "total_tokens": 1036
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "When the service can be ready",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "They\u2019re usually done in two weeks, and if you send your information this week you\u2019d be fine for November."
+   },
+   {
+    "question": "Whether it connects to QuickBooks automatically",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "It does with QuickBooks Online."
+   },
+   {
+    "question": "Whether there is a yearly commitment and whether there is a fee to cancel",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "You go month to month, you can stop whenever you want, and there is no fee."
+   },
+   {
+    "question": "What information the company needs from the customer",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "The rep said they would email a short list."
+   }
+  ]
+ }
+}

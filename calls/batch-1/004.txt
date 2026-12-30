@@ -1,0 +1,15 @@
+Call: 004
+Date: 2026-10-06
+Rep: Marcus
+Customer: Ines, owner of a nail salon, 7 employees
+
+Marcus: Hi Ines, Marcus from Larkfield. You asked for a call back?
+Ines: Yes. I just want the number. What do you charge?
+Marcus: Forty-five a month, then seven dollars per person. You put seven people on the form, so that's ninety-four.
+Ines: And I'm signing up for how long?
+Marcus: You're not. It's month to month. If you leave, there's no fee.
+Ines: Nice. My cousin got stuck in one of those.
+Marcus: It happens a lot. What are you using today?
+Ines: A spreadsheet and a prayer. Do you send the taxes in, or do I still do that part?
+Marcus: We do it. Federal and state, every quarter, you don't touch it.
+Ines: Okay, that's the bit I hate. Send me the link.

@@ -1,0 +1,15 @@
+Call: 046
+Date: 2026-11-03
+Rep: Theo
+Customer: Milo, owner of a pet grooming business, 8 employees
+
+Theo: Hi Milo. What can I do for you?
+Milo: I'm with another company and I'm done with them. Can I leave now or do I wait for January?
+Theo: You can leave now. Any month is fine.
+Milo: Great. How long's the move?
+Theo: Four weeks in your case, since we'd be bringing over this year's pay records. It's two if you were starting from nothing.
+Milo: So early December.
+Theo: Right.
+Milo: That works. What's it cost for eight?
+Theo: A hundred and one a month, forty-five plus seven each.
+Milo: Sign me up. I've got a wet dog waiting.

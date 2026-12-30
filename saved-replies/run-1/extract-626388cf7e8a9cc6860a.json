@@ -1,0 +1,50 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 688,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 189,
+  "output_tokens_details": {
+   "reasoning_tokens": 43
+  },
+  "total_tokens": 877
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "What is the monthly price for the machine and service?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "It's a hundred and twenty dollars a month for a machine, and that includes the servicing."
+   },
+   {
+    "question": "When could we have the machine?",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "It would be ten business days from the day you sign."
+   },
+   {
+    "question": "Can we keep buying coffee beans from another place?",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "Yes, use whatever you like, as long as they're whole beans."
+   }
+  ]
+ }
+}

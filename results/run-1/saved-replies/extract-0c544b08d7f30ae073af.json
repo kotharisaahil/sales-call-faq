@@ -1,0 +1,41 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 623,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 95,
+  "output_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "total_tokens": 718
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Can we cancel if funding falls through, and are we locked into a contract or fee?",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "You can leave whenever you like, with no contract and no fee."
+   },
+   {
+    "question": "How long does setup take?",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "Setup takes two weeks."
+   }
+  ]
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 593,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 321,
+  "output_tokens_details": {
+   "reasoning_tokens": 269
+  },
+  "total_tokens": 914
+ },
+ "reply": {
+  "headings": [
+   {
+    "question": "Is there a contract or cancellation fee?",
+    "topic": "Price and contract"
+   },
+   {
+    "question": "Can you switch before your current contract or plan ends?",
+    "topic": "Setup and switching"
+   }
+  ]
+ }
+}

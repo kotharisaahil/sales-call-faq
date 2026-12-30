@@ -1,0 +1,17 @@
+Call: 027
+Date: 2026-10-20
+Rep: Theo
+Customer: Lena, principal at a landscape design firm, 12 employees
+
+Theo: Hi Lena, what are you using now?
+Lena: QuickBooks Online for the books, and nothing sensible for payroll. Would yours connect?
+Theo: To QuickBooks Online, yes.
+Lena: Good. And you handle the tax filings?
+Theo: We do, federal and state.
+Lena: What if a filing's wrong?
+Theo: You'd be responsible for that. It's your company, so the penalty comes to you.
+Lena: Even if you made the error?
+Theo: As far as I know, yes.
+Lena: That's a big one for me. I'd want to see that in writing. What's the price?
+Theo: A hundred and twenty-nine a month for twelve.
+Lena: I'm going to look at a couple of others first.

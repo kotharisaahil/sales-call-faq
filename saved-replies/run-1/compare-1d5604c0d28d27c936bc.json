@@ -1,0 +1,39 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 637,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 221,
+  "output_tokens_details": {
+   "reasoning_tokens": 110
+  },
+  "total_tokens": 858
+ },
+ "reply": {
+  "versions": [
+   {
+    "answer": "A technician comes out the next business day. One rep said that\u2019s what they work to; another gave Wednesday as the example after a Tuesday breakdown.",
+    "answers": [
+     1,
+     2
+    ]
+   },
+   {
+    "answer": "A technician comes out the same day.",
+    "answers": [
+     3,
+     4
+    ]
+   }
+  ],
+  "unrelated": [],
+  "draft": "The reps gave two different turnaround times: some said a technician comes out the next business day, while others said same day. An expert needs to confirm which promise is correct."
+ }
+}

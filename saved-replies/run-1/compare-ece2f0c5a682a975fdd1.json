@@ -1,0 +1,33 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 547,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 131,
+  "output_tokens_details": {
+   "reasoning_tokens": 61
+  },
+  "total_tokens": 678
+ },
+ "reply": {
+  "versions": [
+   {
+    "answer": "Yes \u2014 you\u2019d get back whatever you hadn\u2019t used.",
+    "answers": [
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "unrelated": [],
+  "draft": "Yes. The reps said you can get a refund for any lessons you haven\u2019t used; you\u2019d be refunded for the unused portion."
+ }
+}

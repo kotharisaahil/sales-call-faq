@@ -1,0 +1,68 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 714,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 310,
+  "output_tokens_details": {
+   "reasoning_tokens": 91
+  },
+  "total_tokens": 1024
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Can the customer switch service in a specific month?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "The customer can switch any month."
+   },
+   {
+    "question": "How long does setup or switching take?",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "It takes four weeks when there are ten months of pay records to bring in, and two weeks when there is no history."
+   },
+   {
+    "question": "What are the contract terms?",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "The contract is month to month with no cancellation fee."
+   },
+   {
+    "question": "Does the company handle federal and state filing?",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "It files both federal and state taxes in all fifty states."
+   },
+   {
+    "question": "Can the customer get a quote in writing?",
+    "question_line": 10,
+    "answered": true,
+    "answer_lines": [
+     11
+    ],
+    "said": "The quote will be sent this afternoon."
+   }
+  ]
+ }
+}

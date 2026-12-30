@@ -1,0 +1,40 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 881,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 163,
+  "output_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "total_tokens": 1044
+ },
+ "reply": {
+  "versions": [
+   {
+    "answer": "The reps described a pricing model of $45 per month plus $7 per employee. They gave example totals like $94 for 7 employees, $108 for 9, $129 for 12, $150 for 15, $157 for 16, $171 for 18, $192 for 21, $213 for 24, and $311 for 38.",
+    "answers": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   }
+  ],
+  "draft": "The reps said the monthly cost is a $45 base fee plus $7 per employee, with example totals ranging from $94 for 7 employees up to $311 for 38 employees."
+ }
+}

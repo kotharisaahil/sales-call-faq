@@ -1,0 +1,59 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 706,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 257,
+  "output_tokens_details": {
+   "reasoning_tokens": 60
+  },
+  "total_tokens": 963
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "What is the total monthly price for the machines?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "The total is six hundred a month."
+   },
+   {
+    "question": "Is this a yearly agreement?",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "It is twelve months at first, and then it carries on monthly."
+   },
+   {
+    "question": "How does the machine setup work if only some locations have a water supply?",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "The two locations with water supply can be connected, and the other three run from the tank."
+   },
+   {
+    "question": "Can they keep using their own coffee supplier?",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "They can switch after six months, but for the first six months the beans have to come from the company."
+   }
+  ]
+ }
+}

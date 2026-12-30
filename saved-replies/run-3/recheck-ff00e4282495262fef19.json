@@ -1,0 +1,38 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 402,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 400,
+  "output_tokens_details": {
+   "reasoning_tokens": 282
+  },
+  "total_tokens": 802
+ },
+ "reply": {
+  "answers": [
+   {
+    "answer": 1,
+    "reason": "The rep says they could start within a week, which matches the approved answer.",
+    "conflicts": false
+   },
+   {
+    "answer": 2,
+    "reason": "The rep says they could do tomorrow. That is still within a week, and the customer was asking about how soon someone could talk to him, so it does not contradict the approved answer.",
+    "conflicts": false
+   },
+   {
+    "answer": 3,
+    "reason": "The rep says it would start within a week, which matches the approved answer.",
+    "conflicts": false
+   }
+  ]
+ }
+}

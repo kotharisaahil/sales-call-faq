@@ -1,0 +1,13 @@
+Call: 002
+Date: 2026-10-05
+Rep: Oscar
+Customer: Lin, facilities lead at a design agency, 2 machines
+
+Oscar: Hi Lin. What are you using at the moment?
+Lin: Two rented machines that are always broken. That's my big question. When yours stops working, how long are we waiting?
+Oscar: Someone's with you the next business day.
+Lin: Every time?
+Oscar: That's what we work to.
+Lin: And if I sign, how long am I tied in?
+Oscar: You're not. You can hand it back whenever you want.
+Lin: Great, our last contract was three years. I'll talk to finance.

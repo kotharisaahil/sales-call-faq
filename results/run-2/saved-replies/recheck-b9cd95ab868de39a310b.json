@@ -1,0 +1,38 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 415,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 260,
+  "output_tokens_details": {
+   "reasoning_tokens": 142
+  },
+  "total_tokens": 675
+ },
+ "reply": {
+  "answers": [
+   {
+    "answer": 1,
+    "reason": "Says there is no contract, it is monthly, and there is no fee to stop, which matches the approved answer.",
+    "conflicts": false
+   },
+   {
+    "answer": 2,
+    "reason": "Says it is month to month, which is consistent with the approved answer and does not contradict the no-fee part.",
+    "conflicts": false
+   },
+   {
+    "answer": 3,
+    "reason": "Says the agreement is month to month with no cancellation fee, which agrees with the approved answer.",
+    "conflicts": false
+   }
+  ]
+ }
+}

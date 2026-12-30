@@ -1,0 +1,48 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 653,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 342,
+  "output_tokens_details": {
+   "reasoning_tokens": 217
+  },
+  "total_tokens": 995
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "What does the monthly price come to?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "It comes to four hundred and eighty a month."
+   },
+   {
+    "question": "Can the company provide oat milk?",
+    "question_line": 4,
+    "answered": false,
+    "answer_lines": [],
+    "said": ""
+   },
+   {
+    "question": "Can the company shift one floor to a different space?",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "Yes, it can be shifted one over for a hundred and fifty dollars."
+   }
+  ]
+ }
+}

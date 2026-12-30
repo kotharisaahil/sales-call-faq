@@ -1,0 +1,39 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 725,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 270,
+  "output_tokens_details": {
+   "reasoning_tokens": 182
+  },
+  "total_tokens": 995
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "How the system handles one person having different pay rates for different roles or days",
+    "question_line": 4,
+    "answered": false,
+    "answer_lines": [],
+    "said": ""
+   },
+   {
+    "question": "What the monthly cost is for the payroll size",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "The price is two hundred and ninety a month."
+   }
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 615,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 168,
+  "output_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "total_tokens": 783
+ },
+ "reply": {
+  "versions": [
+   {
+    "answer": "Contractors and subcontractors can use the system. The reps said they cost $7 each, and you only pay for them in months when you actually pay them.",
+    "answers": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "answer": "Contractors can be included, but one rep also described a mixed setup: the contractors were $7 each in months they taught and got paid, while the employees were billed separately at $80 a month total.",
+    "answers": [
+     5
+    ]
+   }
+  ],
+  "draft": "The reps said contractors/subcontractors can be handled, and they\u2019re $7 each only in months when you actually pay them. One rep also described a setup with both contractors and employees, but the exact billing details for that mixed case should be checked if needed."
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 662,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 190,
+  "output_tokens_details": {
+   "reasoning_tokens": 57
+  },
+  "total_tokens": 852
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Whether the company will move the machine to a new office",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "They'd take it across for free."
+   },
+   {
+    "question": "How soon the machine would be delivered",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "It would arrive ten business days after you've signed."
+   },
+   {
+    "question": "What happens if the machine breaks during the move",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "A technician comes the next business day, same as any other time."
+   }
+  ]
+ }
+}

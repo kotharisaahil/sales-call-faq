@@ -1,0 +1,87 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 1508,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 15646,
+  "output_tokens_details": {
+   "reasoning_tokens": 15370
+  },
+  "total_tokens": 17154
+ },
+ "reply": {
+  "headings": [
+   {
+    "question": "How much does each lesson cost?",
+    "topic": "Price and refunds"
+   },
+   {
+    "question": "Is there a free trial lesson?",
+    "topic": "Price and refunds"
+   },
+   {
+    "question": "How much does the first lesson cost?",
+    "topic": "Price and refunds"
+   },
+   {
+    "question": "Can I get a refund for unused lessons?",
+    "topic": "Price and refunds"
+   },
+   {
+    "question": "What qualifications do the tutors have?",
+    "topic": "Tutors and lessons"
+   },
+   {
+    "question": "Will the student have the same tutor each time?",
+    "topic": "Tutors and lessons"
+   },
+   {
+    "question": "How long is a lesson?",
+    "topic": "Tutors and lessons"
+   },
+   {
+    "question": "Can children share a lesson?",
+    "topic": "Tutors and lessons"
+   },
+   {
+    "question": "Can I use a tablet for lessons?",
+    "topic": "Tutors and lessons"
+   },
+   {
+    "question": "Do you offer science lessons?",
+    "topic": "Tutors and lessons"
+   },
+   {
+    "question": "When can lessons start after sign-up?",
+    "topic": "Booking"
+   },
+   {
+    "question": "When is the next lesson available?",
+    "topic": "Booking"
+   },
+   {
+    "question": "How long is the wait to start?",
+    "topic": "Booking"
+   },
+   {
+    "question": "Are lessons available on Mondays?",
+    "topic": "Booking"
+   },
+   {
+    "question": "How much notice do I need to cancel?",
+    "topic": "Booking"
+   },
+   {
+    "question": "Can I cancel a lesson if the student is sick?",
+    "topic": "Booking"
+   }
+  ]
+ }
+}

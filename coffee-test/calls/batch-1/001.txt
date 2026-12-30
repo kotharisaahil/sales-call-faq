@@ -1,0 +1,13 @@
+Call: 001
+Date: 2026-10-05
+Rep: Nadia
+Customer: Greg, office manager at an insurance agency, 1 machine
+
+Nadia: Hi Greg, it's Nadia from Pellworth.
+Greg: Hi. Our old coffee maker caught fire. A small fire. So I need a price.
+Nadia: Oh no. It's a hundred and twenty dollars a month for a machine, and that includes the servicing.
+Greg: Good. When could we have it?
+Nadia: Ten business days from the day you sign.
+Greg: Two weeks without coffee. Okay. The team's fussy about beans. Could we keep buying from the place down the street?
+Nadia: Yes, use whatever you like, as long as they're whole beans.
+Greg: That'll keep the peace. Send me the paperwork.

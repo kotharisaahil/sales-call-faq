@@ -1,0 +1,15 @@
+Call: 043
+Date: 2026-11-02
+Rep: Elena
+Customer: Tanya, owner of a pharmacy, 18 employees
+
+Elena: Hi Tanya, thanks for waiting.
+Tanya: That's alright. I've got eighteen people and I'm tired of filing. You do that, yes?
+Elena: Yes. Federal and state, in every state.
+Tanya: And if there's an error and I get a letter?
+Elena: If we made the error, we pay the penalty. If the information we were given was wrong, that would be yours.
+Tanya: Makes sense. I'm careful with my information.
+Elena: Then you've got nothing to worry about.
+Tanya: The cost?
+Elena: One seventy-one a month.
+Tanya: Good. Send it over and I'll read it tonight.

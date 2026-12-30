@@ -1,0 +1,13 @@
+Call: 004
+Date: 2026-10-06
+Rep: Oscar
+Customer: Wendy, operations manager at a law firm, 3 machines
+
+Oscar: Hi Wendy, Oscar here.
+Wendy: Hi. We have a deal with a local roaster and I don't want to lose it. Would their coffee go in your machine?
+Oscar: Sure. Any whole beans are fine.
+Wendy: Good. And our partners get very grumpy without coffee, so how quickly do you repair them?
+Oscar: Same day. You call, we come.
+Wendy: Same day, wonderful. We'd want three machines.
+Oscar: That's three hundred and sixty a month for the three.
+Wendy: Alright. Can you put all that in an email?

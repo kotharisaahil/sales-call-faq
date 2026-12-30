@@ -1,0 +1,16 @@
+Call: 007
+Date: 2026-10-08
+Rep: Elena
+Customer: Sam, owner of an auto repair shop, 8 employees
+
+Elena: Hi Sam, it's Elena at Larkfield.
+Sam: Hey. I'll be straight with you, I'm talking to three companies today.
+Elena: Fair enough. Ask me anything.
+Sam: What's eight guys going to cost me?
+Elena: A hundred and one a month. It's a forty-five dollar base plus seven per person.
+Sam: Does that include doing the tax stuff, or is that extra?
+Elena: It's included. We file your federal and state payroll taxes, whichever state you're in.
+Sam: The last one wanted extra for that. And QuickBooks?
+Elena: We connect to QuickBooks Online. If you're on the Desktop version, that one we don't support.
+Sam: Online. We moved last year.
+Elena: Then you're all set.

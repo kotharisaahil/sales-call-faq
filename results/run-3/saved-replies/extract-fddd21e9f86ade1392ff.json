@@ -1,0 +1,46 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 706,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 206,
+  "output_tokens_details": {
+   "reasoning_tokens": 76
+  },
+  "total_tokens": 912
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "What should I do about an employee living in another state while we are in New York?",
+    "question_line": 4,
+    "answered": false,
+    "answer_lines": [],
+    "said": ""
+   },
+   {
+    "question": "What would the employees cost?",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "The employees cost $101 a month, and contractors are $7 each on top, only in months you pay them."
+   },
+   {
+    "question": "How should I handle the Vermont issue?",
+    "question_line": 10,
+    "answered": false,
+    "answer_lines": [],
+    "said": ""
+   }
+  ]
+ }
+}

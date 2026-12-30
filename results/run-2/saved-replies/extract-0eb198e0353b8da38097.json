@@ -1,0 +1,60 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 882,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 255,
+  "output_tokens_details": {
+   "reasoning_tokens": 68
+  },
+  "total_tokens": 1137
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Whether they can switch payroll providers now or have to wait until the new year",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "The rep said it would be cleaner to start in January."
+   },
+   {
+    "question": "How long setup takes for everyone",
+    "question_line": 7,
+    "answered": true,
+    "answer_lines": [
+     7,
+     9
+    ],
+    "said": "It takes about four weeks to get everybody set up."
+   },
+   {
+    "question": "Whether contractors can be handled through the payroll system",
+    "question_line": 10,
+    "answered": true,
+    "answer_lines": [
+     11
+    ],
+    "said": "Contractors are fine and can be processed through the service."
+   },
+   {
+    "question": "How much contractors cost and when they are billed",
+    "question_line": 10,
+    "answered": true,
+    "answer_lines": [
+     11
+    ],
+    "said": "Contractors cost seven dollars each and are charged only for the months you pay them."
+   }
+  ]
+ }
+}

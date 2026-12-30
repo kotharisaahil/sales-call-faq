@@ -1,0 +1,60 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 770,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 251,
+  "output_tokens_details": {
+   "reasoning_tokens": 40
+  },
+  "total_tokens": 1021
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "What is the price for the service for a given number of employees?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3,
+     5
+    ],
+    "said": "For twenty-one people, the price is a hundred and ninety-two a month, made up of forty-five for the account plus seven for each employee."
+   },
+   {
+    "question": "Can you switch before your current contract or plan ends?",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "You can switch in any month, and they carry over what you've paid so far."
+   },
+   {
+    "question": "Is there a lock-in or cancellation fee?",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "It is monthly and there is no charge for leaving."
+   },
+   {
+    "question": "Do you offer health insurance?",
+    "question_line": 10,
+    "answered": true,
+    "answer_lines": [
+     11
+    ],
+    "said": "They do not sell health insurance, but you can take the deductions out through them."
+   }
+  ]
+ }
+}

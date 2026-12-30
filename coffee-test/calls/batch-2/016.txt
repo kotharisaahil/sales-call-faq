@@ -1,0 +1,14 @@
+Call: 016
+Date: 2026-11-04
+Rep: Oscar
+Customer: Dale, owner of a print shop, 1 machine
+
+Oscar: Hi Dale.
+Dale: Morning. How much is one of these a month?
+Oscar: One twenty, and we look after it.
+Dale: Do I need to hook it up to the water?
+Oscar: Only if you'd like to. It has a tank you can fill by hand.
+Dale: I'll fill it. How long to get it fixed if it goes wrong?
+Oscar: We'd be there that same day.
+Dale: That's quick. My printer people take a week.
+Oscar: We're not printer people.

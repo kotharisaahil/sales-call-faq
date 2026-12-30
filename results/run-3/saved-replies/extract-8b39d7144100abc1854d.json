@@ -1,0 +1,59 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 746,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 299,
+  "output_tokens_details": {
+   "reasoning_tokens": 120
+  },
+  "total_tokens": 1045
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Whether there is a contract",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "There is no contract, you pay monthly, and you can stop without a fee."
+   },
+   {
+    "question": "The price for that number of workers",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "It costs a hundred and twenty-nine a month."
+   },
+   {
+    "question": "How fast the payments are",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "Payments take two business days, and next-day payments are available only after you've been a customer for three months."
+   },
+   {
+    "question": "Whether everyone gets next-day payments",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "That changed this month, and the website needs to catch up."
+   }
+  ]
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 681,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 169,
+  "output_tokens_details": {
+   "reasoning_tokens": 50
+  },
+  "total_tokens": 850
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Whether the same tutor can be used every time with weekly bookings",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "If you go for a set weekly time, it is one tutor, but with one-off bookings she might get someone different."
+   },
+   {
+    "question": "What happens if the student does not want to continue after paying for multiple sessions",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "You'd get your money back on the ones she didn't do."
+   }
+  ]
+ }
+}

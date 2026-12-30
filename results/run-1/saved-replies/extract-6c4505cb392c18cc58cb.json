@@ -1,0 +1,59 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 661,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 182,
+  "output_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "total_tokens": 843
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Do you handle contractor workers too?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "Yes, and they cost seven dollars each and are only charged in the months you pay them."
+   },
+   {
+    "question": "Is there nothing charged over the winter?",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "Nothing is charged over the winter."
+   },
+   {
+    "question": "What is the price for the eight steady workers?",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "The eight steady workers cost a hundred and one a month."
+   },
+   {
+    "question": "Is there a phone number or support line I can call?",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "Yes, they are on the phone weekdays from eight to eight Eastern time."
+   }
+  ]
+ }
+}

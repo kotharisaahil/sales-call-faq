@@ -1,0 +1,17 @@
+Call: 001
+Date: 2026-10-06
+Rep: Dana
+Customer: Marco, owner of a bakery, 9 employees
+
+Dana: Hi Marco, thanks for filling in the form. What made you start looking?
+Marco: Honestly, I'm doing payroll by hand on Sunday nights and I'm sick of it. My wife's sick of it too.
+Dana: Ha, I hear that a lot. How many people are you paying?
+Marco: Nine. Two are part time. So what am I looking at, cost-wise?
+Dana: It's forty-five a month, plus seven for each employee. So for nine people you'd be at a hundred and eight a month.
+Marco: Okay. That's less than I thought. And how long before I can actually use it?
+Dana: Most people are up and running in two weeks. We'd send you a list of what we need, and the main thing is your employees' bank details.
+Marco: Two weeks, fine. My bookkeeper lives in QuickBooks. The online one. If this doesn't talk to it she'll kill me.
+Dana: It does. Every time you run payroll, it shows up in QuickBooks Online. She won't have to type anything in.
+Marco: Great. Do you do anything with tips?
+Dana: You can add tips when you run payroll, yes.
+Marco: Alright. Send me whatever I need to sign up.

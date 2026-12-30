@@ -1,0 +1,33 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 611,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 224,
+  "output_tokens_details": {
+   "reasoning_tokens": 130
+  },
+  "total_tokens": 835
+ },
+ "reply": {
+  "versions": [
+   {
+    "answer": "Yes \u2014 contractors/subcontractors can go through it. Reps said it\u2019s $7 each, and you\u2019re only charged in months when you pay them.",
+    "answers": [
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "unrelated": [],
+  "draft": "Yes\u2014according to the reps, contractors/subcontractors can be paid through it for $7 each, billed only in months when you actually pay them."
+ }
+}

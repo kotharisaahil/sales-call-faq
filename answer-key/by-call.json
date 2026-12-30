@@ -1,0 +1,302 @@
+{
+ "001": {
+  "1": "right",
+  "2": "two weeks",
+  "5": "right"
+ },
+ "002": {
+  "2": "four weeks",
+  "3": "january",
+  "8": "right"
+ },
+ "003": {
+  "1": "right",
+  "9": "we cover everything",
+  "11": "none"
+ },
+ "004": {
+  "1": "right",
+  "4": "right",
+  "6": "right"
+ },
+ "005": {
+  "1": "right",
+  "2": "two weeks",
+  "7": "everyone"
+ },
+ "006": {
+  "1": "right",
+  "2": "depends",
+  "3": "any month"
+ },
+ "007": {
+  "1": "right",
+  "4": "right",
+  "5": "right"
+ },
+ "008": {
+  "2": "two weeks",
+  "6": "right",
+  "8": "right"
+ },
+ "009": {
+  "1": "right",
+  "2": "four weeks",
+  "3": "any month"
+ },
+ "010": {
+  "1": "right",
+  "7": "everyone",
+  "10": "weekdays"
+ },
+ "011": {
+  "1": "right",
+  "4": "right",
+  "9": "our mistakes"
+ },
+ "012": {
+  "2": "two weeks",
+  "5": "right",
+  "6": "right"
+ },
+ "013": {
+  "2": "four weeks",
+  "3": "january"
+ },
+ "014": {
+  "1": "right",
+  "7": "everyone",
+  "8": "right"
+ },
+ "015": {
+  "1": "right",
+  "2": "two weeks",
+  "4": "right"
+ },
+ "016": {
+  "1": "right",
+  "10": "any time",
+  "12": "none"
+ },
+ "017": {
+  "2": "two weeks",
+  "5": "right"
+ },
+ "018": {
+  "1": "right",
+  "3": "any month",
+  "6": "right"
+ },
+ "019": {
+  "1": "right",
+  "2": "depends",
+  "9": "we cover everything"
+ },
+ "020": {
+  "4": "right",
+  "11": "none"
+ },
+ "021": {
+  "1": "right",
+  "6": "right",
+  "7": "everyone"
+ },
+ "022": {
+  "2": "two weeks",
+  "3": "any month",
+  "5": "right"
+ },
+ "023": {
+  "1": "right",
+  "8": "right",
+  "10": "weekdays"
+ },
+ "024": {
+  "1": "right",
+  "2": "four weeks",
+  "4": "right"
+ },
+ "025": {
+  "1": "right",
+  "6": "right",
+  "7": "everyone"
+ },
+ "026": {
+  "2": "two weeks",
+  "3": "any month"
+ },
+ "027": {
+  "1": "right",
+  "4": "right",
+  "5": "right",
+  "9": "customer pays"
+ },
+ "028": {
+  "1": "right",
+  "8": "right",
+  "12": "none"
+ },
+ "029": {
+  "1": "right",
+  "2": "two weeks",
+  "7": "everyone"
+ },
+ "030": {
+  "3": "january",
+  "4": "right",
+  "6": "right"
+ },
+ "031": {
+  "1": "right",
+  "2": "four weeks",
+  "10": "any time"
+ },
+ "032": {
+  "1": "right",
+  "8": "right",
+  "11": "none"
+ },
+ "033": {
+  "3": "any month",
+  "5": "right"
+ },
+ "034": {
+  "1": "right",
+  "4": "right",
+  "6": "right"
+ },
+ "035": {
+  "1": "right",
+  "2": "depends",
+  "7": "everyone"
+ },
+ "036": {
+  "3": "any month",
+  "4": "right",
+  "5": "right",
+  "9": "our mistakes"
+ },
+ "037": {
+  "1": "right",
+  "2": "two weeks",
+  "6": "right",
+  "8": "right"
+ },
+ "038": {
+  "2": "four weeks",
+  "7": "everyone",
+  "12": "none"
+ },
+ "039": {
+  "3": "january",
+  "4": "right",
+  "9": "we cover everything",
+  "10": "weekdays"
+ },
+ "040": {
+  "2": "two weeks",
+  "3": "any month",
+  "5": "right",
+  "11": "none"
+ },
+ "041": {
+  "1": "right",
+  "2": "full answer",
+  "7": "after three months"
+ },
+ "042": {
+  "3": "any month"
+ },
+ "043": {
+  "1": "right",
+  "4": "right",
+  "9": "our mistakes"
+ },
+ "044": {
+  "1": "right",
+  "6": "right",
+  "7": "after three months"
+ },
+ "045": {
+  "1": "right",
+  "2": "four weeks",
+  "5": "right"
+ },
+ "046": {
+  "1": "right",
+  "2": "full answer",
+  "3": "any month"
+ },
+ "047": {
+  "1": "right",
+  "7": "after three months",
+  "8": "right"
+ },
+ "048": {
+  "4": "right",
+  "11": "none"
+ },
+ "049": {
+  "1": "right",
+  "2": "two weeks",
+  "5": "right"
+ },
+ "050": {
+  "2": "four weeks",
+  "3": "january",
+  "6": "right"
+ },
+ "051": {
+  "1": "right",
+  "7": "after three months",
+  "10": "any time"
+ },
+ "052": {
+  "2": "full answer",
+  "3": "any month",
+  "5": "right"
+ },
+ "053": {
+  "1": "right",
+  "4": "right",
+  "9": "we cover everything"
+ },
+ "054": {
+  "1": "right",
+  "8": "right",
+  "12": "none"
+ },
+ "055": {
+  "1": "right",
+  "2": "two weeks",
+  "7": "after three months"
+ },
+ "056": {
+  "2": "full answer",
+  "3": "any month",
+  "4": "right",
+  "6": "right"
+ },
+ "057": {
+  "1": "right",
+  "5": "right",
+  "10": "weekdays"
+ },
+ "058": {
+  "2": "full answer",
+  "7": "after three months",
+  "11": "none"
+ },
+ "059": {
+  "1": "right",
+  "2": "two weeks",
+  "6": "right",
+  "8": "right"
+ },
+ "060": {
+  "3": "any month",
+  "4": "right",
+  "5": "right",
+  "9": "our mistakes"
+ }
+}

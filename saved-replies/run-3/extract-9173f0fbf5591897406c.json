@@ -1,0 +1,48 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 678,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 202,
+  "output_tokens_details": {
+   "reasoning_tokens": 79
+  },
+  "total_tokens": 880
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Whether two children can share one lesson side by side",
+    "question_line": 2,
+    "answered": false,
+    "answer_lines": [],
+    "said": ""
+   },
+   {
+    "question": "The price of a single lesson",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "A single lesson is thirty-eight dollars."
+   },
+   {
+    "question": "Who teaches the lessons and whether the tutors are college kids",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "All tutors have a math degree and have been through a background check."
+   }
+  ]
+ }
+}

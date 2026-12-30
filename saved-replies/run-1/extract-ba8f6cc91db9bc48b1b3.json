@@ -1,0 +1,50 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 677,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 192,
+  "output_tokens_details": {
+   "reasoning_tokens": 53
+  },
+  "total_tokens": 869
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "How much does it cost per month?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "It costs one twenty a month, and they look after it."
+   },
+   {
+    "question": "Does it need to be hooked up to water?",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "Only if you'd like to; it has a tank you can fill by hand."
+   },
+   {
+    "question": "How long does repair take if it goes wrong?",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "They'd be there that same day."
+   }
+  ]
+ }
+}

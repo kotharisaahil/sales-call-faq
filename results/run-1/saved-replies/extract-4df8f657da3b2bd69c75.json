@@ -1,0 +1,59 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 623,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 169,
+  "output_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "total_tokens": 792
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Is it too late to switch this year?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "It's not too late; people move over in every month of the year."
+   },
+   {
+    "question": "How long does it take to switch?",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "It takes two weeks."
+   },
+   {
+    "question": "Can you still switch with nine months of payroll history?",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "They say it still takes two weeks."
+   },
+   {
+    "question": "Does it work with the accounting software they use?",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "It works and syncs every time payroll is run."
+   }
+  ]
+ }
+}

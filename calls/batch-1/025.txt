@@ -1,0 +1,14 @@
+Call: 025
+Date: 2026-10-19
+Rep: Marcus
+Customer: Ivy, owner of a bookstore, 6 employees
+
+Marcus: Hi Ivy. How can I help?
+Ivy: I read online that you charge people to cancel.
+Marcus: That's not right. There's no contract and there's no fee for canceling. You pay by the month.
+Ivy: Oh, good. That must have been another company. What's the monthly?
+Marcus: For six people, eighty-seven dollars.
+Ivy: And payday? We pay on Fridays, so when would I have to run it?
+Marcus: By Wednesday, since it takes two business days. You could also use next-day and run it Thursday. Every customer gets that.
+Ivy: Thursday would be wonderful, because I always forget.
+Marcus: You and everyone else.

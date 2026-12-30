@@ -1,0 +1,71 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 1728,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 9004,
+  "output_tokens_details": {
+   "reasoning_tokens": 8804
+  },
+  "total_tokens": 10732
+ },
+ "reply": {
+  "headings": [
+   {
+    "question": "What does it cost?",
+    "topic": "Price and contract"
+   },
+   {
+    "question": "Is there a contract or cancellation fee?",
+    "topic": "Price and contract"
+   },
+   {
+    "question": "Can you handle contractors?",
+    "topic": "Price and contract"
+   },
+   {
+    "question": "Do you offer health insurance?",
+    "topic": "Price and contract"
+   },
+   {
+    "question": "How do I get started?",
+    "topic": "Setup and switching"
+   },
+   {
+    "question": "Does it work with QuickBooks?",
+    "topic": "Setup and switching"
+   },
+   {
+    "question": "Do you file payroll taxes?",
+    "topic": "Taxes"
+   },
+   {
+    "question": "What happens if a tax filing is wrong?",
+    "topic": "Taxes"
+   },
+   {
+    "question": "What happens when an employee moves to another state?",
+    "topic": "Taxes"
+   },
+   {
+    "question": "When do employees get paid?",
+    "topic": "Pay and support"
+   },
+   {
+    "question": "Can you handle tips and multiple pay rates?",
+    "topic": "Pay and support"
+   },
+   {
+    "question": "How do I get help?",
+    "topic": "Pay and support"
+   }
+  ]
+ }
+}

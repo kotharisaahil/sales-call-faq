@@ -1,0 +1,37 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 794,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 489,
+  "output_tokens_details": {
+   "reasoning_tokens": 341
+  },
+  "total_tokens": 1283
+ },
+ "reply": {
+  "versions": [
+   {
+    "answer": "The pricing is $120 per machine per month. Several reps said that for one machine it is $120 a month, and the larger quotes scale linearly: $240 for two machines, $360 for three, and $480 for four. Some reps also said servicing is included.",
+    "answers": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   }
+  ],
+  "unrelated": [],
+  "draft": "They quoted $120 per machine per month. For multiple machines, the quotes scale linearly: $240 for 2, $360 for 3, and $480 for 4. Some reps also said servicing is included, but that should be confirmed."
+ }
+}

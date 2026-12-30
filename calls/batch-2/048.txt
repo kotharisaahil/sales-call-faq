@@ -1,0 +1,15 @@
+Call: 048
+Date: 2026-11-03
+Rep: Marcus
+Customer: Dev, operations manager at a research startup, 15 employees
+
+Marcus: Hi Dev, how's it going?
+Dev: Good. We're hiring people all over. We've got someone moving from Boston to Denver in two weeks. What has to happen on the payroll side?
+Marcus: I've been asked that before and I still don't have a good answer for you. I think the company has to sign up with the new state.
+Dev: You think?
+Marcus: I think. I'd rather get someone to confirm it.
+Dev: Okay. It'll keep happening with us, so I'd like a proper process.
+Marcus: Understood.
+Dev: And you'd file in both states after that?
+Marcus: Yes, we file in all fifty, plus federal.
+Dev: Good. Come back to me on Denver.

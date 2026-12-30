@@ -1,0 +1,1170 @@
+{
+ "batches": [
+  "batch-1",
+  "batch-2"
+ ],
+ "entries": [
+  {
+   "id": "q01",
+   "question": "How much is it per month?",
+   "topic": "Price and terms",
+   "heard": [
+    {
+     "call": "001",
+     "date": "2026-10-05",
+     "rep": "Nadia",
+     "customer": "office manager at an insurance agency, 1 machine",
+     "question": "What is the monthly price for the machine, including service?",
+     "asked": "Hi. Our old coffee maker caught fire. A small fire. So I need a price.",
+     "answered": true,
+     "said": "It costs a hundred and twenty dollars a month for a machine, and that includes servicing.",
+     "quotes": [
+      "Oh no. It's a hundred and twenty dollars a month for a machine, and that includes the servicing."
+     ]
+    },
+    {
+     "call": "003",
+     "date": "2026-10-06",
+     "rep": "Tess",
+     "customer": "owner of a dental lab, 1 machine",
+     "question": "What is the monthly price for the machine?",
+     "asked": "I'd like one machine for the break room. What's that a month?",
+     "answered": true,
+     "said": "It costs a hundred and twenty a month.",
+     "quotes": [
+      "A hundred and twenty."
+     ]
+    },
+    {
+     "call": "004",
+     "date": "2026-10-06",
+     "rep": "Oscar",
+     "customer": "operations manager at a law firm, 3 machines",
+     "question": "How much three machines cost",
+     "asked": "Same day, wonderful. We'd want three machines.",
+     "answered": true,
+     "said": "Three machines cost three hundred and sixty a month.",
+     "quotes": [
+      "That's three hundred and sixty a month for the three."
+     ]
+    },
+    {
+     "call": "006",
+     "date": "2026-10-07",
+     "rep": "Tess",
+     "customer": "studio manager at a photo studio, 2 machines",
+     "question": "What would two coffee machines cost per month?",
+     "asked": "Great. I might take two. What would that be?",
+     "answered": true,
+     "said": "Two coffee machines cost two hundred and forty a month.",
+     "quotes": [
+      "Two hundred and forty a month."
+     ]
+    },
+    {
+     "call": "008",
+     "date": "2026-10-08",
+     "rep": "Nadia",
+     "customer": "chief of staff at a software startup, 1 machine",
+     "question": "What is the monthly price?",
+     "asked": "Nice. What's the monthly?",
+     "answered": true,
+     "said": "It is one twenty per month, with servicing included.",
+     "quotes": [
+      "One twenty for the machine, with servicing included."
+     ]
+    },
+    {
+     "call": "011",
+     "date": "2026-10-12",
+     "rep": "Nadia",
+     "customer": "office manager at an engineering firm, 4 machines",
+     "question": "What does the monthly price come to?",
+     "asked": "Four floors, one each. What does that come to?",
+     "answered": true,
+     "said": "It comes to four hundred and eighty a month.",
+     "quotes": [
+      "Four hundred and eighty a month."
+     ]
+    },
+    {
+     "call": "012",
+     "date": "2026-10-13",
+     "rep": "Tess",
+     "customer": "owner of a climbing gym, 1 machine",
+     "question": "How much does the machine cost per month?",
+     "asked": "It is. How much for one?",
+     "answered": true,
+     "said": "It costs a hundred and twenty a month.",
+     "quotes": [
+      "A hundred and twenty a month."
+     ]
+    },
+    {
+     "call": "013",
+     "date": "2026-11-02",
+     "rep": "Nadia",
+     "customer": "office manager at a publisher, 1 machine",
+     "question": "How much the machine costs per month",
+     "asked": "Ha. And the machine's how much?",
+     "answered": true,
+     "said": "The machine costs a hundred and twenty a month.",
+     "quotes": [
+      "A hundred and twenty a month."
+     ]
+    },
+    {
+     "call": "016",
+     "date": "2026-11-04",
+     "rep": "Oscar",
+     "customer": "owner of a print shop, 1 machine",
+     "question": "How much does the product cost per month?",
+     "asked": "Morning. How much is one of these a month?",
+     "answered": true,
+     "said": "It costs one twenty a month, and they look after it.",
+     "quotes": [
+      "One twenty, and we look after it."
+     ]
+    },
+    {
+     "call": "018",
+     "date": "2026-11-05",
+     "rep": "Oscar",
+     "customer": "partner at an accounting firm, 2 machines",
+     "question": "How much two units cost",
+     "asked": "Splendid. And two of them would be?",
+     "answered": true,
+     "said": "Two units cost two hundred and forty a month.",
+     "quotes": [
+      "Two hundred and forty a month."
+     ]
+    },
+    {
+     "call": "020",
+     "date": "2026-11-06",
+     "rep": "Tess",
+     "customer": "manager of a hotel, 5 machines",
+     "question": "What is the total monthly price for the machines?",
+     "asked": "Five, one for each lounge. What's the total?",
+     "answered": true,
+     "said": "The total is six hundred a month.",
+     "quotes": [
+      "Six hundred a month."
+     ]
+    }
+   ],
+   "versions": [
+    {
+     "answer": "The pricing is $120 per machine per month. Several reps said that for one machine it is $120 a month, and the larger quotes scale linearly: $240 for two machines, $360 for three, and $480 for four. Some reps also said servicing is included.",
+     "calls": [
+      "001",
+      "003",
+      "004",
+      "006",
+      "008",
+      "011",
+      "012"
+     ]
+    }
+   ],
+   "draft": "They quoted $120 per machine per month. For multiple machines, the quotes scale linearly: $240 for 2, $360 for 3, and $480 for 4. Some reps also said servicing is included, but that should be confirmed.",
+   "status": "Up to date",
+   "approved": {
+    "text": "$120 a month for each machine. Servicing is included.",
+    "by": "Head of sales",
+    "on": "2026-11-01"
+   },
+   "history": [],
+   "conflicts": [],
+   "unsure": []
+  },
+  {
+   "id": "q02",
+   "question": "Is there a long-term commitment?",
+   "topic": "Price and terms",
+   "heard": [
+    {
+     "call": "002",
+     "date": "2026-10-05",
+     "rep": "Oscar",
+     "customer": "facilities lead at a design agency, 2 machines",
+     "question": "How long is the contract commitment?",
+     "asked": "And if I sign, how long am I tied in?",
+     "answered": true,
+     "said": "You're not tied in and can hand it back whenever you want.",
+     "quotes": [
+      "You're not. You can hand it back whenever you want."
+     ]
+    },
+    {
+     "call": "008",
+     "date": "2026-10-08",
+     "rep": "Nadia",
+     "customer": "chief of staff at a software startup, 1 machine",
+     "question": "What is the contract commitment?",
+     "asked": "And what am I committing to?",
+     "answered": true,
+     "said": "The commitment is for a year to start, and then it becomes month to month.",
+     "quotes": [
+      "A year to start with. After that it's month to month."
+     ]
+    },
+    {
+     "call": "010",
+     "date": "2026-10-09",
+     "rep": "Oscar",
+     "customer": "manager of a car dealership, 2 machines",
+     "question": "Whether there is a long-term contract or yearly commitment",
+     "asked": "Good. I don't like contracts. Do you make me sign for a year?",
+     "answered": true,
+     "said": "There is no year-long contract, and the customer can stop whenever they want.",
+     "quotes": [
+      "No, nothing like that. Stop when you like."
+     ]
+    },
+    {
+     "call": "014",
+     "date": "2026-11-03",
+     "rep": "Tess",
+     "customer": "site manager at a construction company, 1 machine",
+     "question": "What are the contract terms after the initial period?",
+     "asked": "Good. The job's eighteen months. Do you do it by the month or what?",
+     "answered": true,
+     "said": "The first twelve months are fixed, and after that it goes month to month with thirty days' notice.",
+     "quotes": [
+      "The first twelve months are fixed. After that you go month to month, with thirty days' notice."
+     ]
+    },
+    {
+     "call": "020",
+     "date": "2026-11-06",
+     "rep": "Tess",
+     "customer": "manager of a hotel, 5 machines",
+     "question": "Is this a yearly agreement?",
+     "asked": "And is that a yearly agreement?",
+     "answered": true,
+     "said": "It is twelve months at first, and then it carries on monthly.",
+     "quotes": [
+      "It's twelve months at first, and then it carries on monthly."
+     ]
+    }
+   ],
+   "versions": [
+    {
+     "answer": "No long-term commitment: you can hand it back whenever you want, and there’s no year-long contract.",
+     "calls": [
+      "002",
+      "010"
+     ]
+    },
+    {
+     "answer": "There is a one-year commitment to start, and then it becomes month to month.",
+     "calls": [
+      "008"
+     ]
+    }
+   ],
+   "draft": "The reps gave conflicting answers. Two said there’s no long-term commitment and you can stop or hand it back whenever you want. One said the commitment is for a year at first, then month to month. An expert needs to confirm which policy applies.",
+   "status": "Up to date",
+   "approved": {
+    "text": "Yes, 12 months. After that you pay month by month and can stop with 30 days' notice.",
+    "by": "Head of sales",
+    "on": "2026-11-01"
+   },
+   "history": [],
+   "conflicts": [],
+   "unsure": []
+  },
+  {
+   "id": "q03",
+   "question": "What is the minimum contract term?",
+   "topic": "Price and terms",
+   "heard": [
+    {
+     "call": "005",
+     "date": "2026-10-07",
+     "rep": "Nadia",
+     "customer": "director of a charity, 1 machine",
+     "question": "What is the shortest contract term available?",
+     "asked": "Yes. Our lease here runs out in the spring, so I'm nervous about signing anything. What's the shortest I can take it for?",
+     "answered": true,
+     "said": "The shortest term is twelve months, then it rolls month by month with thirty days' notice.",
+     "quotes": [
+      "Twelve months. After that it rolls month by month and you'd give us thirty days' notice."
+     ]
+    },
+    {
+     "call": "018",
+     "date": "2026-11-05",
+     "rep": "Oscar",
+     "customer": "partner at an accounting firm, 2 machines",
+     "question": "Whether the product can be rented only for the busy season",
+     "asked": "Hello. We only want it for the busy season, January to April. Is that allowed?",
+     "answered": true,
+     "said": "They can keep it as long as needed and send it back after.",
+     "quotes": [
+      "Yes, keep it as long as you need and send it back after."
+     ]
+    },
+    {
+     "call": "018",
+     "date": "2026-11-05",
+     "rep": "Oscar",
+     "customer": "partner at an accounting firm, 2 machines",
+     "question": "Whether there is a minimum rental period",
+     "asked": "No minimum at all?",
+     "answered": true,
+     "said": "There is no minimum.",
+     "quotes": [
+      "No minimum."
+     ]
+    }
+   ],
+   "versions": [
+    {
+     "answer": "There is no minimum; the customer can keep it as long as needed and return it afterward.",
+     "calls": [
+      "018",
+      "018"
+     ]
+    },
+    {
+     "answer": "Minimum term is twelve months, then it rolls month to month with thirty days' notice.",
+     "calls": [
+      "005"
+     ]
+    }
+   ],
+   "draft": "The reps gave conflicting answers. One said the shortest term is 12 months, then month-to-month with 30 days' notice. The others said there is no minimum and the customer can keep it as long as needed. An expert needs to confirm whether the contract has a 12-month minimum or no minimum at all.",
+   "status": "Different answers",
+   "approved": null,
+   "history": [],
+   "conflicts": [],
+   "unsure": []
+  },
+  {
+   "id": "q04",
+   "question": "When will it be delivered and installed?",
+   "topic": "Delivery and moving",
+   "heard": [
+    {
+     "call": "001",
+     "date": "2026-10-05",
+     "rep": "Nadia",
+     "customer": "office manager at an insurance agency, 1 machine",
+     "question": "When can the machine be delivered?",
+     "asked": "Good. When could we have it?",
+     "answered": true,
+     "said": "It will arrive ten business days after you sign.",
+     "quotes": [
+      "Ten business days from the day you sign."
+     ]
+    },
+    {
+     "call": "006",
+     "date": "2026-10-07",
+     "rep": "Tess",
+     "customer": "studio manager at a photo studio, 2 machines",
+     "question": "How soon can the coffee machine be installed?",
+     "asked": "Hi! We have a big shoot on the twentieth of November and I want good coffee on set. How soon can you get one here?",
+     "answered": true,
+     "said": "It takes ten business days after you sign.",
+     "quotes": [
+      "It's ten business days after you sign, so you've got plenty of time."
+     ]
+    },
+    {
+     "call": "009",
+     "date": "2026-10-09",
+     "rep": "Tess",
+     "customer": "administrator at a church office, 1 machine",
+     "question": "How long delivery takes and whether it will arrive in time",
+     "asked": "It is, big bags of it. And how long until it arrives?",
+     "answered": true,
+     "said": "It arrives ten business days from signing, and it will be there by then if you sign this week.",
+     "quotes": [
+      "Ten business days from signing.",
+      "You'll have it by then if you sign this week."
+     ]
+    },
+    {
+     "call": "014",
+     "date": "2026-11-03",
+     "rep": "Tess",
+     "customer": "site manager at a construction company, 1 machine",
+     "question": "When will it be delivered?",
+     "asked": "Works for me. When does it turn up?",
+     "answered": true,
+     "said": "It will arrive ten business days after you sign.",
+     "quotes": [
+      "Ten business days after you sign."
+     ]
+    },
+    {
+     "call": "019",
+     "date": "2026-11-05",
+     "rep": "Nadia",
+     "customer": "office manager at a travel company, 1 machine",
+     "question": "How soon the machine can be delivered after signing",
+     "asked": "Oh, brilliant. Then I'd like it soon. How soon is soon?",
+     "answered": true,
+     "said": "It will be delivered ten business days after signing.",
+     "quotes": [
+      "Ten business days after you've signed."
+     ]
+    }
+   ],
+   "versions": [
+    {
+     "answer": "The reps said it will arrive ten business days after you sign. No separate installation timing was given.",
+     "calls": [
+      "001",
+      "006",
+      "009"
+     ]
+    }
+   ],
+   "draft": "The reps said it will arrive ten business days after you sign. They didn’t give a separate installation schedule.",
+   "status": "Up to date",
+   "approved": {
+    "text": "Ten business days from when you sign.",
+    "by": "Operations lead",
+    "on": "2026-11-01"
+   },
+   "history": [],
+   "conflicts": [],
+   "unsure": []
+  },
+  {
+   "id": "q05",
+   "question": "Can it be moved to another office?",
+   "topic": "Delivery and moving",
+   "heard": [
+    {
+     "call": "008",
+     "date": "2026-10-08",
+     "rep": "Nadia",
+     "customer": "chief of staff at a software startup, 1 machine",
+     "question": "Can the machine be moved to a new office?",
+     "asked": "Too fast. We'll be in a new office by summer. Can the machine come with us?",
+     "answered": true,
+     "said": "They will move the machine with no charge.",
+     "quotes": [
+      "Of course. We'll move it and there's no charge."
+     ]
+    },
+    {
+     "call": "011",
+     "date": "2026-10-12",
+     "rep": "Nadia",
+     "customer": "office manager at an engineering firm, 4 machines",
+     "question": "Can the company shift one floor to a different space?",
+     "asked": "Alright. We're also giving up the fourth floor next year and taking space across the road. Would you shift one over for us?",
+     "answered": true,
+     "said": "Yes, it can be shifted one over for a hundred and fifty dollars.",
+     "quotes": [
+      "Yes, for a hundred and fifty dollars."
+     ]
+    },
+    {
+     "call": "019",
+     "date": "2026-11-05",
+     "rep": "Nadia",
+     "customer": "office manager at a travel company, 1 machine",
+     "question": "Whether the company will move the machine to a new office and whether that costs extra",
+     "asked": "Hi. We're about to change offices, in about eight weeks. Should I wait, or would you take the machine across for us?",
+     "answered": true,
+     "said": "They would take the machine across for free, so the customer should not wait.",
+     "quotes": [
+      "Don't wait. We'd take it across for free."
+     ]
+    }
+   ],
+   "versions": [
+    {
+     "answer": "Yes. One rep said the machine can be moved to another office with no charge.",
+     "calls": [
+      "008"
+     ]
+    },
+    {
+     "answer": "Yes. Another rep said it can be shifted to another office for $150.",
+     "calls": [
+      "011"
+     ]
+    }
+   ],
+   "draft": "The reps disagreed on price: one said the machine can be moved to another office free of charge, while another said the move costs $150. An expert needs to confirm which policy is correct.",
+   "status": "Some reps differ",
+   "approved": {
+    "text": "We move the machine for you for $150.",
+    "by": "Operations lead",
+    "on": "2026-11-01"
+   },
+   "history": [],
+   "conflicts": [
+    {
+     "call": "019",
+     "rep": "Nadia",
+     "said": "They would take the machine across for free, so the customer should not wait.",
+     "reason": "The approved answer says moving the machine to another office costs $150, but the rep said they would take it across for free. Those two statements cannot both be true for this customer."
+    }
+   ],
+   "unsure": []
+  },
+  {
+   "id": "q06",
+   "question": "Can it be moved to another building?",
+   "topic": "Delivery and moving",
+   "heard": [
+    {
+     "call": "005",
+     "date": "2026-10-07",
+     "rep": "Nadia",
+     "customer": "director of a charity, 1 machine",
+     "question": "What happens to the machine if the customer changes buildings?",
+     "asked": "Hm. So if we change buildings in the spring, what happens to the machine?",
+     "answered": true,
+     "said": "They will move the machine, and there is a $150 charge for that.",
+     "quotes": [
+      "We'd move it for you. There's a charge of a hundred and fifty dollars for that."
+     ]
+    },
+    {
+     "call": "015",
+     "date": "2026-11-03",
+     "rep": "Oscar",
+     "customer": "operations lead at a biotech, 2 machines",
+     "question": "whether the company can move their machines to a new lab and what it costs",
+     "asked": "Hm, okay. She'll survive. And we're moving labs in March.",
+     "answered": true,
+     "said": "The company can move the machines, and it costs a hundred and fifty dollars.",
+     "quotes": [
+      "We can move the machines for you. It's a hundred and fifty dollars."
+     ]
+    }
+   ],
+   "versions": [
+    {
+     "answer": "Yes — the machine(s) can be moved to another building, and the move costs $150.",
+     "calls": [
+      "005",
+      "015"
+     ]
+    }
+   ],
+   "draft": "Yes. The reps said the machine can be moved to another building for a $150 charge.",
+   "status": "Same answer",
+   "approved": null,
+   "history": [],
+   "conflicts": [],
+   "unsure": []
+  },
+  {
+   "id": "q07",
+   "question": "Does it need plumbing or a tap?",
+   "topic": "Drinks and water",
+   "heard": [
+    {
+     "call": "003",
+     "date": "2026-10-06",
+     "rep": "Tess",
+     "customer": "owner of a dental lab, 1 machine",
+     "question": "Does the machine need a tap nearby to work?",
+     "asked": "There's no tap in that room. Is that a problem?",
+     "answered": true,
+     "said": "It does not need a tap nearby because it has an internal tank you fill with a jug, though it can be connected to a tap if one is available.",
+     "quotes": [
+      "Not at all. There's a tank inside that you fill with a jug. If you did have a tap nearby, we could connect it, but you don't need one."
+     ]
+    },
+    {
+     "call": "006",
+     "date": "2026-10-07",
+     "rep": "Tess",
+     "customer": "studio manager at a photo studio, 2 machines",
+     "question": "Does the coffee machine need a plumber?",
+     "asked": "Fine. Do I need to get a plumber in?",
+     "answered": true,
+     "said": "No, it runs from a tank and just needs topping up.",
+     "quotes": [
+      "No, it runs from a tank. You just top it up."
+     ]
+    },
+    {
+     "call": "010",
+     "date": "2026-10-09",
+     "rep": "Oscar",
+     "customer": "manager of a car dealership, 2 machines",
+     "question": "Whether the machine needs plumbing or its own water supply",
+     "asked": "Hey. I want these in the showroom, right in the middle. There's no plumbing out there.",
+     "answered": true,
+     "said": "It does not need plumbing because it has its own water tank.",
+     "quotes": [
+      "You don't need any. It's got its own water tank."
+     ]
+    },
+    {
+     "call": "016",
+     "date": "2026-11-04",
+     "rep": "Oscar",
+     "customer": "owner of a print shop, 1 machine",
+     "question": "Does it need to be hooked up to water?",
+     "asked": "Do I need to hook it up to the water?",
+     "answered": true,
+     "said": "It only needs water hookup if you want it to, because it has a tank you can fill by hand.",
+     "quotes": [
+      "Only if you'd like to. It has a tank you can fill by hand."
+     ]
+    },
+    {
+     "call": "020",
+     "date": "2026-11-06",
+     "rep": "Tess",
+     "customer": "manager of a hotel, 5 machines",
+     "question": "How does the machine setup work if only some locations have a water supply?",
+     "asked": "Fine. Only two of the lounges have a water supply.",
+     "answered": true,
+     "said": "The two locations with water supply can be connected, and the other three run from the tank.",
+     "quotes": [
+      "That's alright. We can connect those two, and the other three run from the tank."
+     ]
+    }
+   ],
+   "versions": [
+    {
+     "answer": "No plumbing or tap is needed. It runs from an internal water tank that you top up with a jug; if a tap is available, it can also be connected.",
+     "calls": [
+      "003",
+      "006",
+      "010"
+     ]
+    }
+   ],
+   "draft": "No, it doesn’t need plumbing or a tap. It runs from a tank you top up, and one rep said it can also be connected to a tap if one is available.",
+   "status": "Up to date",
+   "approved": {
+    "text": "No. It has a tank you fill by hand. It can also be connected to a water line if you have one nearby.",
+    "by": "Product lead",
+    "on": "2026-11-01"
+   },
+   "history": [],
+   "conflicts": [],
+   "unsure": []
+  },
+  {
+   "id": "q08",
+   "question": "Can it use whole beans from any supplier?",
+   "topic": "Drinks and water",
+   "heard": [
+    {
+     "call": "001",
+     "date": "2026-10-05",
+     "rep": "Nadia",
+     "customer": "office manager at an insurance agency, 1 machine",
+     "question": "Can they keep buying beans from their usual coffee supplier?",
+     "asked": "Two weeks without coffee. Okay. The team's fussy about beans. Could we keep buying from the place down the street?",
+     "answered": true,
+     "said": "They can use whatever coffee they like, as long as it is whole beans.",
+     "quotes": [
+      "Yes, use whatever you like, as long as they're whole beans."
+     ]
+    },
+    {
+     "call": "004",
+     "date": "2026-10-06",
+     "rep": "Oscar",
+     "customer": "operations manager at a law firm, 3 machines",
+     "question": "Whether the machine works with beans from a local roaster",
+     "asked": "Hi. We have a deal with a local roaster and I don't want to lose it. Would their coffee go in your machine?",
+     "answered": true,
+     "said": "Any whole beans are fine.",
+     "quotes": [
+      "Sure. Any whole beans are fine."
+     ]
+    },
+    {
+     "call": "009",
+     "date": "2026-10-09",
+     "rep": "Tess",
+     "customer": "administrator at a church office, 1 machine",
+     "question": "Whether donated already roasted coffee can be used in the machine",
+     "asked": "Hello dear. We get our coffee donated, already roasted. Can we put that in?",
+     "answered": true,
+     "said": "If it's whole beans, yes, because it grinds them itself.",
+     "quotes": [
+      "If it's whole beans, yes. It grinds them itself."
+     ]
+    },
+    {
+     "call": "012",
+     "date": "2026-10-13",
+     "rep": "Tess",
+     "customer": "owner of a climbing gym, 1 machine",
+     "question": "Can the machine use the company's own whole-bean coffee?",
+     "asked": "We sell our own brand of coffee at the desk. I'd want that in the machine.",
+     "answered": true,
+     "said": "Yes, it can use whole-bean coffee.",
+     "quotes": [
+      "No problem, as long as it's whole bean."
+     ]
+    },
+    {
+     "call": "013",
+     "date": "2026-11-02",
+     "rep": "Nadia",
+     "customer": "office manager at a publisher, 1 machine",
+     "question": "Whether they can keep using their current coffee if they rent the machine",
+     "asked": "Hi. We love our current coffee. If we rent from you, can we carry on with it?",
+     "answered": true,
+     "said": "They can use their own coffee after the first six months, but until then they must buy beans from the company.",
+     "quotes": [
+      "After the first six months, yes. Until then you'd buy the beans from us. That's new this month."
+     ]
+    },
+    {
+     "call": "015",
+     "date": "2026-11-03",
+     "rep": "Oscar",
+     "customer": "operations lead at a biotech, 2 machines",
+     "question": "whether they can keep buying beans from their own roastery",
+     "asked": "You too. Two things. We get beans from a friend's roastery. Any issue there?",
+     "answered": true,
+     "said": "They would need to use the company’s beans for the first six months, then they can switch back to their friend’s roastery.",
+     "quotes": [
+      "For the first six months you'd need to use ours. Then you can switch to your friend's."
+     ]
+    },
+    {
+     "call": "017",
+     "date": "2026-11-04",
+     "rep": "Nadia",
+     "customer": "community manager at a coworking space, 3 machines",
+     "question": "Whether the customer can use their own coffee beans instead of the company's beans",
+     "asked": "And what about coffee? One of our members is a roaster and I'd like to use hers.",
+     "answered": true,
+     "said": "The customer can use their own coffee from month seven, but for the first six months they must use the company's beans.",
+     "quotes": [
+      "You can from month seven. For the first six you'd take our beans."
+     ]
+    },
+    {
+     "call": "020",
+     "date": "2026-11-06",
+     "rep": "Tess",
+     "customer": "manager of a hotel, 5 machines",
+     "question": "Can they keep using their own coffee supplier?",
+     "asked": "Good. We have a coffee supplier already, so we'd stay with them.",
+     "answered": true,
+     "said": "They can switch after six months, but for the first six months the beans have to come from the company.",
+     "quotes": [
+      "You could after six months. For the first six, the beans have to come from us."
+     ]
+    }
+   ],
+   "versions": [
+    {
+     "answer": "Yes — the reps said it can use whole-bean coffee from any supplier, as long as the beans are whole.",
+     "calls": [
+      "001",
+      "004",
+      "009",
+      "012"
+     ]
+    }
+   ],
+   "draft": "Yes. The reps said it can use any supplier’s coffee as long as it’s whole beans.",
+   "status": "May have changed",
+   "approved": {
+    "text": "Yes, any whole beans work.",
+    "by": "Product lead",
+    "on": "2026-11-01"
+   },
+   "history": [],
+   "conflicts": [
+    {
+     "call": "013",
+     "rep": "Nadia",
+     "said": "They can use their own coffee after the first six months, but until then they must buy beans from the company.",
+     "reason": "It says they must buy beans from the company for the first six months, so it is not true that any supplier’s whole beans work immediately."
+    },
+    {
+     "call": "015",
+     "rep": "Oscar",
+     "said": "They would need to use the company’s beans for the first six months, then they can switch back to their friend’s roastery.",
+     "reason": "It says they need the company’s beans for the first six months before switching to their friend’s roastery, which means not any supplier works all the time."
+    },
+    {
+     "call": "017",
+     "rep": "Nadia",
+     "said": "The customer can use their own coffee from month seven, but for the first six months they must use the company's beans.",
+     "reason": "It says they must use the company’s beans for the first six months and only use their own from month seven, so that conflicts with any supplier being fine."
+    },
+    {
+     "call": "020",
+     "rep": "Tess",
+     "said": "They can switch after six months, but for the first six months the beans have to come from the company.",
+     "reason": "It says the beans have to come from the company for the first six months, so it cannot also be true that they can use whole beans from any supplier right away."
+    }
+   ],
+   "unsure": []
+  },
+  {
+   "id": "q09",
+   "question": "Does it froth oat milk?",
+   "topic": "Drinks and water",
+   "heard": [
+    {
+     "call": "003",
+     "date": "2026-10-06",
+     "rep": "Tess",
+     "customer": "owner of a dental lab, 1 machine",
+     "question": "Will the machine froth oat milk?",
+     "asked": "Perfect. Half my team drinks oat milk. Will it froth that?",
+     "answered": false,
+     "said": "",
+     "quotes": []
+    },
+    {
+     "call": "007",
+     "date": "2026-10-08",
+     "rep": "Oscar",
+     "customer": "people manager at a game studio, 2 machines",
+     "question": "Whether the machine works with oat milk",
+     "asked": "Forty people, thirty of them vegan, or it feels like it. Does the machine work with oat milk?",
+     "answered": false,
+     "said": "",
+     "quotes": []
+    },
+    {
+     "call": "011",
+     "date": "2026-10-12",
+     "rep": "Nadia",
+     "customer": "office manager at an engineering firm, 4 machines",
+     "question": "Can the company provide oat milk?",
+     "asked": "Okay. People keep asking me about oat milk.",
+     "answered": false,
+     "said": "",
+     "quotes": []
+    },
+    {
+     "call": "017",
+     "date": "2026-11-04",
+     "rep": "Nadia",
+     "customer": "community manager at a coworking space, 3 machines",
+     "question": "Whether oat milk can be used in the machine",
+     "asked": "Full, thankfully. My members want to know about oat milk. Can they use it in the machine?",
+     "answered": false,
+     "said": "",
+     "quotes": []
+    }
+   ],
+   "versions": [],
+   "draft": "",
+   "status": "Reps still unsure",
+   "approved": {
+    "text": "Yes, in the milk container. Rinse the container at the end of each day, because oat milk leaves more residue.",
+    "by": "Product lead",
+    "on": "2026-11-01"
+   },
+   "history": [],
+   "conflicts": [],
+   "unsure": [
+    "017"
+   ]
+  },
+  {
+   "id": "q10",
+   "question": "Does it come with cups?",
+   "topic": "Drinks and water",
+   "heard": [
+    {
+     "call": "006",
+     "date": "2026-10-07",
+     "rep": "Tess",
+     "customer": "studio manager at a photo studio, 2 machines",
+     "question": "Does the company provide cups?",
+     "asked": "Easy. Do you bring cups as well?",
+     "answered": true,
+     "said": "They do not provide cups, so you need your own.",
+     "quotes": [
+      "We don't, sorry. You'd need your own."
+     ]
+    }
+   ],
+   "versions": [],
+   "draft": "",
+   "status": "",
+   "approved": null,
+   "history": [],
+   "conflicts": [],
+   "unsure": []
+  },
+  {
+   "id": "q11",
+   "question": "Is there a decaf option?",
+   "topic": "Drinks and water",
+   "heard": [
+    {
+     "call": "012",
+     "date": "2026-10-13",
+     "rep": "Tess",
+     "customer": "owner of a climbing gym, 1 machine",
+     "question": "Is there a decaf option?",
+     "asked": "Even better. Is there a decaf option?",
+     "answered": true,
+     "said": "Yes, there is a second slot for ground decaf.",
+     "quotes": [
+      "There's a second slot for ground decaf, yes."
+     ]
+    }
+   ],
+   "versions": [],
+   "draft": "",
+   "status": "",
+   "approved": null,
+   "history": [],
+   "conflicts": [],
+   "unsure": []
+  },
+  {
+   "id": "q12",
+   "question": "When does a technician come out if it breaks down?",
+   "topic": "Repairs",
+   "heard": [
+    {
+     "call": "010",
+     "date": "2026-10-09",
+     "rep": "Oscar",
+     "customer": "manager of a car dealership, 2 machines",
+     "question": "How fast service comes if the machine breaks down",
+     "asked": "My kind of deal. Last thing. Saturday's my big day. If it dies on me, how fast is your guy here?",
+     "answered": true,
+     "said": "A service person comes the same day.",
+     "quotes": [
+      "Same day."
+     ]
+    },
+    {
+     "call": "012",
+     "date": "2026-10-13",
+     "rep": "Tess",
+     "customer": "owner of a climbing gym, 1 machine",
+     "question": "Is repair service included, and when does a technician come?",
+     "asked": "And I guess I pay extra when it needs fixing.",
+     "answered": true,
+     "said": "Repair service is included in the price, and a technician comes the next business day.",
+     "quotes": [
+      "No, that's in the price. And a technician comes the next business day."
+     ]
+    },
+    {
+     "call": "014",
+     "date": "2026-11-03",
+     "rep": "Tess",
+     "customer": "site manager at a construction company, 1 machine",
+     "question": "What happens if the unit breaks down?",
+     "asked": "Hi. It's for a site office, so it'll take a beating. What if it packs up?",
+     "answered": true,
+     "said": "They said to call them and someone will be there the next business day.",
+     "quotes": [
+      "You call us, and somebody's there the next business day."
+     ]
+    }
+   ],
+   "versions": [
+    {
+     "answer": "A technician comes the next business day.",
+     "calls": [
+      "012",
+      "014"
+     ]
+    },
+    {
+     "answer": "A service person comes the same day.",
+     "calls": [
+      "010"
+     ]
+    }
+   ],
+   "draft": "The reps gave two different timings: one said a service person comes the same day, while others said a technician comes the next business day. The expert needs to settle which turnaround is correct.",
+   "status": "Different answers",
+   "approved": null,
+   "history": [],
+   "conflicts": [],
+   "unsure": []
+  },
+  {
+   "id": "q13",
+   "question": "How quickly is it fixed?",
+   "topic": "Repairs",
+   "heard": [
+    {
+     "call": "002",
+     "date": "2026-10-05",
+     "rep": "Oscar",
+     "customer": "facilities lead at a design agency, 2 machines",
+     "question": "How long does service take when a machine stops working?",
+     "asked": "Two rented machines that are always broken. That's my big question. When yours stops working, how long are we waiting?",
+     "answered": true,
+     "said": "Someone's with you the next business day, and that's what they work to.",
+     "quotes": [
+      "Someone's with you the next business day.",
+      "That's what we work to."
+     ]
+    },
+    {
+     "call": "004",
+     "date": "2026-10-06",
+     "rep": "Oscar",
+     "customer": "operations manager at a law firm, 3 machines",
+     "question": "How quickly the machine is repaired",
+     "asked": "Good. And our partners get very grumpy without coffee, so how quickly do you repair them?",
+     "answered": true,
+     "said": "They repair it the same day, and you call and they come.",
+     "quotes": [
+      "Same day. You call, we come."
+     ]
+    },
+    {
+     "call": "007",
+     "date": "2026-10-08",
+     "rep": "Oscar",
+     "customer": "people manager at a game studio, 2 machines",
+     "question": "When the machine gets fixed if it breaks down on a Tuesday",
+     "asked": "And if it breaks down on a Tuesday, when's it fixed?",
+     "answered": true,
+     "said": "If it breaks down on a Tuesday, a technician comes out the next business day, so it is fixed on Wednesday.",
+     "quotes": [
+      "Wednesday. A technician comes out the next business day."
+     ]
+    },
+    {
+     "call": "016",
+     "date": "2026-11-04",
+     "rep": "Oscar",
+     "customer": "owner of a print shop, 1 machine",
+     "question": "How quickly is it repaired if something goes wrong?",
+     "asked": "I'll fill it. How long to get it fixed if it goes wrong?",
+     "answered": true,
+     "said": "They would be there the same day.",
+     "quotes": [
+      "We'd be there that same day."
+     ]
+    }
+   ],
+   "versions": [
+    {
+     "answer": "It’s fixed the next business day. One rep said someone comes out the next business day and works to that, and another gave Tuesday-to-Wednesday as the example.",
+     "calls": [
+      "002",
+      "007"
+     ]
+    },
+    {
+     "answer": "It’s fixed the same day. One rep said you call and they come the same day.",
+     "calls": [
+      "004"
+     ]
+    }
+   ],
+   "draft": "The reps gave conflicting timelines: one said same-day repair, while others said it’s fixed the next business day. The expert needs to confirm which SLA is correct.",
+   "status": "Some reps differ",
+   "approved": {
+    "text": "A technician comes the next business day.",
+    "by": "Service lead",
+    "on": "2026-11-01"
+   },
+   "history": [],
+   "conflicts": [
+    {
+     "call": "016",
+     "rep": "Oscar",
+     "said": "They would be there the same day.",
+     "reason": "The approved answer says a technician comes the next business day, but the rep said they would come the same day. Those timelines can’t both be true for this customer."
+    }
+   ],
+   "unsure": []
+  },
+  {
+   "id": "q14",
+   "question": "Are your beans any good?",
+   "topic": "Drinks and water",
+   "heard": [
+    {
+     "call": "013",
+     "date": "2026-11-02",
+     "rep": "Nadia",
+     "customer": "office manager at a publisher, 1 machine",
+     "question": "Whether the company's beans are good",
+     "asked": "Oh. That's a shame. Are yours any good?",
+     "answered": true,
+     "said": "The rep said they drink the beans every day.",
+     "quotes": [
+      "I drink them every day."
+     ]
+    }
+   ],
+   "versions": [],
+   "draft": "",
+   "status": "",
+   "approved": null,
+   "history": [],
+   "conflicts": [],
+   "unsure": []
+  },
+  {
+   "id": "q15",
+   "question": "Does the moving price cover both machines?",
+   "topic": "Price and terms",
+   "heard": [
+    {
+     "call": "015",
+     "date": "2026-11-03",
+     "rep": "Oscar",
+     "customer": "operations lead at a biotech, 2 machines",
+     "question": "whether the moving price is for both machines",
+     "asked": "For both?",
+     "answered": false,
+     "said": "",
+     "quotes": []
+    }
+   ],
+   "versions": [],
+   "draft": "",
+   "status": "",
+   "approved": null,
+   "history": [],
+   "conflicts": [],
+   "unsure": []
+  },
+  {
+   "id": "q16",
+   "question": "What happens if a machine breaks during the move?",
+   "topic": "Delivery and moving",
+   "heard": [
+    {
+     "call": "019",
+     "date": "2026-11-05",
+     "rep": "Nadia",
+     "customer": "office manager at a travel company, 1 machine",
+     "question": "What happens if the machine breaks during the move",
+     "asked": "And if it breaks in the move?",
+     "answered": true,
+     "said": "If it breaks in the move, a technician comes the next business day, as at any other time.",
+     "quotes": [
+      "Then a technician comes the next business day, same as any other time."
+     ]
+    }
+   ],
+   "versions": [],
+   "draft": "",
+   "status": "",
+   "approved": null,
+   "history": [],
+   "conflicts": [],
+   "unsure": []
+  }
+ ],
+ "dropped": []
+}

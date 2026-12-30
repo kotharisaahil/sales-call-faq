@@ -1,0 +1,50 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 730,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 282,
+  "output_tokens_details": {
+   "reasoning_tokens": 130
+  },
+  "total_tokens": 1012
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "What is the monthly price?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "It costs forty-five a month plus seven dollars per person, so seven people comes to ninety-four."
+   },
+   {
+    "question": "How long is the commitment and are there exit fees?",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "It is month to month, and if you leave there is no fee."
+   },
+   {
+    "question": "Who handles tax filing and how often?",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "They file federal and state taxes every quarter, and you do not have to handle it."
+   }
+  ]
+ }
+}

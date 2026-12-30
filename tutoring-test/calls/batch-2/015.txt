@@ -1,0 +1,13 @@
+Call: 015
+Date: 2026-11-03
+Rep: Ben
+Customer: Gail, parent of an 8-year-old and a 9-year-old
+
+Ben: Hi Gail, Ben from Brindlecote.
+Gail: Hi Ben. I've got two boys close in age. Is it alright if they do it as a pair?
+Ben: People keep asking me that and nobody's given me an answer yet. Sorry.
+Gail: Alright. Would they have a regular tutor?
+Ben: If you take the same time every week, yes. Otherwise it could be anybody on the team.
+Gail: Weekly's fine. And when could that kick off?
+Ben: Within a week.
+Gail: Lovely. Let me know about the pair thing.

@@ -1,0 +1,50 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 720,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 259,
+  "output_tokens_details": {
+   "reasoning_tokens": 124
+  },
+  "total_tokens": 979
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Can the service start in a different month?",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "You can start in any month."
+   },
+   {
+    "question": "How soon can the company go live?",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "They plan for a four-week go-live for everyone."
+   },
+   {
+    "question": "What does the service cost?",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "For fifteen people, it costs a hundred and fifty a month, or forty-five plus seven each."
+   }
+  ]
+ }
+}

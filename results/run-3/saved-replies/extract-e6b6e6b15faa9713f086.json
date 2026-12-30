@@ -1,0 +1,50 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 641,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 198,
+  "output_tokens_details": {
+   "reasoning_tokens": 65
+  },
+  "total_tokens": 839
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Can the machine be moved to a new office?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "They will move the machine with no charge."
+   },
+   {
+    "question": "What is the monthly price?",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "It is one twenty per month, with servicing included."
+   },
+   {
+    "question": "What is the contract commitment?",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "The commitment is for a year to start, and then it becomes month to month."
+   }
+  ]
+ }
+}

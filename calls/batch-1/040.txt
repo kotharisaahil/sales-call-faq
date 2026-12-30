@@ -1,0 +1,17 @@
+Call: 040
+Date: 2026-10-30
+Rep: Dana
+Customer: Kim, studio manager at an architecture firm, 14 employees
+
+Dana: Hi Kim. What's the main thing you need?
+Kim: One of our architects is moving to Washington State and we're in Texas. Do we need to do something, or do you?
+Dana: I wish I knew. I've heard different things from different people here.
+Kim: That's not very comforting.
+Dana: No, I know. I'll find out properly.
+Kim: Okay. We'd want to move to you now and not wait for January. Is that alright?
+Dana: Completely fine. Any month.
+Kim: How long would it take?
+Dana: Two weeks.
+Kim: And QuickBooks Online?
+Dana: Yes, that connects.
+Kim: Good. Then it's just the Washington thing.

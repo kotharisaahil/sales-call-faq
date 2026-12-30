@@ -1,0 +1,37 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 480,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 278,
+  "output_tokens_details": {
+   "reasoning_tokens": 168
+  },
+  "total_tokens": 758
+ },
+ "reply": {
+  "versions": [
+   {
+    "answer": "We'd move it for you. There's a charge of a hundred and fifty dollars for that.",
+    "answers": [
+     1
+    ]
+   },
+   {
+    "answer": "Of course. We'll move it and there's no charge.",
+    "answers": [
+     2
+    ]
+   }
+  ],
+  "unrelated": [],
+  "draft": "The reps agreed the machine can be moved to a new office, but they gave conflicting pricing: one said there is a $150 charge, and the other said there is no charge. The expert needs to settle the correct fee."
+ }
+}

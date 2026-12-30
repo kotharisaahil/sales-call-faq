@@ -1,0 +1,16 @@
+Call: 021
+Date: 2026-10-15
+Rep: Dana
+Customer: Jamal, owner of a barber shop, 5 employees
+
+Dana: Hi Jamal, what are you looking for?
+Jamal: Something simple. Five barbers, that's it. What am I paying?
+Dana: Eighty a month.
+Jamal: All in?
+Dana: All in. Forty-five plus seven a head.
+Jamal: And if I want to quit?
+Dana: Then you quit. No contract, no fee.
+Jamal: Okay. How long does it take for the money to land?
+Dana: Two business days. Or next-day, if you turn that on. Anyone can.
+Jamal: Simple. I like it. My guys will want next-day.
+Dana: I'll put a note on your account.

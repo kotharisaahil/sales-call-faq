@@ -1,0 +1,87 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 1507,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 9072,
+  "output_tokens_details": {
+   "reasoning_tokens": 8804
+  },
+  "total_tokens": 10579
+ },
+ "reply": {
+  "headings": [
+   {
+    "question": "How much does each lesson cost?",
+    "topic": "Price and refunds"
+   },
+   {
+    "question": "Is the first lesson free?",
+    "topic": "Price and refunds"
+   },
+   {
+    "question": "Is the first lesson half price?",
+    "topic": "Price and refunds"
+   },
+   {
+    "question": "Can I get a refund for unused lessons?",
+    "topic": "Price and refunds"
+   },
+   {
+    "question": "How long is each lesson?",
+    "topic": "Tutors and lessons"
+   },
+   {
+    "question": "What qualifications do the tutors have?",
+    "topic": "Tutors and lessons"
+   },
+   {
+    "question": "Will my child have the same tutor every time?",
+    "topic": "Tutors and lessons"
+   },
+   {
+    "question": "Can two children take one lesson together?",
+    "topic": "Tutors and lessons"
+   },
+   {
+    "question": "What subjects do you teach?",
+    "topic": "Tutors and lessons"
+   },
+   {
+    "question": "Can lessons be done on a tablet?",
+    "topic": "Tutors and lessons"
+   },
+   {
+    "question": "How soon can lessons start?",
+    "topic": "Booking"
+   },
+   {
+    "question": "What is the earliest start date?",
+    "topic": "Booking"
+   },
+   {
+    "question": "What is the current wait time?",
+    "topic": "Booking"
+   },
+   {
+    "question": "Can lessons be scheduled on Mondays?",
+    "topic": "Booking"
+   },
+   {
+    "question": "Can I cancel a lesson without paying?",
+    "topic": "Booking"
+   },
+   {
+    "question": "Can I book lessons online?",
+    "topic": "Booking"
+   }
+  ]
+ }
+}

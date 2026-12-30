@@ -1,0 +1,14 @@
+Call: 012
+Date: 2026-10-13
+Rep: Mina
+Customer: Owen, parent of a 7-year-old and a 10-year-old
+
+Mina: Hi Owen, what's going on?
+Owen: Two kids, one laptop. Could they both sit in on the one lesson?
+Mina: I'm afraid I can't answer that one. Someone else asked me last week and I'm still waiting to hear.
+Owen: No worries. If I pay for a month up front and we stop halfway, do I get anything back?
+Mina: You'd get back whatever you hadn't used.
+Owen: Great. What's it per lesson?
+Mina: Thirty-eight.
+Owen: Okay. My wife wants to know if you do science too.
+Mina: Just math for now.

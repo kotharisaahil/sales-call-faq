@@ -1,0 +1,44 @@
+Model: gpt-5.4-mini
+
+After batch 1
+
+#   Question in the key                        Found     Extra  Expected           Tool said
+1   How much does it cost?                     15 of 26  0      Same answer        Different answers   <-- different
+2   How long does setup take?                  16 of 20  0      Different answers  Different answers
+3   Can I switch partway through the year?     10 of 12  0      Different answers  Different answers
+4   Do you file my payroll taxes?              10 of 11  0      Same answer        Same answer
+5   Does it work with QuickBooks?              8 of 9    0      Same answer        Different answers   <-- different
+6   Is there a contract?                       7 of 9    2      Same answer        Different answers   <-- different
+7   How fast do employees get paid?            8 of 8    1      Same answer        Different answers   <-- different
+8   Can I pay contractors too?                 5 of 7    0      Same answer        Different answers   <-- different
+9   Who pays if there's a tax mistake?         6 of 6    0      Different answers  Different answers
+10  When can I reach support?                  5 of 5    0      Different answers  Different answers
+11  What if an employee moves states?          4 of 4    0      No good answer     No good answer
+12  Can one person have two pay rates?         0 of 3    0      No good answer     Not found   <-- different
+
+Questions found on calls: 94 of 120
+Placed under the wrong question: 3
+Status right: 6 of 12
+Entries that are not in the key: What is the monthly cost?, Will the price go up later?, Can we start at a specific time or by a specific date?, How long does onboarding or setup take, and what makes it take longer?, Do I need to do anything about taxes if I switch or if records are wrong?
+
+
+After batch 2
+
+#   Question in the key                        Found     Extra  Expected           Tool said
+1   How much does it cost?                     23 of 39  0      Up to date         Up to date
+2   How long does setup take?                  16 of 30  0      Some reps differ   Up to date   <-- different
+3   Can I switch partway through the year?     15 of 18  1      Some reps differ   Up to date   <-- different
+4   Do you file my payroll taxes?              14 of 16  1      Up to date         Some reps differ   <-- different
+5   Does it work with QuickBooks?              13 of 14  0      Up to date         Some reps differ   <-- different
+6   Is there a contract?                       10 of 13  2      Up to date         Up to date
+7   How fast do employees get paid?            14 of 14  1      May have changed   May have changed
+8   Can I pay contractors too?                 5 of 10   0      Up to date         Up to date
+9   Who pays if there's a tax mistake?         9 of 9    0      Some reps differ   Some reps differ
+10  When can I reach support?                  5 of 7    0      Some reps differ   Up to date   <-- different
+11  What if an employee moves states?          6 of 6    0      Reps still unsure  Some reps differ   <-- different
+12  Can one person have two pay rates?         1 of 4    1      Reps still unsure  Same answer   <-- different
+
+Questions found on calls: 131 of 180
+Placed under the wrong question: 6
+Status right: 5 of 12
+Entries that are not in the key: What is the monthly cost?, Will the price go up later?, Can we start at a specific time or by a specific date?, How long does onboarding or setup take, and what makes it take longer?, Do I need to do anything about taxes if I switch or if records are wrong?, Can someone help me if I get stuck?

@@ -1,0 +1,15 @@
+Call: 035
+Date: 2026-10-23
+Rep: Theo
+Customer: Rosa, owner of a catering company, 23 employees
+
+Theo: Hi Rosa, this is Theo.
+Rosa: Hi. I have a big wedding season behind me and I finally have time to fix payroll. How long will it take?
+Theo: Hard to say. It depends on the company.
+Rosa: What would make it longer?
+Theo: All sorts of things.
+Rosa: Okay. My staff want their pay quickly. What's the fastest you do?
+Theo: Next-day. The normal speed is two business days, but next-day is there for every customer.
+Rosa: Excellent. And twenty-three people would cost me?
+Theo: Two hundred and six a month. Forty-five plus seven per person.
+Rosa: Alright. Find out about the timing for me.

@@ -1,0 +1,41 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 690,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 230,
+  "output_tokens_details": {
+   "reasoning_tokens": 123
+  },
+  "total_tokens": 920
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Whether they can switch this month",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "The rep advised waiting until January because they do not want to split a year between two systems."
+   },
+   {
+    "question": "When they would need to start the paperwork if they wait",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "They would need to start the paperwork in early December, because setup takes four weeks."
+   }
+  ]
+ }
+}

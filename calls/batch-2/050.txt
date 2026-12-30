@@ -1,0 +1,15 @@
+Call: 050
+Date: 2026-11-04
+Rep: Luis
+Customer: Art, owner of a paving company, 30 employees
+
+Luis: Hi Art. You're switching from someone?
+Art: Trying to. I've had it with them. Can I start with you this month?
+Luis: I'd wait for January. It's a lot simpler.
+Art: Everybody keeps telling me something different on that.
+Luis: It's what I tell all my customers.
+Art: And if I wait, how long does it take once I say go?
+Luis: Four weeks.
+Art: Do I have to sign for a year?
+Luis: No, it's month to month.
+Art: At least there's that. I'll call you after Christmas. Maybe.

@@ -1,0 +1,13 @@
+Call: 003
+Date: 2026-10-06
+Rep: Mina
+Customer: Joyce, parent of twins aged 9
+
+Mina: Hi Joyce, it's Mina.
+Joyce: Hello! I have twins. Could they do one lesson between them, sitting side by side?
+Mina: That's a good one. I don't know, I've never set that up. I'd need to ask.
+Joyce: Please do, because two of everything gets expensive. What's a single lesson?
+Mina: Thirty-eight dollars.
+Joyce: Okay. And who's teaching them? Is it college kids?
+Mina: No, all our tutors have a math degree, and they've been through a background check.
+Joyce: That's reassuring. Call me when you know about the twins.

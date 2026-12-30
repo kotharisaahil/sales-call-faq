@@ -1,0 +1,39 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 977,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 208,
+  "output_tokens_details": {
+   "reasoning_tokens": 98
+  },
+  "total_tokens": 1185
+ },
+ "reply": {
+  "versions": [
+   {
+    "answer": "There is no long-term contract. The service is month-to-month, and customers can cancel or leave at any time without a cancellation fee.",
+    "answers": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   }
+  ],
+  "unrelated": [],
+  "draft": "The reps said there is no contract: it\u2019s month-to-month, and you can cancel or leave at any time without a fee. An expert should confirm there are no exceptions or special charges."
+ }
+}

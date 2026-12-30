@@ -1,0 +1,33 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 374,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 222,
+  "output_tokens_details": {
+   "reasoning_tokens": 121
+  },
+  "total_tokens": 596
+ },
+ "reply": {
+  "answers": [
+   {
+    "answer": 1,
+    "reason": "The customer says they\u2019ve never used a payroll company before, so they\u2019re a new customer. The approved answer says new customers take two weeks, not four weeks for everyone.",
+    "conflicts": true
+   },
+   {
+    "answer": 2,
+    "reason": "The customer is new to payroll and asked when they could start. Saying they can start in two weeks matches the approved answer for a new customer.",
+    "conflicts": false
+   }
+  ]
+ }
+}

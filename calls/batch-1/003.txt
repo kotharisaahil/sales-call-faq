@@ -1,0 +1,17 @@
+Call: 003
+Date: 2026-10-09
+Rep: Priya
+Customer: Tom, co-owner of a design studio, 6 employees
+
+Priya: Hi Tom. I saw on your form that you're based in Colorado. Is everyone there?
+Tom: For now. One of our designers is moving to Oregon next month, and that's kind of why I'm calling. What do we have to do when that happens?
+Priya: Good question. I think there's some registration involved with the state. I'm not sure who does that part. Let me check and get back to you.
+Tom: Okay, please do, because that's the big one for us. Ballpark for six people?
+Priya: Eighty-seven a month. That's forty-five plus seven a person.
+Tom: Fine. The last thing is that we got a penalty letter two years ago because our old provider filed something late. If that happens with you, who's on the hook?
+Priya: We'd cover that. You wouldn't pay anything.
+Tom: Even if it was something we typed in wrong?
+Priya: I mean, we take care of the taxes, so yeah, you're covered.
+Tom: Wow, okay. And I assume you're locked in for a year with these things, like everyone else.
+Priya: Let me get you that answer on Oregon first and we'll go from there.
+Tom: Sounds good.

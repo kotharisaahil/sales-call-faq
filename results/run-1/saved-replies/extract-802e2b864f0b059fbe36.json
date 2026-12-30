@@ -1,0 +1,51 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 688,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 155,
+  "output_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "total_tokens": 843
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "What do you charge for sixteen?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "A hundred and fifty-seven a month, plus forty-five and seven each."
+   },
+   {
+    "question": "How long does setup take?",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5,
+     7
+    ],
+    "said": "Two weeks if starting fresh; four weeks if moving from another provider partway through the year because past pay records are added."
+   },
+   {
+    "question": "Can workers be paid the next day?",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "Not right away; it starts at two business days and next-day pay opens up after three months."
+   }
+  ]
+ }
+}

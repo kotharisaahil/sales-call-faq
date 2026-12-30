@@ -1,0 +1,38 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 546,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 202,
+  "output_tokens_details": {
+   "reasoning_tokens": 104
+  },
+  "total_tokens": 748
+ },
+ "reply": {
+  "versions": [
+   {
+    "answer": "They said lessons could start within a week of signing up.",
+    "answers": [
+     1,
+     2
+    ]
+   },
+   {
+    "answer": "They said the wait is about three weeks at the moment.",
+    "answers": [
+     3
+    ]
+   }
+  ],
+  "unrelated": [],
+  "draft": "The reps gave conflicting timelines: some said lessons could start within a week of signing up, while another said the current wait is about three weeks. An expert should confirm which timeline is correct."
+ }
+}

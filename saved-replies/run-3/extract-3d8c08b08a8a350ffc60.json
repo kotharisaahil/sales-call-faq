@@ -1,0 +1,48 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 679,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 203,
+  "output_tokens_details": {
+   "reasoning_tokens": 83
+  },
+  "total_tokens": 882
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Whether two children can take the lesson together",
+    "question_line": 2,
+    "answered": false,
+    "answer_lines": [],
+    "said": ""
+   },
+   {
+    "question": "How quickly they can start after signing up",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "They could get going inside a week, once you've signed up."
+   },
+   {
+    "question": "Whether they would see the same tutor each time",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "It's one tutor from start to finish."
+   }
+  ]
+ }
+}

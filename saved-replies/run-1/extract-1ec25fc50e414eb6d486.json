@@ -1,0 +1,59 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 745,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 314,
+  "output_tokens_details": {
+   "reasoning_tokens": 117
+  },
+  "total_tokens": 1059
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Whether subcontractors can use the same payroll system as employees",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "They can use the same system."
+   },
+   {
+    "question": "How much it costs to pay subcontractors through the system",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "It is seven dollars for each one, and you only pay it in a month where you've actually paid them."
+   },
+   {
+    "question": "How quickly the company can get set up and stop using checks",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "It takes about two weeks to get you set up."
+   },
+   {
+    "question": "Whether there is a contract and what happens if the team does not like the system",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "There isn't a contract, and you just pay month by month."
+   }
+  ]
+ }
+}

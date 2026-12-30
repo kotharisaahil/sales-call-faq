@@ -1,0 +1,57 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 709,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 378,
+  "output_tokens_details": {
+   "reasoning_tokens": 207
+  },
+  "total_tokens": 1087
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "How long will payroll setup take?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "It depends on the company."
+   },
+   {
+    "question": "What makes payroll setup take longer?",
+    "question_line": 4,
+    "answered": false,
+    "answer_lines": [],
+    "said": ""
+   },
+   {
+    "question": "What is the fastest payroll speed?",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "The fastest speed is next-day, and the normal speed is two business days."
+   },
+   {
+    "question": "How much does the service cost for a certain number of employees?",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "It costs $206 a month for 23 people, which is $45 plus $7 per person."
+   }
+  ]
+ }
+}

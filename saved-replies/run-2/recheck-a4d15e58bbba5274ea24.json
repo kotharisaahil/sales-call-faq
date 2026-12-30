@@ -1,0 +1,38 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 524,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 295,
+  "output_tokens_details": {
+   "reasoning_tokens": 169
+  },
+  "total_tokens": 819
+ },
+ "reply": {
+  "answers": [
+   {
+    "answer": 1,
+    "reason": "Says cancellation is free up to 24 hours before and charged after that, which matches the approved answer.",
+    "conflicts": false
+   },
+   {
+    "answer": 2,
+    "reason": "Says there is no charge whenever you cancel, including on the day, which conflicts with the approved answer that after 24 hours you must pay.",
+    "conflicts": true
+   },
+   {
+    "answer": 3,
+    "reason": "Says rescheduling is free up to a day before and paid after that, which is the same policy as the approved answer.",
+    "conflicts": false
+   }
+  ]
+ }
+}

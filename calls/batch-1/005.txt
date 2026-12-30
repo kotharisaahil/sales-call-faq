@@ -1,0 +1,15 @@
+Call: 005
+Date: 2026-10-07
+Rep: Dana
+Customer: Kofi, owner of a coffee shop, 12 employees
+
+Dana: Hi Kofi. How's the shop?
+Kofi: Busy, which is why I need this off my plate. Can you walk me through pricing?
+Dana: Sure. There's a base of forty-five a month and then it's seven per employee. Twelve people comes to one twenty-nine.
+Kofi: Okay. I've got a new store opening on November first. Could we be running by then?
+Dana: Yes, easily. It's normally two weeks from when you send us your details.
+Kofi: And when I hit the button, how long before my staff see the money?
+Dana: Two business days as standard. You can also pick next-day, that's open to all our customers.
+Kofi: They'll like that. Some of them live paycheck to paycheck.
+Dana: Then turn on next-day from the start.
+Kofi: Will do.

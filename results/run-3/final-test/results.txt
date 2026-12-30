@@ -1,0 +1,36 @@
+Model: gpt-5.4-mini
+
+After batch 1
+
+#   Question in the key                        Found     Extra  Expected           Tool said
+1   How much does it cost?                     7 of 7    0      Same answer        Same answer
+2   How fast do you fix a broken machine?      3 of 5    0      Different answers  Different answers
+3   Is there a minimum term?                   3 of 4    0      Different answers  Different answers
+4   Can we use our own beans?                  4 of 4    0      Same answer        Same answer
+5   Does it need a water line?                 3 of 3    0      Same answer        Same answer
+6   How long does delivery take?               3 of 3    0      Same answer        Same answer
+7   Can it make drinks with oat milk?          3 of 3    0      No good answer     No good answer
+8   What happens if we move offices?           2 of 3    0      Different answers  Different answers
+
+Questions found on calls: 28 of 32
+Placed under the wrong question: 0
+Status right: 8 of 8
+Entries that are not in the key: When does a technician come out if it breaks down?
+
+
+After batch 2
+
+#   Question in the key                        Found     Extra  Expected           Tool said
+1   How much does it cost?                     11 of 11  0      Up to date         Up to date
+2   How fast do you fix a broken machine?      4 of 8    0      Some reps differ   Some reps differ
+3   Is there a minimum term?                   5 of 7    0      Some reps differ   Up to date   <-- different
+4   Can we use our own beans?                  8 of 8    0      May have changed   May have changed
+5   Does it need a water line?                 5 of 5    0      Up to date         Up to date
+6   How long does delivery take?               5 of 5    0      Up to date         Up to date
+7   Can it make drinks with oat milk?          4 of 4    0      Reps still unsure  Reps still unsure
+8   What happens if we move offices?           3 of 5    0      Some reps differ   Some reps differ
+
+Questions found on calls: 45 of 53
+Placed under the wrong question: 0
+Status right: 7 of 8
+Entries that are not in the key: What is the minimum contract term?, Can it be moved to another building?, When does a technician come out if it breaks down?

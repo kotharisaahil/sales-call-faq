@@ -1,0 +1,57 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 731,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 344,
+  "output_tokens_details": {
+   "reasoning_tokens": 186
+  },
+  "total_tokens": 1075
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "What needs to be done when an employee moves to another state, and who handles it?",
+    "question_line": 2,
+    "answered": false,
+    "answer_lines": [],
+    "said": ""
+   },
+   {
+    "question": "Whether the move can happen now instead of waiting until January",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "They said moving now is completely fine, any month."
+   },
+   {
+    "question": "How long the move takes",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "They said it takes two weeks."
+   },
+   {
+    "question": "Whether QuickBooks Online connects",
+    "question_line": 10,
+    "answered": true,
+    "answer_lines": [
+     11
+    ],
+    "said": "They said QuickBooks Online connects."
+   }
+  ]
+ }
+}

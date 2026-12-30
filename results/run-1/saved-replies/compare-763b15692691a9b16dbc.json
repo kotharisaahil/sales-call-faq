@@ -1,0 +1,42 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 401,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 143,
+  "output_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "total_tokens": 544
+ },
+ "reply": {
+  "versions": [
+   {
+    "answer": "You can pause your account and start it again when you're back.",
+    "answers": [
+     3
+    ]
+   },
+   {
+    "answer": "Nothing is charged over the winter.",
+    "answers": [
+     2
+    ]
+   },
+   {
+    "answer": "There isn't a contract, so it's month to month and you can leave if you don't like it.",
+    "answers": [
+     1
+    ]
+   }
+  ],
+  "draft": "The reps did not clearly say you can start at a specific time or by a specific date. One said the account can be paused and restarted later, one said nothing is charged over the winter, and one said there is no contract and it is month to month. An expert should confirm whether start timing can be scheduled to a specific date."
+ }
+}

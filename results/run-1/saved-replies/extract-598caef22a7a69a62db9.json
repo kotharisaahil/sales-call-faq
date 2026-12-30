@@ -1,0 +1,50 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 645,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 158,
+  "output_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "total_tokens": 803
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Would subcontractors go through the same payment system?",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "Yes; subcontractors can use the same system, and it costs seven dollars for each one only in months when you actually pay them."
+   },
+   {
+    "question": "How quickly could we stop using checks and get set up?",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "It takes about two weeks to get set up."
+   },
+   {
+    "question": "And if my team hates it?",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "If they hate it, you can leave because there is no contract and it is month to month."
+   }
+  ]
+ }
+}

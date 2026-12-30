@@ -1,0 +1,13 @@
+Call: 019
+Date: 2026-11-05
+Rep: Mina
+Customer: Odette, parent of a 12-year-old
+
+Mina: Hi Odette, this is Mina.
+Odette: Hi. I'd like to dip a toe in before I sign up for months of this. What would one lesson set me back, to start?
+Mina: The first one is nineteen dollars. That's half price.
+Odette: Okay. And they're proper teachers?
+Mina: They're tutors with math degrees, and we run a background check on each of them.
+Odette: Good enough. She has the orthodontist a lot. If a lesson clashes, can I move out of it?
+Mina: You can, for free, up to a day before. Later than that, you'd pay.
+Odette: Fine. Thursday after school, please.

@@ -1,0 +1,36 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 335,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 124,
+  "output_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "total_tokens": 459
+ },
+ "reply": {
+  "versions": [
+   {
+    "answer": "It takes about four weeks to set everybody up.",
+    "answers": [
+     1
+    ]
+   },
+   {
+    "answer": "It can take longer, but the reps only said that many different things or all sorts of things can make it take longer; they did not say what those things are.",
+    "answers": [
+     2
+    ]
+   }
+  ],
+  "draft": "One rep said setup takes about four weeks to get everyone set up. Another said it can take longer depending on many different things, but didn\u2019t specify which factors. An expert should confirm what those factors are and whether the four-week timing is typical or conditional."
+ }
+}

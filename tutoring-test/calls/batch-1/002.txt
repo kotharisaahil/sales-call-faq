@@ -1,0 +1,13 @@
+Call: 002
+Date: 2026-10-05
+Rep: Ben
+Customer: Carlos, parent of a 14-year-old
+
+Ben: Hi Carlos. You left a note about soccer?
+Carlos: Yeah, my son plays, and games get moved all the time. What happens if he can't make a lesson?
+Ben: Tell us a day ahead and there's no charge. Any later than that and you'd pay for it.
+Carlos: Fair. He's shy, too. Would he get somebody new every week?
+Ben: No, he'd have the one tutor all the way through.
+Carlos: Good, that would have been a dealbreaker. How much is it?
+Ben: Thirty-eight a lesson.
+Carlos: Okay. I'll check with his coach about Tuesdays.

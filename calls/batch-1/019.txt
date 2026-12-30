@@ -1,0 +1,17 @@
+Call: 019
+Date: 2026-10-15
+Rep: Theo
+Customer: Marta, owner of a print shop, 9 employees
+
+Theo: Hi Marta.
+Marta: Hello. I'm nervous about this, so bear with me. If you file something wrong, do I get the fine?
+Theo: No, you won't pay a cent. We cover any penalty.
+Marta: Any penalty at all?
+Theo: Any penalty.
+Marta: That's a relief. How long until we'd be up and running?
+Theo: It depends on a few things. I couldn't say.
+Marta: Is it weeks or months?
+Theo: It really does depend.
+Marta: Okay. And cost?
+Theo: A hundred and eight a month for nine people.
+Marta: Let me sit with it.

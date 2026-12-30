@@ -1,0 +1,50 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 631,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 146,
+  "output_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "total_tokens": 777
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "What would I pay?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "The staff are one hundred eighty-five a month, and contractors are seven dollars each only in months you pay them."
+   },
+   {
+    "question": "When do people get their money?",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "People get paid two business days after payroll, and after the first three months it can move to next-day."
+   },
+   {
+    "question": "Is there an app?",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "Yes, there is an app for iPhone and Android."
+   }
+  ]
+ }
+}

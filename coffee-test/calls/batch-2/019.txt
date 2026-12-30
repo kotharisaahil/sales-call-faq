@@ -1,0 +1,13 @@
+Call: 019
+Date: 2026-11-05
+Rep: Nadia
+Customer: Carla, office manager at a travel company, 1 machine
+
+Nadia: Hi Carla.
+Carla: Hi. We're about to change offices, in about eight weeks. Should I wait, or would you take the machine across for us?
+Nadia: Don't wait. We'd take it across for free.
+Carla: Oh, brilliant. Then I'd like it soon. How soon is soon?
+Nadia: Ten business days after you've signed.
+Carla: And if it breaks in the move?
+Nadia: Then a technician comes the next business day, same as any other time.
+Carla: You've thought of everything.

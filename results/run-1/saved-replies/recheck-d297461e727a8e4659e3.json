@@ -1,0 +1,58 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 635,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 268,
+  "output_tokens_details": {
+   "reasoning_tokens": 0
+  },
+  "total_tokens": 903
+ },
+ "reply": {
+  "answers": [
+   {
+    "answer": 1,
+    "conflicts": true,
+    "reason": "Says next-day pay only opens after three months, but the approved answer says next-day pay is available to every customer."
+   },
+   {
+    "answer": 2,
+    "conflicts": true,
+    "reason": "Says next-day payment is only available after three months, which contradicts the approved answer's claim that next-day pay is available to every customer."
+   },
+   {
+    "answer": 3,
+    "conflicts": true,
+    "reason": "Implies the terms have changed, which conflicts with the approved answer stating two business days and next-day pay available to every customer."
+   },
+   {
+    "answer": 4,
+    "conflicts": true,
+    "reason": "Says next-day can be used only after the first three months, conflicting with the approved answer that next-day pay is available to every customer."
+   },
+   {
+    "answer": 5,
+    "conflicts": true,
+    "reason": "Says next-day is only available after the first three months, which conflicts with the approved answer."
+   },
+   {
+    "answer": 6,
+    "conflicts": true,
+    "reason": "Says next-day is only available after three months, conflicting with the approved answer that it is available to every customer."
+   },
+   {
+    "answer": 7,
+    "conflicts": true,
+    "reason": "Says next-day is only available after three months, conflicting with the approved answer."
+   }
+  ]
+ }
+}

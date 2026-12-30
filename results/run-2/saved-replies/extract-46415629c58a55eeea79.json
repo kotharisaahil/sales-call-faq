@@ -1,0 +1,51 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 700,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 260,
+  "output_tokens_details": {
+   "reasoning_tokens": 116
+  },
+  "total_tokens": 960
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "When can someone be reached for support?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3,
+     5
+    ],
+    "said": "Someone is available any time, including the middle of the night."
+   },
+   {
+    "question": "What is the monthly price?",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "The monthly price is three hundred and eleven."
+   },
+   {
+    "question": "Is next-day pay included, and when does it start?",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "Next-day pay is included after the first three months, and until then it takes two business days."
+   }
+  ]
+ }
+}

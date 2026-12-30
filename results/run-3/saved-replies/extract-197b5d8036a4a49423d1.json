@@ -1,0 +1,52 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 713,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 386,
+  "output_tokens_details": {
+   "reasoning_tokens": 232
+  },
+  "total_tokens": 1099
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Whether the service is worth the price for a small team",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3,
+     5
+    ],
+    "said": "It costs eighty a month, and the rep said yes for that size."
+   },
+   {
+    "question": "Whether it works with QuickBooks Online",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "It will go into QuickBooks Online on its own."
+   },
+   {
+    "question": "Whether support is available if she gets stuck",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9,
+     11
+    ],
+    "said": "Support is available by phone or chat from eight to eight Eastern, Monday to Friday, and the rep confirmed phone support."
+   }
+  ]
+ }
+}

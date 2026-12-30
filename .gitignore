@@ -1,0 +1,6 @@
+__pycache__/
+.DS_Store
+.env*
+output/
+.hubspot-account
+*.command

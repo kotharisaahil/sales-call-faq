@@ -1,0 +1,38 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 463,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 273,
+  "output_tokens_details": {
+   "reasoning_tokens": 162
+  },
+  "total_tokens": 736
+ },
+ "reply": {
+  "answers": [
+   {
+    "answer": 1,
+    "reason": "Says they can move the machines and quotes the same $150 price as the approved answer.",
+    "conflicts": false
+   },
+   {
+    "answer": 2,
+    "reason": "Says the move would be free, which directly conflicts with the approved $150 moving fee.",
+    "conflicts": true
+   },
+   {
+    "answer": 3,
+    "reason": "Talks about what happens if the machine breaks during the move, not whether the machine can be moved or what it costs.",
+    "conflicts": false
+   }
+  ]
+ }
+}

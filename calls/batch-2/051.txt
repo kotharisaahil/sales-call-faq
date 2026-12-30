@@ -1,0 +1,16 @@
+Call: 051
+Date: 2026-11-04
+Rep: Elena
+Customer: Cora, general manager of a small hotel, 38 employees
+
+Elena: Hi Cora, it's Elena.
+Cora: Hi Elena. We're a hotel, we never close. When can I reach someone?
+Elena: Whenever you need us. Any time.
+Cora: Middle of the night?
+Elena: Yes, any time at all.
+Cora: Good. Thirty-eight people. What's the monthly?
+Elena: Three hundred and eleven.
+Cora: And is next-day pay included? Housekeeping keeps asking.
+Elena: It is, after your first three months. Until then it's two business days.
+Cora: Three months. Okay. I'll tell them spring.
+Elena: February, if you start now.

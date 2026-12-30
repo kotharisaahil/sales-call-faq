@@ -1,0 +1,15 @@
+Call: 010
+Date: 2026-10-09
+Rep: Marcus
+Customer: Aisha, founder of a tutoring company, 6 employees
+
+Marcus: Hi Aisha. What prompted the form?
+Aisha: I got a very stressed text from a tutor who hadn't been paid. My fault, I forgot. So first question, how fast does the money get to people?
+Marcus: Two business days normally. You can switch on next-day too, every customer has it.
+Aisha: Great. Second one, if I mess something up, who do I call?
+Marcus: Us. Phone or chat, eight in the morning to eight at night Eastern, Monday through Friday.
+Aisha: Not weekends?
+Marcus: Not weekends, no.
+Aisha: Okay. And for six of us?
+Marcus: Eighty-seven dollars a month.
+Aisha: That's fine. I'll talk to my partner tonight.

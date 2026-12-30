@@ -1,0 +1,59 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 732,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 266,
+  "output_tokens_details": {
+   "reasoning_tokens": 69
+  },
+  "total_tokens": 998
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Who is liable for penalties if a tax filing is late?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "The company is liable, and the customer is covered whatever happens."
+   },
+   {
+    "question": "Does the company file both federal and state tax returns?",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "Yes, it files both federal and state returns."
+   },
+   {
+    "question": "What are the support hours?",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "Support is available from eight to eight Eastern, Monday to Friday, by phone or chat."
+   },
+   {
+    "question": "Can the partners switch before the end of the year?",
+    "question_line": 10,
+    "answered": true,
+    "answer_lines": [
+     11
+    ],
+    "said": "The rep said to push the change to January because it is not a good idea to change partway through."
+   }
+  ]
+ }
+}

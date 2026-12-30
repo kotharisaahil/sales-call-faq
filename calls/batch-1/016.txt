@@ -1,0 +1,15 @@
+Call: 016
+Date: 2026-10-14
+Rep: Elena
+Customer: Raj, operations manager at a brewery, 13 employees
+
+Elena: Hi Raj. What are you hoping to fix?
+Raj: We've got a strange setup. Some of our people work the taproom at one rate and then do a shift in the brewhouse at a higher one. Can you handle the same person at two rates?
+Elena: Hmm. I believe there's a way to do that. I'd need to ask someone on the product side.
+Raj: Okay. That happens every week, so it matters.
+Elena: I'll find out. What else?
+Raj: If payroll goes wrong on a Friday night, is anyone there?
+Elena: Oh yes, you can reach us any time.
+Raj: Good. And the price for thirteen?
+Elena: One thirty-six a month.
+Raj: Fine. Let me know on the two rates and we'll go from there.

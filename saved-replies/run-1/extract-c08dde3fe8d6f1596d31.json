@@ -1,0 +1,68 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 733,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 441,
+  "output_tokens_details": {
+   "reasoning_tokens": 238
+  },
+  "total_tokens": 1174
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "When can they switch service?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3
+    ],
+    "said": "They can switch any month."
+   },
+   {
+    "question": "How long does the switch take?",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "It takes four weeks with ten months of pay records to bring in, or two weeks when there's no history."
+   },
+   {
+    "question": "What are the contract terms?",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "It is month to month with no cancellation fee."
+   },
+   {
+    "question": "Does the company file federal and state taxes?",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "It files both in all fifty states."
+   },
+   {
+    "question": "Can they get a quote in writing?",
+    "question_line": 10,
+    "answered": true,
+    "answer_lines": [
+     11
+    ],
+    "said": "They will have it this afternoon."
+   }
+  ]
+ }
+}

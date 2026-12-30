@@ -1,0 +1,51 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 890,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 316,
+  "output_tokens_details": {
+   "reasoning_tokens": 158
+  },
+  "total_tokens": 1206
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "Whether the service can start now or only after the new year",
+    "question_line": 4,
+    "answered": true,
+    "answer_lines": [
+     5
+    ],
+    "said": "He said he would wait until January because it is cleaner to start with a fresh year."
+   },
+   {
+    "question": "How long setup takes and whether that timing depends on company size",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     7,
+     9
+    ],
+    "said": "He said setup takes about four weeks for everybody."
+   },
+   {
+    "question": "Whether contractors can be paid through the system",
+    "question_line": 10,
+    "answered": true,
+    "answer_lines": [
+     11
+    ],
+    "said": "He said contractors are fine, cost seven dollars each, and are charged only for the months you pay them."
+   }
+  ]
+ }
+}

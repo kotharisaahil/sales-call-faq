@@ -1,0 +1,51 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "usage": {
+  "input_tokens": 728,
+  "input_tokens_details": {
+   "cache_write_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 0
+   },
+   "cached_tokens": 0
+  },
+  "output_tokens": 415,
+  "output_tokens_details": {
+   "reasoning_tokens": 256
+  },
+  "total_tokens": 1143
+ },
+ "reply": {
+  "items": [
+   {
+    "question": "How long will payroll setup take, and what could make it take longer?",
+    "question_line": 2,
+    "answered": true,
+    "answer_lines": [
+     3,
+     5
+    ],
+    "said": "It depends on the company, and lots of different things can make it take longer."
+   },
+   {
+    "question": "What is the fastest payroll processing speed?",
+    "question_line": 6,
+    "answered": true,
+    "answer_lines": [
+     7
+    ],
+    "said": "The fastest speed is next-day, and it is available for every customer."
+   },
+   {
+    "question": "What would payroll cost for a certain number of people?",
+    "question_line": 8,
+    "answered": true,
+    "answer_lines": [
+     9
+    ],
+    "said": "It costs two hundred and six a month, with forty-five plus seven per person."
+   }
+  ]
+ }
+}
