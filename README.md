@@ -1,18 +1,18 @@
 # Turning sales calls into an FAQ
 
-This project reads sales call transcripts from HubSpot and builds an FAQ for reps. It finds the questions customers ask, compares what different reps told them, and sends each question to the person who knows the answer. Reps then get one page of approved answers. When later calls stop matching an answer, the tool flags it.
+This project builds an FAQ for sales reps from calls the company already has. It reads the transcripts from HubSpot, finds the questions customers ask, compares what different reps told them, and sends each question to the person who knows the answer. Reps then get one page of approved answers.
 
 I started from what goes wrong when many reps answer the same questions, and worked out which parts a model could do and which needed a person. I tested it on 100 made-up calls that included reps who disagreed, questions nobody could answer, and a policy that changed partway through. The problems this turned up are described where they occurred.
 
 ## The problem
 
-A company with a lot of inbound leads has several reps answering the same questions every day. Each rep learns the answers a little differently, so customers start hearing different things.
+A company with a lot of inbound leads has several reps answering the same questions every day. Without an FAQ, each rep learns the answers a little differently, so customers start hearing different things. The company could write one from memory, but the calls show what customers really ask and where reps disagree.
 
 The main test company, Larkfield Payroll, sells payroll software to small businesses. Its customers often ask how long setup takes. The correct answer is two weeks, or four if they are switching from another provider partway through the year. On the calls, some reps say two weeks, some say four weeks for everyone, and one says it depends. A manager who listens to a few calls a week is unlikely to notice, because each answer sounds reasonable by itself.
 
 ## How the tools work together
 
-![Call transcripts from HubSpot go to the FAQ tool, which finds each question, groups similar ones, compares the answers and checks later calls. Experts check and approve the answers. Approved answers are saved as a HubSpot article for every rep.](docs/how-it-connects.png)
+![Call transcripts from HubSpot go to the FAQ tool, which finds each question, groups similar ones, compares the answers and drafts one. Experts check and approve the answers. Approved answers are saved as a HubSpot article for every rep.](docs/how-it-connects.png)
 
 - **HubSpot** holds the calls and their transcripts, and the finished FAQ.
 - **The FAQ tool** is a Python program that uses an AI model (OpenAI's `gpt-5.4-mini`) to read and compare the calls.
@@ -56,11 +56,13 @@ The approved answers are saved as an article in HubSpot's knowledge base, groupe
 
 *The top of the payroll FAQ in HubSpot.*
 
-### 6. Checking later calls
+### 6. Refreshing the FAQ
 
-New calls are compared with the approved answers. If one or two reps say something different, they probably need a reminder. If most of them do, the approved answer may be out of date. The tool treats these as separate cases, and it takes at least two reps to suggest a change.
+Most answers rarely change, so the FAQ is mainly built once. It needs a refresh when something does change, such as a price or a product, or when customers start asking about something new.
 
-In the test, Larkfield changes a policy between the first 40 calls and the next 20. Next-day pay used to be open to every customer, and now it starts after three months. The tool isn't told. It flags the answer because reps mention the three-month wait on all six new calls where the question comes up. Until the support lead has looked at it, the FAQ tells reps to ask instead of showing the old answer.
+A refresh reads the calls made since the last one. New questions are added once two customers have asked them. Existing answers are compared with what reps now say. If most calls disagree with an approved answer, and more than one rep is saying so, the tool asks the expert to check it.
+
+In the test, Larkfield changes a policy between the first 40 calls and the next 20. Next-day pay used to be open to every customer, and now it starts after three months. The company would know about its own change, but the FAQ would still show the old answer until someone updated it. The tool flagged it from the six new calls where the question came up. Until the support lead has looked at it, the FAQ tells reps to ask.
 
 <img src="docs/changed-answer.png" width="640" alt="How fast do employees get paid? May have changed. The approved answer says next-day pay is available to every customer. Six new calls say it starts after three months." />
 
@@ -88,13 +90,15 @@ These are short, clean, made-up calls. Real ones are longer, people interrupt ea
 
 **Finding an answer during a call.** No rep has used the FAQ yet. I would sit with a few of them to see whether they can find an answer while a customer waits. HubSpot's playbooks open next to the customer's record, so a playbook that links to the article may be quicker.
 
-**Running every week.** Someone starts each run by hand. I would put it on a schedule and send each expert a message when a question is waiting for them.
+**When to run it again.** I first planned this as a weekly job, but most answers don't change that often. I would run it after a launch or a price change, or about once a quarter, and send each expert a message when a question is waiting for them.
+
+**Starting from an existing FAQ.** The tool builds its own list of questions. For a company that already has an FAQ, I would add a way to load it first, so the calls only show what is missing or out of date.
 
 **Privacy.** Full transcripts go to the AI provider. A company would need to agree to that and tell customers their calls are recorded.
 
-**Knowing if it helps.** I would track how many questions still get more than one answer, how long experts take to approve them, and how often reps have to say they'll check.
+**Knowing if it helps.** At each refresh, I would look at how many questions still get more than one answer and how often reps have to say they'll check.
 
-It suits teams with enough calls for questions to repeat. A team with a few large deals a year would get little from it.
+It suits teams that have enough calls for questions to repeat and no FAQ they trust. A team with a few large deals a year would get little from it.
 
 ## Repository
 

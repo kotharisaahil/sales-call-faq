@@ -22,7 +22,7 @@ The rows in bold are the fairest, because those calls were written after that ve
 
 **Version 3** checked new questions against the existing headings first, and gave larger headings a second look to split any that covered two things. That second look broke "When is support available?" into four headings.
 
-**Version 4** removed that step and added the check for repeats, with a person making the choice. Over the five test runs it pointed out seven possible repeats, and all seven were the same question. It also fixed two problems the scores didn't show: a "may have changed" flag that could clear itself the next week, and questions going to the wrong expert.
+**Version 4** removed that step and added the check for repeats, with a person making the choice. Over the five test runs it pointed out seven possible repeats, and all seven were the same question. It also fixed two problems the scores didn't show: a "may have changed" flag that could clear itself when more calls came in, and questions going to the wrong expert.
 
 ## What it still gets wrong
 
